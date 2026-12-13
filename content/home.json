@@ -51,29 +51,29 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Cześć, jestem Ola, projektantka UX i graficzka. Zanim cokolwiek narysuję, zadaję dużo pytań, bo z dobrych pytań biorą się dobre rozwiązania.",
-      "p2": "Lubię zawiłe procesy: formularze, weryfikacje i ścieżki, w których każda osoba widzi coś innego. Rozkładam je na proste kroki, sprawdzam z ludźmi i zamieniam w ekrany, w których nikt się nie gubi. Po godzinach robię kolaże i rysuję świrki, więc kolor i odrobina dziwności trafiają też do mojej pracy.",
+      "p1": "Jestem Aleksandra. Projektuję na styku UX i grafiki: tam, gdzie produkt musi działać bezbłędnie i jednocześnie mieć własny charakter.",
+      "p2": "Zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki, a potem nadaję im formę, którą się pamięta. Strategię, interfejs i identyfikację prowadzę jako jedną całość, więc produkt i marka mówią tym samym językiem.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
           "t": "UX research",
-          "d": "Wywiady, testy i analiza danych. Decyzje opieram na tym, co ludzie mówią i robią, a nie na domysłach."
+          "d": "Wywiady, testy użyteczności i analiza danych zamienione w konkretne decyzje projektowe."
         },
         {
           "t": "Projektowanie produktów",
-          "d": "Złożone procesy, formularze i aplikacje. Od mapy przepływu po gotowe ekrany i prototyp."
+          "d": "Architektura informacji, przepływy i interfejsy dla produktów z wieloma rolami. Od mapy procesu po prototyp."
         },
         {
           "t": "Identyfikacja wizualna",
-          "d": "Strategia, logo, kolory i typografia, które razem tworzą jedną, spójną markę."
+          "d": "Strategia, logo, kolor i typografia. Marka zaprojektowana jak produkt: spójna w każdym punkcie styku."
         },
         {
           "t": "Ilustracja",
-          "d": "Postacie i grafiki, które dodają marce charakteru. Czasem trochę dziwne, zawsze moje."
+          "d": "Autorskie postacie i grafiki, które budują rozpoznawalność marki."
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Lubię zawiłe procesy: formularze, weryfikacje i ścieżki, w których każda osoba widzi coś innego. Rozkładam je na proste kroki, sprawdzam z ludźmi i zamieniam w ekrany, w których nikt się nie gubi. Po godzinach robię kolaże i rysuję świrki, więc kolor i odrobina dziwności trafiają też do mojej pracy."
+      "p2_alt": "Zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki, a potem nadaję im formę, którą się pamięta. Strategię, interfejs i identyfikację prowadzę jako jedną całość, więc produkt i marka mówią tym samym językiem."
     }
   },
   "en": {
@@ -128,29 +128,29 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "Hi, I’m Ola, a UX and graphic designer. Before I draw anything, I ask a lot of questions, because good solutions start with good questions.",
-      "p2": "I like tangled processes: forms, verifications and flows where every person sees something different. I break them into simple steps, test them with people and turn them into screens nobody gets lost in. After hours I make collages and draw my weird little characters, so colour and a bit of strangeness make it into my work too.",
+      "p1": "I’m Aleksandra. I design where UX meets graphic design: where a product has to work flawlessly and still have a character of its own.",
+      "p2": "I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths, then give them a form people remember. I treat strategy, interface and identity as one piece of work, so the product and the brand speak the same language.",
       "services_title": "How I can help",
       "services": [
         {
           "t": "UX research",
-          "d": "Interviews, testing and data analysis. I base decisions on what people say and do, not on guesswork."
+          "d": "Interviews, usability tests and data analysis turned into concrete design decisions."
         },
         {
           "t": "Product design",
-          "d": "Complex processes, forms and apps. From the flow map to finished screens and a prototype."
+          "d": "Information architecture, flows and interfaces for products with many roles. From the process map to the prototype."
         },
         {
           "t": "Visual identity",
-          "d": "Strategy, logo, colour and type that add up to one consistent brand."
+          "d": "Strategy, logo, colour and type. A brand designed like a product: consistent at every touchpoint."
         },
         {
           "t": "Illustration",
-          "d": "Characters and graphics that give a brand personality. Sometimes a little odd, always mine."
+          "d": "Original characters and graphics that make a brand recognisable."
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "I like tangled processes: forms, verifications and flows where every person sees something different. I break them into simple steps, test them with people and turn them into screens nobody gets lost in. After hours I make collages and draw my weird little characters, so colour and a bit of strangeness make it into my work too."
+      "p2_alt": "I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths, then give them a form people remember. I treat strategy, interface and identity as one piece of work, so the product and the brand speak the same language."
     }
   }
 }
