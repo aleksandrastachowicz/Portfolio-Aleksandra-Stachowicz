@@ -51,8 +51,8 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Jestem Aleksandra. Projektuję produkty cyfrowe i marki, które ludzie rozumieją od pierwszego kliknięcia.",
-      "p2": "Zaczynam od badań, nie od pikseli. Złożone procesy zamieniam w proste ścieżki. Marki buduję od strategii po ostatni detal. Tak powstają produkty, które działają, i marki, które się pamięta.",
+      "p1": "Jestem Aleksandra. Projektuję produkty i marki z charakterem.",
+      "p2": "Napędza mnie ciekawość. Zanim narysuję pierwszą linię, sprawdzam, dla kogo projektuję i czego ta osoba naprawdę potrzebuje. Potem szukam rozwiązań, które nie wychodzą z szablonu. Najlepsze pomysły powstają w zespole, więc pracuję blisko z ludźmi, od pierwszego szkicu po wdrożenie.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
@@ -73,7 +73,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Zaczynam od badań, nie od pikseli. Złożone procesy zamieniam w proste ścieżki. Marki buduję od strategii po ostatni detal. Tak powstają produkty, które działają, i marki, które się pamięta."
+      "p2_alt": "Napędza mnie ciekawość. Zanim narysuję pierwszą linię, sprawdzam, dla kogo projektuję i czego ta osoba naprawdę potrzebuje. Potem szukam rozwiązań, które nie wychodzą z szablonu. Najlepsze pomysły powstają w zespole, więc pracuję blisko z ludźmi, od pierwszego szkicu po wdrożenie."
     }
   },
   "en": {
@@ -128,8 +128,8 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "I’m Aleksandra. I design digital products and brands that people get from the first click.",
-      "p2": "I start with research, not pixels. I turn complex processes into simple paths. I build brands from strategy to the last detail. The result: products that work and brands people remember.",
+      "p1": "I’m Aleksandra. I design products and brands with character.",
+      "p2": "Curiosity drives me. Before I draw the first line, I find out who I’m designing for and what they really need. Then I look for solutions that don’t come from a template. The best ideas come from teams, so I work closely with people, from the first sketch to launch.",
       "services_title": "How I can help",
       "services": [
         {
@@ -150,7 +150,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "I start with research, not pixels. I turn complex processes into simple paths. I build brands from strategy to the last detail. The result: products that work and brands people remember."
+      "p2_alt": "Curiosity drives me. Before I draw the first line, I find out who I’m designing for and what they really need. Then I look for solutions that don’t come from a template. The best ideas come from teams, so I work closely with people, from the first sketch to launch."
     }
   }
 }
