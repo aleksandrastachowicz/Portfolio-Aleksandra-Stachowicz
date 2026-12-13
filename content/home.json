@@ -51,8 +51,8 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Jestem Aleksandra, projektantka UX i graficzka. Złożone procesy zamieniam w produkty, które ludzie rozumieją, a marki w coś, co się pamięta.",
-      "p2": "Moje projekty nie kończą się w Figmie. Trafiają na produkcję, bo od początku pracuję z zespołem, deweloperami i biznesem. Decyzje opieram na badaniach, a nie na przeczuciu. Projektuję tak, żeby z produktu mógł wygodnie korzystać każdy, niezależnie od wieku czy niepełnosprawności. Nie zamykam się też w UX: tworzę identyfikacje wizualne, plakaty i ilustracje, więc na każdy problem patrzę świeżym okiem.",
+      "p1": "Jestem Aleksandra. Nie tylko rozumiem potrzeby ludzi, ale też je czuję, i od nich zaczynam każdy projekt.",
+      "p2": "Wchodzę głęboko w świat firmy i jej użytkowników, a wnioski podaję tak, żeby dało się na ich podstawie działać. Dobre pomysły rodzą się we współpracy, więc lubię pracować blisko zespołu. Stanie w miejscu to dla mnie nie opcja: szukam nowych rozwiązań nawet dla trudnych problemów i robię więcej, niż się ode mnie oczekuje. Poza UX tworzę grafiki, kolaże i ilustracje, bo kreatywność to po prostu część mnie.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
@@ -73,7 +73,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Moje projekty nie kończą się w Figmie. Trafiają na produkcję, bo od początku pracuję z zespołem, deweloperami i biznesem. Decyzje opieram na badaniach, a nie na przeczuciu. Projektuję tak, żeby z produktu mógł wygodnie korzystać każdy, niezależnie od wieku czy niepełnosprawności. Nie zamykam się też w UX: tworzę identyfikacje wizualne, plakaty i ilustracje, więc na każdy problem patrzę świeżym okiem."
+      "p2_alt": "Wchodzę głęboko w świat firmy i jej użytkowników, a wnioski podaję tak, żeby dało się na ich podstawie działać. Dobre pomysły rodzą się we współpracy, więc lubię pracować blisko zespołu. Stanie w miejscu to dla mnie nie opcja: szukam nowych rozwiązań nawet dla trudnych problemów i robię więcej, niż się ode mnie oczekuje. Poza UX tworzę grafiki, kolaże i ilustracje, bo kreatywność to po prostu część mnie."
     }
   },
   "en": {
@@ -128,8 +128,8 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "I’m Aleksandra, a UX and graphic designer. I turn complex processes into products people understand, and brands into something people remember.",
-      "p2": "My work doesn’t stay in Figma. It ships, because I work with the team, developers and business from day one. I base decisions on research, not hunches. I design so that anyone can use the product with ease, whatever their age or disability. And I don’t stop at UX: I also create visual identities, posters and illustrations, so I look at every problem with fresh eyes.",
+      "p1": "I’m Aleksandra. I don’t just understand people’s needs, I feel them, and every project starts there.",
+      "p2": "I go deep into the world of a business and its users, and I share insights in a way you can act on. Good ideas grow from working together, so I like to work close to the team. Standing still isn’t an option: I look for new solutions even to hard problems and go beyond what’s expected. Beyond UX I make graphics, collages and illustrations, because creativity is simply part of who I am.",
       "services_title": "How I can help",
       "services": [
         {
@@ -150,7 +150,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "My work doesn’t stay in Figma. It ships, because I work with the team, developers and business from day one. I base decisions on research, not hunches. I design so that anyone can use the product with ease, whatever their age or disability. And I don’t stop at UX: I also create visual identities, posters and illustrations, so I look at every problem with fresh eyes."
+      "p2_alt": "I go deep into the world of a business and its users, and I share insights in a way you can act on. Good ideas grow from working together, so I like to work close to the team. Standing still isn’t an option: I look for new solutions even to hard problems and go beyond what’s expected. Beyond UX I make graphics, collages and illustrations, because creativity is simply part of who I am."
     }
   }
 }
