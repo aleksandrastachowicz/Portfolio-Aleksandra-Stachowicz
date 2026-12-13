@@ -59,8 +59,8 @@ export function graphicsPage({ lang, project, next, nextHref }) {
   </section>
 
   <a class="case-next" href="${nextHref}" style="--ntb:${next.tileBg};--ntw:${next.tileWord}">
-    <span class="case-next-label">${esc(t.next)}</span>
-    <span class="case-next-word"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>
+    <span class="case-next-label">${esc(t.next)}<b>${esc(next.word[lang])}</b></span>
+    <span class="case-next-word" aria-hidden="true"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>
   </a>
 </article>`;
 }

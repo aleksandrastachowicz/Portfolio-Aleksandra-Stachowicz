@@ -18,7 +18,7 @@ const T = {
     ],
     dashL: 'Dashboard',
     dashT: 'Ekran postępów, który się rusza',
-    dashX: 'Odtworzyłam w kodzie ekran postępów z aplikacji, z tymi samymi danymi. Najedź na słupek, żeby zobaczyć czas z danego dnia.',
+    dashX: 'Odtworzyłam w kodzie ekran postępów z aplikacji, z tymi samymi danymi. Najedź na słupek albo go stuknij, żeby zobaczyć czas z danego dnia.',
     dash: { points: 'punktów', total: 'Czas zadań w tym tygodniu', started: 'Zaczęte', finished: 'Skończone', most: 'Najwięcej czasu: Znalezienie hobby', min: 'min', tabs: ['Dzień', 'Tydzień', 'Miesiąc'] },
     dashNotes: [['Punkty na górze', 'Każdy skończony krok daje punkty, więc postęp widać od razu po otwarciu ekranu.'], ['Histogram tygodnia', 'W testach ktoś powiedział, że taki wykres motywowałby go do pracy nad sobą.'], ['Na co idzie czas', 'Podsumowanie pokazuje, które zadanie zajęło najwięcej czasu.']],
     impL: 'Po testach',
@@ -43,7 +43,7 @@ const T = {
     ],
     dashL: 'Dashboard',
     dashT: 'A progress screen that moves',
-    dashX: 'I rebuilt the app’s progress screen in code, with the same data. Hover a bar to see that day’s time.',
+    dashX: 'I rebuilt the app’s progress screen in code, with the same data. Hover or tap a bar to see that day’s time.',
     dash: { points: 'points', total: 'Task time this week', started: 'Started', finished: 'Finished', most: 'Most time: Finding a hobby', min: 'min', tabs: ['Day', 'Week', 'Month'] },
     dashNotes: [['Points on top', 'Every finished step earns points, so progress shows the moment you open the screen.'], ['Weekly histogram', 'In testing, someone said a chart like this would motivate them to work on themselves.'], ['Where the time goes', 'The summary shows which task took the most time.']],
     impL: 'After testing',
@@ -133,8 +133,8 @@ export function gsdPage({ lang, project, next, nextHref }) {
 <article class="case gsd" style="--tb:${project.tileBg};--tw:${project.tileWord}">
   ${hero}${intro}${problem}${feats}${dash}${research}${imps}${results}${learn}
   <a class="case-next" href="${nextHref}" style="--ntb:${next.tileBg};--ntw:${next.tileWord}">
-    <span class="case-next-label">${esc(L.next)}</span>
-    <span class="case-next-word"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>
+    <span class="case-next-label">${esc(L.next)}<b>${esc(next.word[lang])}</b></span>
+    <span class="case-next-word" aria-hidden="true"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>
   </a>
 </article>`;
 }

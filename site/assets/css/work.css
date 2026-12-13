@@ -147,7 +147,7 @@
 .tile-word{top:.06em;bottom:auto;color:var(--pw);opacity:1}
 .tile-media .dev{margin-top:min(15%,210px)}
 .tile-meta{top:auto;bottom:18px;color:#B8B8B8}
-.tile-cta{background:var(--rose);color:#fff}
+.tile-cta{background:#CA005C;color:#fff}
 @media (max-width:820px){.tile-media .dev{margin-top:30%}}
 .tile-media .dev{margin-top:min(10%,150px)}
 .phone{width:clamp(110px,17%,270px)}
@@ -183,7 +183,7 @@ section{scroll-margin-top:96px}
 /* Zachmurzenie: the three logo clouds in chrome outline */
 .kind-clouds .cloud{position:absolute;display:flex;flex-direction:column;align-items:center;gap:14px;width:30%;margin:0;transition:translate .7s var(--ease-out),rotate .7s var(--ease-out)}
 .kind-clouds .cloud svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 18px 18px rgba(15,15,15,.18))}
-.kind-clouds .cloud-name{font:500 .8125rem/1 var(--font-body,Inter),sans-serif;letter-spacing:.02em;color:#0F0F0F;opacity:.7}
+.kind-clouds .cloud-name{font:500 .8125rem/1 var(--font-body,Inter),sans-serif;letter-spacing:.02em;color:#0F0F0F;opacity:.82}
 .kind-clouds .k1{left:5%;top:46%;rotate:-4deg}
 .kind-clouds .k2{left:35%;top:36%;width:27%;rotate:2deg}
 .kind-clouds .k3{left:65%;top:50%;rotate:-2deg}
@@ -195,7 +195,7 @@ section{scroll-margin-top:96px}
 .kind-chips .chip{position:absolute;left:0;bottom:0;width:clamp(120px,15vw,230px);aspect-ratio:3/5;margin:0;border-radius:14px;background:#FBFBFB;padding:8px;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;transform-origin:50% 92%;rotate:calc((var(--i) - 3) * 9deg);translate:-50% 0;box-shadow:0 2px 4px rgba(15,15,15,.08),0 24px 40px -20px rgba(15,15,15,.5);transition:rotate .8s cubic-bezier(.3,1.4,.5,1)}
 .kind-chips .chip-sw{flex:1;border-radius:8px;background:var(--cb);box-shadow:inset 0 0 0 1px rgba(15,15,15,.06)}
 .kind-chips .chip-l{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:2px 4px 4px;font:500 .75rem/1.2 var(--font-body,Inter),sans-serif;color:#0F0F0F}
-.kind-chips .chip-l b{font-weight:600}.kind-chips .chip-l span{opacity:.55;font-variant-numeric:tabular-nums}
+.kind-chips .chip-l b{font-weight:600}.kind-chips .chip-l span{opacity:.75;font-variant-numeric:tabular-nums}
 .tile:hover .kind-chips .chip{rotate:calc((var(--i) - 3) * 15deg)}
 @media (max-width:820px){.kind-clouds .cloud{width:40%}.kind-clouds .k1{left:2%;top:40%}.kind-clouds .k2{left:30%;top:58%;width:38%}.kind-clouds .k3{left:58%;top:38%}.kind-chips .chip{width:34%}}
 @media (prefers-reduced-motion:reduce){.kind-clouds .cloud,.kind-chips .chip{transition:none}}
@@ -244,10 +244,13 @@ section{scroll-margin-top:96px}
 .about-page{padding-top:clamp(96px,10vw,160px)}
 .about-page{padding-top:0}.about-page .about{padding-top:clamp(120px,11vw,168px)}
 /* back to top */
-.to-top{position:fixed;right:clamp(16px,2.5vw,32px);bottom:clamp(16px,2.5vw,32px);z-index:40;width:52px;height:52px;border-radius:50%;border:0;display:grid;place-items:center;background:#F60D78;color:#FBFBFB;cursor:pointer;opacity:0;transform:translateY(12px) scale(.9);pointer-events:none;transition:opacity .3s,transform .4s cubic-bezier(.2,.8,.2,1),background .2s;box-shadow:0 10px 30px -10px rgba(246,13,120,.6)}
+.to-top{position:fixed;right:clamp(16px,2.5vw,32px);bottom:clamp(16px,2.5vw,32px);z-index:40;width:52px;height:52px;border-radius:50%;border:0;display:grid;place-items:center;background:#CA005C;color:#FBFBFB;cursor:pointer;opacity:0;transform:translateY(12px) scale(.9);pointer-events:none;transition:opacity .3s,transform .4s cubic-bezier(.2,.8,.2,1),background .2s;box-shadow:0 8px 20px -8px rgba(0,0,0,.45)}
 .to-top.show{opacity:1;transform:none;pointer-events:auto}
 .to-top:hover{background:#CA005C}.to-top:active{transform:scale(.94)}
 .to-top:focus-visible{outline:3px solid #FFCADE;outline-offset:3px}
 /* intro drawings fit between the letters */
 .intro-slot{width:11vw;height:13vw;margin:0 1.5vw}
 h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+/* a11y/mobile pass: meta readable on the dark Zachmurzenie tile; colour chips fanned on touch screens */
+.tile:has(.kind-clouds .neon) .tile-meta{color:#FBFBFB}
+@media (hover:none),(max-width:820px){.kind-chips .chips{left:44%;top:74%}.kind-chips .chip{width:clamp(80px,22vw,130px);rotate:calc((var(--i) - 3) * 12deg)}.kind-chips .chip-l span{display:none}}

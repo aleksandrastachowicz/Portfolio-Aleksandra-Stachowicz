@@ -15,7 +15,7 @@
       "variants": "Wersje logo",
       "palette": "Kolory główne",
       "scale": "Skala",
-      "drag": "Porusz kursorem, żeby obrócić logo",
+      "drag": "Porusz kursorem albo palcem, żeby obrócić logo",
       "logo_alt": "Logo AS",
       "pillars": {
         "strategy": {
@@ -92,7 +92,7 @@
       "variants": "Logo versions",
       "palette": "Primary colours",
       "scale": "Scale",
-      "drag": "Move your cursor to turn the logo",
+      "drag": "Move your cursor or finger to turn the logo",
       "logo_alt": "AS logo",
       "pillars": {
         "strategy": {

@@ -139,8 +139,8 @@ export function casePage({ lang, project, c, next, nextHref }) {
 <article class="case" style="--tb:${project.tileBg};--tw:${project.tileWord}">
   ${hero}${intro}${problem}${demo}${research}${D ? '' : flow}${beforeAfter}${decisions}${pcw}${messages}${maps}${results}${learn}
   <a class="case-next" href="${nextHref}" style="--ntb:${next.tileBg};--ntw:${next.tileWord}">
-    <span class="case-next-label">${esc(L.next)}</span>
-    <span class="case-next-word"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>
+    <span class="case-next-label">${esc(L.next)}<b>${esc(next.word[lang])}</b></span>
+    <span class="case-next-word" aria-hidden="true"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>
   </a>
 </article>`;
 }
