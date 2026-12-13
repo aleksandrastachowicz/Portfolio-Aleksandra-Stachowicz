@@ -76,7 +76,7 @@ export function about({ lang, dict, variant }) {
     <p class="kicker">${T('home.about.kicker')}</p>
   </div>
   <div class="about-grid">
-    <div class="about-photo" role="img" aria-label="${T('home.about.photo_alt')}"><span class="about-photo-mark"></span></div>
+    <div class="about-photo"><img src="/assets/img/about-640.webp" srcset="/assets/img/about-640.webp 640w, /assets/img/about-1280.webp 1280w" sizes="(max-width: 820px) 90vw, 45vw" width="1280" height="1600" alt="${T('home.about.photo_alt')}" loading="lazy" decoding="async"></div>
     <div class="about-text">
       <p class="about-lead">${T('home.about.p1')}</p>
       <p>${T(variant === 'selected' ? 'home.about.p2_alt' : 'home.about.p2')}</p>
