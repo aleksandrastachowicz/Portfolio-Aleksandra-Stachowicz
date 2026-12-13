@@ -51,29 +51,29 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Jestem projektantką UX i graficzką. Łączę research z warstwą wizualną: najpierw rozumiem ludzi i proces, potem projektuję interfejs, który da się zrozumieć od pierwszego spojrzenia.",
-      "p2": "Dziś projektuję aplikację Moje Siepomaga: weryfikacje, pełnomocnictwa online i Program Codzienne Wydatki dla osób w trudnej sytuacji. Wcześniej, we współpracy z Crafton, projektowałam system rejestracji własności intelektualnej dla Saudi Authority for Intellectual Property.",
+      "p1": "Cześć, jestem Ola, projektantka UX i graficzka. Zanim cokolwiek narysuję, zadaję dużo pytań, bo z dobrych pytań biorą się dobre rozwiązania.",
+      "p2": "Lubię zawiłe procesy: formularze, weryfikacje i ścieżki, w których każda osoba widzi coś innego. Rozkładam je na proste kroki, sprawdzam z ludźmi i zamieniam w ekrany, w których nikt się nie gubi. Po godzinach robię kolaże i rysuję świrki, więc kolor i odrobina dziwności trafiają też do mojej pracy.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
           "t": "UX research",
-          "d": "Wywiady, testy użyteczności, analiza zgłoszeń i danych — żeby decyzje opierały się na faktach."
+          "d": "Wywiady, testy i analiza danych. Decyzje opieram na tym, co ludzie mówią i robią, a nie na domysłach."
         },
         {
           "t": "Projektowanie produktów",
-          "d": "Złożone procesy, formularze i aplikacje mobilne: od przepływów po gotowe ekrany i prototypy."
+          "d": "Złożone procesy, formularze i aplikacje. Od mapy przepływu po gotowe ekrany i prototyp."
         },
         {
           "t": "Identyfikacja wizualna",
-          "d": "Logo, kolory, typografia i materiały — spójna marka od strategii po zastosowania."
+          "d": "Strategia, logo, kolory i typografia, które razem tworzą jedną, spójną markę."
         },
         {
           "t": "Ilustracja",
-          "d": "Postacie i grafiki, które nadają marce i produktowi charakter."
+          "d": "Postacie i grafiki, które dodają marce charakteru. Czasem trochę dziwne, zawsze moje."
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Projektuję produkty cyfrowe dla organizacji, w których proces jest złożony, a użytkownik nie może się pogubić. We współpracy z Crafton projektowałam system rejestracji własności intelektualnej dla Saudi Authority for Intellectual Property."
+      "p2_alt": "Lubię zawiłe procesy: formularze, weryfikacje i ścieżki, w których każda osoba widzi coś innego. Rozkładam je na proste kroki, sprawdzam z ludźmi i zamieniam w ekrany, w których nikt się nie gubi. Po godzinach robię kolaże i rysuję świrki, więc kolor i odrobina dziwności trafiają też do mojej pracy."
     }
   },
   "en": {
@@ -128,29 +128,29 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "I’m a UX and graphic designer. I combine research with visual craft: first I understand people and the process, then I design an interface that makes sense at first glance.",
-      "p2": "Today I design the Moje Siepomaga app: verification, online power of attorney and the Everyday Expenses Programme for people in difficult situations. Before that, in collaboration with Crafton, I designed the intellectual-property registration system for the Saudi Authority for Intellectual Property.",
+      "p1": "Hi, I’m Ola, a UX and graphic designer. Before I draw anything, I ask a lot of questions, because good solutions start with good questions.",
+      "p2": "I like tangled processes: forms, verifications and flows where every person sees something different. I break them into simple steps, test them with people and turn them into screens nobody gets lost in. After hours I make collages and draw my weird little characters, so colour and a bit of strangeness make it into my work too.",
       "services_title": "How I can help",
       "services": [
         {
           "t": "UX research",
-          "d": "Interviews, usability tests, support tickets and data — so decisions rest on facts."
+          "d": "Interviews, testing and data analysis. I base decisions on what people say and do, not on guesswork."
         },
         {
           "t": "Product design",
-          "d": "Complex processes, forms and mobile apps: from flows to finished screens and prototypes."
+          "d": "Complex processes, forms and apps. From the flow map to finished screens and a prototype."
         },
         {
           "t": "Visual identity",
-          "d": "Logo, colour, type and collateral — a consistent brand from strategy to applications."
+          "d": "Strategy, logo, colour and type that add up to one consistent brand."
         },
         {
           "t": "Illustration",
-          "d": "Characters and graphics that give a brand and a product personality."
+          "d": "Characters and graphics that give a brand personality. Sometimes a little odd, always mine."
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "I design digital products for organisations where the process is complex and the user can't afford to get lost. In collaboration with Crafton I designed the intellectual-property registration system for the Saudi Authority for Intellectual Property."
+      "p2_alt": "I like tangled processes: forms, verifications and flows where every person sees something different. I break them into simple steps, test them with people and turn them into screens nobody gets lost in. After hours I make collages and draw my weird little characters, so colour and a bit of strangeness make it into my work too."
     }
   }
 }
