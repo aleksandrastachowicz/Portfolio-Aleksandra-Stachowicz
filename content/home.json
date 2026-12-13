@@ -51,8 +51,8 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Jestem Aleksandra. Projektuję produkty i marki z charakterem.",
-      "p2": "Napędza mnie ciekawość. Zanim narysuję pierwszą linię, sprawdzam, dla kogo projektuję i czego ta osoba naprawdę potrzebuje. Potem szukam rozwiązań, które nie wychodzą z szablonu. Najlepsze pomysły powstają w zespole, więc pracuję blisko z ludźmi, od pierwszego szkicu po wdrożenie.",
+      "p1": "Jestem Aleksandra, projektantka UX i graficzka. Złożone procesy zamieniam w produkty, które ludzie rozumieją, a marki w coś, co się pamięta.",
+      "p2": "Moje projekty nie kończą się w Figmie. Trafiają na produkcję, bo od początku pracuję z zespołem, deweloperami i biznesem. Decyzje opieram na badaniach, a nie na przeczuciu. Dostępność to dla mnie standard. A kiedy produkt potrzebuje charakteru, daję to, czego nie ma większość UX designerów: własną identyfikację i ilustracje.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
@@ -73,7 +73,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Napędza mnie ciekawość. Zanim narysuję pierwszą linię, sprawdzam, dla kogo projektuję i czego ta osoba naprawdę potrzebuje. Potem szukam rozwiązań, które nie wychodzą z szablonu. Najlepsze pomysły powstają w zespole, więc pracuję blisko z ludźmi, od pierwszego szkicu po wdrożenie."
+      "p2_alt": "Moje projekty nie kończą się w Figmie. Trafiają na produkcję, bo od początku pracuję z zespołem, deweloperami i biznesem. Decyzje opieram na badaniach, a nie na przeczuciu. Dostępność to dla mnie standard. A kiedy produkt potrzebuje charakteru, daję to, czego nie ma większość UX designerów: własną identyfikację i ilustracje."
     }
   },
   "en": {
@@ -128,8 +128,8 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "I’m Aleksandra. I design products and brands with character.",
-      "p2": "Curiosity drives me. Before I draw the first line, I find out who I’m designing for and what they really need. Then I look for solutions that don’t come from a template. The best ideas come from teams, so I work closely with people, from the first sketch to launch.",
+      "p1": "I’m Aleksandra, a UX and graphic designer. I turn complex processes into products people understand, and brands into something people remember.",
+      "p2": "My work doesn’t stay in Figma. It ships, because I work with the team, developers and business from day one. I base decisions on research, not hunches. Accessibility is my default. And when a product needs character, I bring what most UX designers can’t: its own identity and illustrations.",
       "services_title": "How I can help",
       "services": [
         {
@@ -150,7 +150,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Curiosity drives me. Before I draw the first line, I find out who I’m designing for and what they really need. Then I look for solutions that don’t come from a template. The best ideas come from teams, so I work closely with people, from the first sketch to launch."
+      "p2_alt": "My work doesn’t stay in Figma. It ships, because I work with the team, developers and business from day one. I base decisions on research, not hunches. Accessibility is my default. And when a product needs character, I bring what most UX designers can’t: its own identity and illustrations."
     }
   }
 }
