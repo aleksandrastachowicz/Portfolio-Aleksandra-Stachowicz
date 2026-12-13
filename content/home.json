@@ -51,8 +51,8 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Jestem Aleksandra. Pracuję w dwóch rolach: jako UX designerka i jako graficzka. Do każdego projektu wchodzę w tej, której naprawdę potrzebuje.",
-      "p2": "W UX zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki i interfejsy, w których nikt się nie gubi. W grafice buduję marki od strategii po logo, kolor i typografię, a do tego tworzę autorskie ilustracje.",
+      "p1": "Jestem Aleksandra. Projektuję produkty cyfrowe i marki, które ludzie rozumieją od pierwszego kliknięcia.",
+      "p2": "Zaczynam od badań, nie od pikseli. Złożone procesy zamieniam w proste ścieżki. Marki buduję od strategii po ostatni detal. Tak powstają produkty, które działają, i marki, które się pamięta.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
@@ -73,7 +73,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "W UX zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki i interfejsy, w których nikt się nie gubi. W grafice buduję marki od strategii po logo, kolor i typografię, a do tego tworzę autorskie ilustracje."
+      "p2_alt": "Zaczynam od badań, nie od pikseli. Złożone procesy zamieniam w proste ścieżki. Marki buduję od strategii po ostatni detal. Tak powstają produkty, które działają, i marki, które się pamięta."
     }
   },
   "en": {
@@ -128,8 +128,8 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "I’m Aleksandra. I work in two roles: as a UX designer and as a graphic designer. Each project gets the one it really needs.",
-      "p2": "In UX I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths and interfaces nobody gets lost in. In graphic design I build brands from strategy to logo, colour and type, and I create original illustrations.",
+      "p1": "I’m Aleksandra. I design digital products and brands that people get from the first click.",
+      "p2": "I start with research, not pixels. I turn complex processes into simple paths. I build brands from strategy to the last detail. The result: products that work and brands people remember.",
       "services_title": "How I can help",
       "services": [
         {
@@ -150,7 +150,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "In UX I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths and interfaces nobody gets lost in. In graphic design I build brands from strategy to logo, colour and type, and I create original illustrations."
+      "p2_alt": "I start with research, not pixels. I turn complex processes into simple paths. I build brands from strategy to the last detail. The result: products that work and brands people remember."
     }
   }
 }
