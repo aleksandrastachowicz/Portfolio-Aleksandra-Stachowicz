@@ -51,8 +51,8 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Jestem Aleksandra. Projektuję na styku UX i grafiki: tam, gdzie produkt musi działać bezbłędnie i jednocześnie mieć własny charakter.",
-      "p2": "Zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki, a potem nadaję im formę, którą się pamięta. Strategię, interfejs i identyfikację prowadzę jako jedną całość, więc produkt i marka mówią tym samym językiem.",
+      "p1": "Jestem Aleksandra. Pracuję w dwóch rolach: jako UX designerka i jako graficzka. Do każdego projektu wchodzę w tej, której naprawdę potrzebuje.",
+      "p2": "W UX zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki i interfejsy, w których nikt się nie gubi. W grafice buduję marki od strategii po logo, kolor i typografię, a do tego tworzę autorskie ilustracje.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
@@ -65,7 +65,7 @@
         },
         {
           "t": "Identyfikacja wizualna",
-          "d": "Strategia, logo, kolor i typografia. Marka zaprojektowana jak produkt: spójna w każdym punkcie styku."
+          "d": "Strategia, logo, kolor i typografia, które razem tworzą spójny, rozpoznawalny system."
         },
         {
           "t": "Ilustracja",
@@ -73,7 +73,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki, a potem nadaję im formę, którą się pamięta. Strategię, interfejs i identyfikację prowadzę jako jedną całość, więc produkt i marka mówią tym samym językiem."
+      "p2_alt": "W UX zaczynam od badań i od systemu: kto korzysta z produktu, w jakiej sytuacji i po co. Procesy z wieloma rolami, wyjątkami i stanami porządkuję w przewidywalne ścieżki i interfejsy, w których nikt się nie gubi. W grafice buduję marki od strategii po logo, kolor i typografię, a do tego tworzę autorskie ilustracje."
     }
   },
   "en": {
@@ -128,8 +128,8 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "I’m Aleksandra. I design where UX meets graphic design: where a product has to work flawlessly and still have a character of its own.",
-      "p2": "I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths, then give them a form people remember. I treat strategy, interface and identity as one piece of work, so the product and the brand speak the same language.",
+      "p1": "I’m Aleksandra. I work in two roles: as a UX designer and as a graphic designer. Each project gets the one it really needs.",
+      "p2": "In UX I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths and interfaces nobody gets lost in. In graphic design I build brands from strategy to logo, colour and type, and I create original illustrations.",
       "services_title": "How I can help",
       "services": [
         {
@@ -142,7 +142,7 @@
         },
         {
           "t": "Visual identity",
-          "d": "Strategy, logo, colour and type. A brand designed like a product: consistent at every touchpoint."
+          "d": "Strategy, logo, colour and type that add up to one consistent, recognisable system."
         },
         {
           "t": "Illustration",
@@ -150,7 +150,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths, then give them a form people remember. I treat strategy, interface and identity as one piece of work, so the product and the brand speak the same language."
+      "p2_alt": "In UX I start with research and with the system: who uses the product, in what situation and why. I turn processes full of roles, exceptions and states into predictable paths and interfaces nobody gets lost in. In graphic design I build brands from strategy to logo, colour and type, and I create original illustrations."
     }
   }
 }
