@@ -51,8 +51,8 @@
     "about": {
       "title": "O mnie",
       "kicker": "UX & Visual Designer",
-      "p1": "Jestem Aleksandra. Nie tylko rozumiem potrzeby ludzi, ale też je czuję, i od nich zaczynam każdy projekt.",
-      "p2": "Wchodzę głęboko w świat firmy i jej użytkowników, a wnioski podaję tak, żeby dało się na ich podstawie działać. Dobre pomysły rodzą się we współpracy, więc lubię pracować blisko zespołu. Stanie w miejscu to dla mnie nie opcja: szukam nowych rozwiązań nawet dla trudnych problemów i robię więcej, niż się ode mnie oczekuje. Poza UX tworzę grafiki, kolaże i ilustracje, bo kreatywność to po prostu część mnie.",
+      "p1": "Jestem Aleksandra, UX designerka z 5-letnim doświadczeniem w projektowaniu i badaniu produktów cyfrowych.",
+      "p2": "Projektuję funkcje end-to-end, od pierwszych badań po wdrożenie na produkcję. Projektowanie opieram na badaniach: wywiadach, testach użyteczności i audytach UX, które prowadziłam dla klientów z Polski i regionu MENA. Poza UX tworzę identyfikacje wizualne, grafiki i ilustracje.",
       "services_title": "W czym mogę pomóc",
       "services": [
         {
@@ -73,7 +73,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "Wchodzę głęboko w świat firmy i jej użytkowników, a wnioski podaję tak, żeby dało się na ich podstawie działać. Dobre pomysły rodzą się we współpracy, więc lubię pracować blisko zespołu. Stanie w miejscu to dla mnie nie opcja: szukam nowych rozwiązań nawet dla trudnych problemów i robię więcej, niż się ode mnie oczekuje. Poza UX tworzę grafiki, kolaże i ilustracje, bo kreatywność to po prostu część mnie."
+      "p2_alt": "Projektuję funkcje end-to-end, od pierwszych badań po wdrożenie na produkcję. Projektowanie opieram na badaniach: wywiadach, testach użyteczności i audytach UX, które prowadziłam dla klientów z Polski i regionu MENA. Poza UX tworzę identyfikacje wizualne, grafiki i ilustracje."
     }
   },
   "en": {
@@ -128,8 +128,8 @@
     "about": {
       "title": "About",
       "kicker": "UX & Visual Designer",
-      "p1": "I’m Aleksandra. I don’t just understand people’s needs, I feel them, and every project starts there.",
-      "p2": "I go deep into the world of a business and its users, and I share insights in a way you can act on. Good ideas grow from working together, so I like to work close to the team. Standing still isn’t an option: I look for new solutions even to hard problems and go beyond what’s expected. Beyond UX I make graphics, collages and illustrations, because creativity is simply part of who I am.",
+      "p1": "I’m Aleksandra, a UX designer with 5 years of experience designing and researching digital products.",
+      "p2": "I design features end to end, from the first research to release. My work is grounded in research: interviews, usability tests and UX audits I’ve run for clients in Poland and the MENA region. Beyond UX, I create visual identities, graphics and illustrations.",
       "services_title": "How I can help",
       "services": [
         {
@@ -150,7 +150,7 @@
         }
       ],
       "photo_alt": "Aleksandra Stachowicz",
-      "p2_alt": "I go deep into the world of a business and its users, and I share insights in a way you can act on. Good ideas grow from working together, so I like to work close to the team. Standing still isn’t an option: I look for new solutions even to hard problems and go beyond what’s expected. Beyond UX I make graphics, collages and illustrations, because creativity is simply part of who I am."
+      "p2_alt": "I design features end to end, from the first research to release. My work is grounded in research: interviews, usability tests and UX audits I’ve run for clients in Poland and the MENA region. Beyond UX, I create visual identities, graphics and illustrations."
     }
   }
 }
