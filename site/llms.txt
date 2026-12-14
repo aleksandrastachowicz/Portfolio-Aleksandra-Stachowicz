@@ -1,0 +1,27 @@
+# Aleksandra Stachowicz
+
+> I’m Aleksandra, a UX designer with 5 years of experience designing and researching digital products. I design features end to end, from the first research to release. My work is grounded in research: interviews, usability tests and UX audits I’ve run for clients in Poland and the MENA region. Beyond UX, I create visual identities, graphics and illustrations.
+
+Portfolio in Polish (https://aleksandra.stachowicz.workers.dev/) and English (https://aleksandra.stachowicz.workers.dev/en/). Contact: aleksandra.stachowicz.ux@gmail.com, LinkedIn: https://www.linkedin.com/in/aleksandra-stachowicz/
+
+## Services
+
+- UX research: Interviews, usability tests and data analysis turned into concrete design decisions.
+- Product design: Information architecture, flows and interfaces for products with many roles. From the process map to the prototype.
+- Visual identity: Strategy, logo, colour and type that add up to one consistent, recognisable system.
+- Illustration: Original characters and graphics that make a brand recognisable.
+
+## Case studies
+
+- [Service design on affective disorders](https://aleksandra.stachowicz.workers.dev/en/projects/zachmurzenie/): Service design for people with affective disorders: research, a stakeholder map and a campaign that reduces stigma and starts conversations.
+- [Visual identity and brand strategy](https://aleksandra.stachowicz.workers.dev/en/projects/marka-as/): A personal brand from strategy (vision, mission and values) to logo, colours, typography and materials.
+- [Collages, AI art and the quirks](https://aleksandra.stachowicz.workers.dev/en/projects/grafika/): Drawings, collages and AI art full of symbols and character, made for prints, comics and graphics.
+- [Trademark registration in a government system](https://aleksandra.stachowicz.workers.dev/en/projects/saip/): The trademark registration form in the SAIP portal: from the terms and mark details to the priority claim, statuses and payment.
+- [App sign-in and onboarding](https://aleksandra.stachowicz.workers.dev/en/projects/ilmi/): Registration, login, onboarding and guest access in the ilmi science centre app, from wireframes to finished UI.
+- [An app that breaks tasks into steps](https://aleksandra.stachowicz.workers.dev/en/projects/get-it-done/): A to-do app that breaks overwhelming tasks into small steps and rewards each one.
+- [Everyday expenses, verification and online power of attorney](https://aleksandra.stachowicz.workers.dev/en/projects/siepomaga/): In 2026 I designed three processes in the Moje Siepomaga app that used to need paper, phone calls or manual work at the Foundation.
+
+## Pages
+
+- [About](https://aleksandra.stachowicz.workers.dev/en/about/)
+- [Polish version](https://aleksandra.stachowicz.workers.dev/)

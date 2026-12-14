@@ -2,7 +2,7 @@
   "pl": {
     "meta": {
       "title": "Aleksandra Stachowicz — UX & Visual Designer",
-      "description": "Projektuję produkty, którym ludzie ufają: od researchu i procesów po interfejsy i identyfikację wizualną."
+      "description": "Aleksandra Stachowicz – UX designerka z 5-letnim doświadczeniem w projektowaniu i badaniu produktów cyfrowych. Case studies UX, branding i ilustracja."
     },
     "nav": {
       "projects": "Projekty",
@@ -25,7 +25,7 @@
   "en": {
     "meta": {
       "title": "Aleksandra Stachowicz — UX & Visual Designer",
-      "description": "I design products people trust: from research and processes to interfaces and visual identity."
+      "description": "Aleksandra Stachowicz is a UX designer with 5 years of experience designing and researching digital products. UX case studies, branding and illustration."
     },
     "nav": {
       "projects": "Work",
@@ -47,6 +47,7 @@
   },
   "contact": {
     "email": "aleksandra.stachowicz.ux@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/aleksandra-stachowicz/"
+    "linkedin": "https://www.linkedin.com/in/aleksandra-stachowicz/",
+    "instagram": "https://www.instagram.com/st.aleksandra.collage/"
   }
 }

@@ -266,3 +266,7 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 @keyframes intro-letter{from{opacity:0;transform:translateY(18%)}}
 .intro-slot img{animation:intro-pop .22s var(--ease-out)}
 .intro.done .intro-row{transition:transform .6s var(--ease-out);transform:scale(.94)}
+@media (max-width:640px){.intro-row{font-size:34vw;gap:1vw}.intro-slot{width:26vw;height:32vw;margin:0}}
+/* a11y audit 2: About h1 styled like section heads; keyboard focus for status steps and chart bars; reflow at 320px */
+.section-head h1{margin:0;font:900 clamp(2.5rem,6vw,5.5rem)/.9 var(--font-display);letter-spacing:-.04em}
+html,body{overflow-x:clip}

@@ -5,7 +5,10 @@ const INTRO_FRAMES = JSON.parse(readFileSync(new URL('../../content/intro-frames
 // Sets the theme before first paint: saved choice, else dark (site default).
 const themeInit = `(function(){var t='dark';try{var s=localStorage.getItem('as-theme');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.dataset.theme=t;})();`;
 
-export function layout({ lang, dict, title, description, path, altPath, body, contact, noindex, page = 'home' }) {
+export const SITE = (process.env.SITE_URL || 'https://aleksandra.stachowicz.workers.dev').replace(/\/$/, '');
+const OG = SITE + '/assets/img/og.jpg';
+
+export function layout({ lang, dict, title, description, path, altPath, body, contact, noindex, page = 'home', jsonld = [] }) {
   const home = lang === 'pl' ? '/' : '/en/';
   const otherLang = lang === 'pl' ? 'en' : 'pl';
   const hrefPl = lang === 'pl' ? path : altPath;
@@ -18,8 +21,21 @@ export function layout({ lang, dict, title, description, path, altPath, body, co
 <meta name="viewport" content="width=device-width, initial-scale=1">${noindex ? '\n  <meta name="robots" content="noindex">' : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="alternate" hreflang="pl" href="${hrefPl}">
-<link rel="alternate" hreflang="en" href="${hrefEn}">
+<link rel="canonical" href="${SITE}${path}">
+<link rel="alternate" hreflang="pl" href="${SITE}${hrefPl}">
+<link rel="alternate" hreflang="en" href="${SITE}${hrefEn}">
+<link rel="alternate" hreflang="x-default" href="${SITE}${hrefPl}">
+<meta property="og:type" content="${page === 'case' ? 'article' : 'profile'}">
+<meta property="og:site_name" content="Aleksandra Stachowicz">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${SITE}${path}">
+<meta property="og:image" content="${OG}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="${lang === 'pl' ? 'pl_PL' : 'en_GB'}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/logo-as.svg" type="image/svg+xml">${noindex ? '' : jsonld.map((j) => `\n<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 <meta name="color-scheme" content="dark light">
 <script>${themeInit}</script>
 <link rel="preload" href="/assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>${page === 'home' ? `\n<script>try{if(sessionStorage.getItem('as-intro')!=='1')${JSON.stringify(INTRO_FRAMES)}.forEach(function(s,i){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=s;if(i<4)l.fetchPriority='high';document.head.appendChild(l)})}catch(e){}</script>` : ''}

@@ -971,3 +971,7 @@
 @media (max-width:820px){.st2-nodes button{padding:0 2px 8px}.st2-nodes b{font-size:.6875rem;font-weight:600;hyphens:auto}}
 @media (max-width:820px){.gx-track .gx-cut{clip-path:none;height:56vh}.gx-track .gx-collages{padding-block:8vh;scrollbar-width:none}.gx-track .gx-collages::-webkit-scrollbar{display:none}}
 @media (max-width:820px){.gx-hero{min-height:0;padding-bottom:clamp(120px,32vw,180px)}}
+.st2-nodes button:focus-visible{outline:3px solid #CA005C;outline-offset:2px;border-radius:12px}
+.gd-bars li:focus-visible{outline:3px solid #147169;outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){.zl-scroll,.zl-click{animation:none}}
+@media (max-width:420px){.cs-stats{grid-template-columns:1fr}.cs-stats div{padding:20px}.bt-in{flex:1 1 100%;min-width:0}.zach .zroad-l{grid-template-columns:1fr}}

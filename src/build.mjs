@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { assertSameKeys } from './i18n.mjs';
 import { layout } from './templates/layout.mjs';
 import { home, brand, intro, about } from './templates/home.mjs';
+import { SITE } from './templates/layout.mjs';
 import { work, clients } from './templates/work.mjs';
 import { casePage } from './templates/case.mjs';
 import { brandPage } from './templates/brand-page.mjs';
@@ -38,6 +39,18 @@ try {
   const projects = load('projects.json');
   const frames = load('intro-frames.json');
   assertSameKeys(homeCopy.pl, homeCopy.en, 'pl', 'en');
+  const person = (lang) => ({
+    '@type': 'Person', '@id': SITE + '/#person', name: 'Aleksandra Stachowicz',
+    jobTitle: lang === 'pl' ? 'UX designerka' : 'UX designer',
+    description: homeCopy[lang].about.p1 + ' ' + homeCopy[lang].about.p2,
+    url: SITE + (lang === 'pl' ? '/' : '/en/'), image: SITE + '/assets/img/about-1280.webp',
+    email: 'mailto:' + site.contact.email, sameAs: [site.contact.linkedin, site.contact.instagram],
+    knowsAbout: ['UX design', 'UX research', 'Usability testing', 'UX audits', 'Product design', 'Service design', 'Visual identity', 'Illustration'],
+    knowsLanguage: ['pl', 'en'],
+  });
+  const ld = (o) => ({ '@context': 'https://schema.org', ...o });
+  const sitemap = [];
+  const caseMeta = load('case-meta.json');
   assertSameKeys(homeCopy.en, homeCopy.pl, 'en', 'pl');
 
   const variants = [
@@ -53,16 +66,20 @@ try {
       const html = layout({
         lang, dict, path, altPath, contact: site.contact, noindex: v.noindex,
         title: site[lang].meta.title, description: site[lang].meta.description,
+        jsonld: [ld({ '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'Aleksandra Stachowicz', inLanguage: lang, publisher: { '@id': SITE + '/#person' } }), ld(person(lang))],
         body: intro({ frames }) + home({ lang, dict }) + work({ lang, dict, projects: v.projects, variant: v.id }) + clients({ lang, dict, variant: v.id }) + brand({ lang, dict }),
       });
       write(path.slice(1) + 'index.html', html);
+      if (!v.noindex) sitemap.push([path, altPath]);
       // About as its own page
       const aboutSlug = lang === 'pl' ? 'o-mnie/' : 'about/', altAboutSlug = lang === 'pl' ? 'about/' : 'o-mnie/';
       write(path.slice(1) + aboutSlug + 'index.html', layout({
         lang, dict, path: path + aboutSlug, altPath: altPath + altAboutSlug, contact: site.contact, noindex: v.noindex, page: 'about',
         title: `${dict.nav.about} · Aleksandra Stachowicz`, description: site[lang].meta.description,
+        jsonld: [ld({ '@type': 'ProfilePage', url: SITE + path + aboutSlug, inLanguage: lang, mainEntity: person(lang) })],
         body: '<div class="about-page">' + about({ lang, dict, variant: v.id }) + clients({ lang, dict, variant: v.id }) + '</div>' + brand({ lang, dict }),
       }));
+      if (!v.noindex) sitemap.push([path + aboutSlug, altPath + altAboutSlug]);
     }
   }
   // Case study pages: one per project that has content/cases/<slug>.json
@@ -80,13 +97,28 @@ try {
         const altBase = v.id === 'main' ? (lang === 'pl' ? '/en/projects/' : '/projekty/') : (lang === 'pl' ? '/en/selected/projects/' : '/wybrane/projekty/');
         const html = layout({
           lang, dict, path: base + p.slug + '/', altPath: altBase + p.slug + '/', contact: site.contact, noindex: v.noindex, page: 'case',
-          title: `${p.title[lang]} · Aleksandra Stachowicz`, description: c[lang].lead || p.title[lang],
+          title: `${p.title[lang]} · Aleksandra Stachowicz`, description: caseMeta[p.slug]?.[lang] || c[lang].lead || p.title[lang],
+          jsonld: [ld({ '@type': 'CreativeWork', name: p.title[lang], headline: p.title[lang], description: caseMeta[p.slug]?.[lang] || c[lang].lead || p.title[lang], url: SITE + base + p.slug + '/', inLanguage: lang, author: { '@type': 'Person', '@id': SITE + '/#person', name: 'Aleksandra Stachowicz', url: SITE + '/' }, keywords: (p.tags?.[lang] || p.tags || []).join?.(', '), ...(/^\d{4}$/.test(String(p.year)) ? { dateCreated: String(p.year) } : {}) })],
           body: isGsd ? gsdPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isIlmi ? ilmiPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isSaip ? saipPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isBrand ? brandPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isZach ? zachPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isGfx ? graphicsPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : casePage({ lang, project: p, c, next, nextHref: base + next.slug + '/' }),
         });
         write(base.slice(1) + p.slug + '/index.html', html);
+        if (!v.noindex && lang === 'pl') sitemap.push([base + p.slug + '/', altBase + p.slug + '/']);
       }
     });
   }
+  // sitemap (PL+EN pairs), robots, llms.txt
+  const day = new Date().toISOString().slice(0, 10);
+  const pairs = sitemap.filter(([a]) => !a.startsWith('/en/'));
+  const urls = pairs.flatMap(([pl, en]) => [[pl, pl, en], [en, pl, en]]);
+  writeFileSync(join(outDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map(([u, pl, en]) => `  <url><loc>${SITE}${u}</loc><lastmod>${day}</lastmod><xhtml:link rel="alternate" hreflang="pl" href="${SITE}${pl}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}${en}"/></url>`).join('\n')}\n</urlset>\n`);
+  writeFileSync(join(outDir, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /wybrane/\nDisallow: /en/selected/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  const hc = homeCopy.en.about;
+  const caseLines = projects.filter((p) => p.hasCase).map((p) => {
+    let lead = '';
+    lead = caseMeta[p.slug]?.en || ''; try { lead = lead || JSON.parse(readFileSync(join(contentDir, 'cases', p.slug + '.json'), 'utf8')).en.lead || ''; } catch (e) {}
+    return `- [${p.title.en}](${SITE}/en/projects/${p.slug}/)${lead ? ': ' + lead.split('. ')[0].replace(/\.$/, '') + '.' : ''}`;
+  });
+  writeFileSync(join(outDir, 'llms.txt'), `# Aleksandra Stachowicz\n\n> ${hc.p1} ${hc.p2}\n\nPortfolio in Polish (${SITE}/) and English (${SITE}/en/). Contact: ${site.contact.email}, LinkedIn: ${site.contact.linkedin}\n\n## Services\n\n${hc.services.map((x) => `- ${x.t}: ${x.d}`).join('\n')}\n\n## Case studies\n\n${caseLines.join('\n')}\n\n## Pages\n\n- [About](${SITE}/en/about/)\n- [Polish version](${SITE}/)\n`);
   console.log('built');
 } catch (err) {
   console.error(err.message);

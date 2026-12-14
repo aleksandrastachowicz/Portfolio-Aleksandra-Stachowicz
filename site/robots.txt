@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /wybrane/
+Disallow: /en/selected/
+
+Sitemap: https://aleksandra.stachowicz.workers.dev/sitemap.xml

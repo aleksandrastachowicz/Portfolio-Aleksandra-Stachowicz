@@ -72,7 +72,7 @@ export function about({ lang, dict, variant }) {
   const services = dict.home.about.services;
   return `<section class="about" id="about" aria-labelledby="about-title">
   <div class="section-head">
-    <h2 id="about-title">${T('home.about.title')}</h2>
+    <h1 id="about-title" class="about-h">${T('home.about.title')}</h1>
     <p class="kicker">${T('home.about.kicker')}</p>
   </div>
   <div class="about-grid">

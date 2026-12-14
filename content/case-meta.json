@@ -1,0 +1,26 @@
+{
+  "zachmurzenie": {
+    "pl": "Service design dla osób z zaburzeniami afektywnymi: badania, mapa interesariuszy i kampania, która zmniejsza stygmatyzację i zachęca do rozmowy.",
+    "en": "Service design for people with affective disorders: research, a stakeholder map and a campaign that reduces stigma and starts conversations."
+  },
+  "saip": {
+    "pl": "Formularz rejestracji znaku towarowego w portalu SAIP: od regulaminu i danych znaku po prawo pierwszeństwa, statusy i płatność.",
+    "en": "The trademark registration form in the SAIP portal: from the terms and mark details to the priority claim, statuses and payment."
+  },
+  "ilmi": {
+    "pl": "Rejestracja, logowanie, onboarding i dostęp dla gości w aplikacji centrum nauki ilmi, od makiet po gotowy interfejs.",
+    "en": "Registration, login, onboarding and guest access in the ilmi science centre app, from wireframes to finished UI."
+  },
+  "marka-as": {
+    "pl": "Marka osobista od strategii, czyli wizji, misji i wartości, po logo, kolory, typografię i materiały.",
+    "en": "A personal brand from strategy (vision, mission and values) to logo, colours, typography and materials."
+  },
+  "grafika": {
+    "pl": "Rysunki, kolaże i grafiki AI pełne symboli i charakteru, tworzone do druku, komiksów i grafik.",
+    "en": "Drawings, collages and AI art full of symbols and character, made for prints, comics and graphics."
+  },
+  "get-it-done": {
+    "pl": "Aplikacja do zadań, która rozbija przytłaczające rzeczy na małe kroki i nagradza za każdy z nich. Research i UX.",
+    "en": "A to-do app that breaks overwhelming tasks into small steps and rewards each one. Research and UX."
+  }
+}
