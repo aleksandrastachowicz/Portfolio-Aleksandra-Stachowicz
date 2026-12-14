@@ -19,7 +19,21 @@
       "cta": "Masz projekt? Porozmawiajmy.",
       "email_label": "Napisz do mnie",
       "rights": "Wszystkie prawa zastrzeżone.",
-      "linkedin": "LinkedIn"
+      "linkedin": "LinkedIn",
+      "form_title": "Napisz wiadomość",
+      "form_name": "Imię",
+      "form_email": "Twój e-mail",
+      "form_msg": "Wiadomość",
+      "form_send": "Wyślij wiadomość",
+      "form_sending": "Wysyłam…",
+      "form_ok": "Dziękuję! Wiadomość dotarła, odpiszę najszybciej, jak się da.",
+      "form_err": "Nie udało się wysłać. Napisz bezpośrednio na adres obok.",
+      "form_mail_ok": "Otwiera się Twój program pocztowy z gotową wiadomością. Wystarczy kliknąć Wyślij.",
+      "form_invalid": "Uzupełnij imię, poprawny e-mail i wiadomość.",
+      "or": "albo napisz bezpośrednio",
+      "copy": "Kopiuj adres",
+      "copied": "Skopiowano",
+      "subject": "Wiadomość z portfolio"
     }
   },
   "en": {
@@ -42,12 +56,27 @@
       "cta": "Have a project? Let’s talk.",
       "email_label": "Email me",
       "rights": "All rights reserved.",
-      "linkedin": "LinkedIn"
+      "linkedin": "LinkedIn",
+      "form_title": "Send a message",
+      "form_name": "Name",
+      "form_email": "Your email",
+      "form_msg": "Message",
+      "form_send": "Send message",
+      "form_sending": "Sending…",
+      "form_ok": "Thank you! Your message arrived, I’ll reply as soon as I can.",
+      "form_err": "Couldn’t send it. Email me directly at the address alongside.",
+      "form_mail_ok": "Your email app is opening with the message ready. Just press Send.",
+      "form_invalid": "Add your name, a valid email and a message.",
+      "or": "or email me directly",
+      "copy": "Copy address",
+      "copied": "Copied",
+      "subject": "Message from your portfolio"
     }
   },
   "contact": {
     "email": "aleksandra.stachowicz.ux@gmail.com",
     "linkedin": "https://www.linkedin.com/in/aleksandra-stachowicz/",
-    "instagram": "https://www.instagram.com/st.aleksandra.collage/"
+    "instagram": "https://www.instagram.com/st.aleksandra.collage/",
+    "web3forms_key": ""
   }
 }

@@ -65,13 +65,30 @@ ${body}
 </main>
 <footer class="site-footer" id="contact">
   <p class="footer-cta">${T('footer.cta')}</p>
-  <div class="footer-links">
-    <a class="pill pill--big pill--accent" href="mailto:${esc(contact.email)}">${T('footer.email_label')}</a>
-    <a class="pill pill--big" href="${esc(contact.linkedin)}" rel="me noopener" target="_blank">${T('footer.linkedin')} ↗</a>
+  <div class="contact-grid">
+    <form class="contact-form" data-contact data-key="${esc(contact.web3forms_key || '')}" data-to="${esc(contact.email)}" data-subject="${T('footer.subject')}" data-msg-ok="${T('footer.form_ok')}" data-msg-err="${T('footer.form_err')}" data-msg-mail="${T('footer.form_mail_ok')}" data-msg-invalid="${T('footer.form_invalid')}" data-msg-sending="${T('footer.form_sending')}" novalidate>
+      <h2 class="contact-h">${T('footer.form_title')}</h2>
+      <div class="cf-row">
+        <label class="cf-field"><span>${T('footer.form_name')}</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
+        <label class="cf-field"><span>${T('footer.form_email')}</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+      </div>
+      <label class="cf-field"><span>${T('footer.form_msg')}</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+      <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
+      <div class="cf-actions"><button class="pill pill--big pill--accent" type="submit">${T('footer.form_send')}</button><p class="cf-status" role="status" aria-live="polite"></p></div>
+    </form>
+    <div class="contact-direct">
+      <p class="contact-or">${T('footer.or')}</p>
+      <a class="contact-mail" href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>
+      <div class="footer-links">
+        <a class="pill" href="mailto:${esc(contact.email)}">${T('footer.email_label')}</a>
+        <button class="pill" type="button" data-copy="${esc(contact.email)}" data-copied="${T('footer.copied')}">${T('footer.copy')}</button>
+        <a class="pill" href="${esc(contact.linkedin)}" rel="me noopener" target="_blank">${T('footer.linkedin')} ↗</a>
+      </div>
+    </div>
   </div>
-  <p class="footer-email">${esc(contact.email)}</p>
   <p class="footer-meta">© ${new Date().getFullYear()} Aleksandra Stachowicz. ${T('footer.rights')}</p>
 </footer>
+<script src="/assets/js/contact.js" defer></script>
 <script src="/assets/js/theme.js" defer></script>
 <script src="/assets/js/throw.js" defer></script>
 ${page === 'case' ? '<script src="/assets/js/case.js" defer></script>' : `<script type="module" src="/assets/js/logo3d.js"></script>

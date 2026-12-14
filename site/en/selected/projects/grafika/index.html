@@ -173,13 +173,30 @@
 </main>
 <footer class="site-footer" id="contact">
   <p class="footer-cta">Have a project? Let’s talk.</p>
-  <div class="footer-links">
-    <a class="pill pill--big pill--accent" href="mailto:aleksandra.stachowicz.ux@gmail.com">Email me</a>
-    <a class="pill pill--big" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener" target="_blank">LinkedIn ↗</a>
+  <div class="contact-grid">
+    <form class="contact-form" data-contact data-key="" data-to="aleksandra.stachowicz.ux@gmail.com" data-subject="Message from your portfolio" data-msg-ok="Thank you! Your message arrived, I’ll reply as soon as I can." data-msg-err="Couldn’t send it. Email me directly at the address alongside." data-msg-mail="Your email app is opening with the message ready. Just press Send." data-msg-invalid="Add your name, a valid email and a message." data-msg-sending="Sending…" novalidate>
+      <h2 class="contact-h">Send a message</h2>
+      <div class="cf-row">
+        <label class="cf-field"><span>Name</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
+        <label class="cf-field"><span>Your email</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+      </div>
+      <label class="cf-field"><span>Message</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+      <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
+      <div class="cf-actions"><button class="pill pill--big pill--accent" type="submit">Send message</button><p class="cf-status" role="status" aria-live="polite"></p></div>
+    </form>
+    <div class="contact-direct">
+      <p class="contact-or">or email me directly</p>
+      <a class="contact-mail" href="mailto:aleksandra.stachowicz.ux@gmail.com">aleksandra.stachowicz.ux@gmail.com</a>
+      <div class="footer-links">
+        <a class="pill" href="mailto:aleksandra.stachowicz.ux@gmail.com">Email me</a>
+        <button class="pill" type="button" data-copy="aleksandra.stachowicz.ux@gmail.com" data-copied="Copied">Copy address</button>
+        <a class="pill" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
   </div>
-  <p class="footer-email">aleksandra.stachowicz.ux@gmail.com</p>
   <p class="footer-meta">© 2026 Aleksandra Stachowicz. All rights reserved.</p>
 </footer>
+<script src="/assets/js/contact.js" defer></script>
 <script src="/assets/js/theme.js" defer></script>
 <script src="/assets/js/throw.js" defer></script>
 <script src="/assets/js/case.js" defer></script>
