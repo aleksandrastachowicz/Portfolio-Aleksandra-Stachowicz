@@ -64,7 +64,7 @@ export function graphics({ lang, dict }) {
 }
 
 export function intro({ frames }) {
-  return `<div class="intro" id="intro" aria-hidden="true" data-frames='${esc(JSON.stringify(frames))}'><div class="intro-row"><span>A</span><span class="intro-slot"></span><span>S</span></div></div>`;
+  return `<div class="intro" id="intro" aria-hidden="true" data-frames='${esc(JSON.stringify(frames))}'><div class="intro-row"><span>A</span><span class="intro-slot"><svg class="intro-draw" viewBox="0 0 120 120" aria-hidden="true"><path d="M22 86c8-30 22-52 38-54 18-2 16 26 0 30-14 4-22-14-8-26 16-14 40-4 44 18 3 18-10 32-28 30"/></svg></span><span>S</span></div></div>`;
 }
 
 export function about({ lang, dict, variant }) {

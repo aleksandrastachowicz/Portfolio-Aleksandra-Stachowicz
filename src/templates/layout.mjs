@@ -1,4 +1,6 @@
 import { t, esc } from '../i18n.mjs';
+import { readFileSync } from 'node:fs';
+const INTRO_FRAMES = JSON.parse(readFileSync(new URL('../../content/intro-frames.json', import.meta.url), 'utf8'));
 
 // Sets the theme before first paint: saved choice, else dark (site default).
 const themeInit = `(function(){var t='dark';try{var s=localStorage.getItem('as-theme');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.dataset.theme=t;})();`;
@@ -20,7 +22,7 @@ export function layout({ lang, dict, title, description, path, altPath, body, co
 <link rel="alternate" hreflang="en" href="${hrefEn}">
 <meta name="color-scheme" content="dark light">
 <script>${themeInit}</script>
-<link rel="preload" href="/assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>${page === 'home' ? `\n<script>try{if(sessionStorage.getItem('as-intro')!=='1')${JSON.stringify(INTRO_FRAMES)}.forEach(function(s,i){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=s;if(i<4)l.fetchPriority='high';document.head.appendChild(l)})}catch(e){}</script>` : ''}
 <link rel="stylesheet" href="/assets/css/tokens.css">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/work.css">${page === 'case' ? '\n<link rel="stylesheet" href="/assets/css/case.css">' : ''}
