@@ -14,12 +14,12 @@ Portfolio in Polish (https://aleksandra.stachowicz.workers.dev/) and English (ht
 ## Case studies
 
 - [Service design on affective disorders](https://aleksandra.stachowicz.workers.dev/en/projects/zachmurzenie/): Service design for people with affective disorders: research, a stakeholder map and a campaign that reduces stigma and starts conversations.
-- [Visual identity and brand strategy](https://aleksandra.stachowicz.workers.dev/en/projects/marka-as/): A personal brand from strategy (vision, mission and values) to logo, colours, typography and materials.
-- [Collages, AI art and the quirks](https://aleksandra.stachowicz.workers.dev/en/projects/grafika/): Drawings, collages and AI art full of symbols and character, made for prints, comics and graphics.
 - [Trademark registration in a government system](https://aleksandra.stachowicz.workers.dev/en/projects/saip/): The trademark registration form in the SAIP portal: from the terms and mark details to the priority claim, statuses and payment.
 - [App sign-in and onboarding](https://aleksandra.stachowicz.workers.dev/en/projects/ilmi/): Registration, login, onboarding and guest access in the ilmi science centre app, from wireframes to finished UI.
 - [Everyday Expenses Programme, verification and online power of attorney](https://aleksandra.stachowicz.workers.dev/en/projects/siepomaga/): Help from Siepomaga reaches people at the hardest moments of their lives, so it can't wait for paper, a call to the Foundation or a manual check.
 - [An app that breaks tasks into steps](https://aleksandra.stachowicz.workers.dev/en/projects/get-it-done/): A to-do app that breaks overwhelming tasks into small steps and rewards each one.
+- [Visual identity and brand strategy](https://aleksandra.stachowicz.workers.dev/en/projects/marka-as/): A personal brand from strategy (vision, mission and values) to logo, colours, typography and materials.
+- [Collages, AI art and the quirks](https://aleksandra.stachowicz.workers.dev/en/projects/grafika/): Drawings, collages and AI art full of symbols and character, made for prints, comics and graphics.
 
 ## Pages
 
