@@ -1526,3 +1526,11 @@
 @media (min-width:821px) and (max-width:1100px){.sp-hero .gh-stage{left:44%}.sp-hero .gh-stage>.sh-pill:not(.id){display:none}}
 @media (min-width:1101px){.sp-hero .gh-stage>.sh-pill:not(.id){left:60%;top:58%}}
 @media (min-width:1101px){.sp-hero .gh-stage>.sh-pill:not(.id){left:52%;top:62%}}
+/* Siepomaga hero, calmer: two screens side by side and one receipt, nothing stacked */
+@media (min-width:821px){
+  .sp-hero .gh-stage>.gh-scr.a{left:4%;top:5%}
+  .sp-hero .gh-stage>.gh-scr.b{left:54%;top:9%}
+  .sp-hero .gh-stage>.sh-rc{left:30%;top:auto;bottom:-2%}
+}
+@media (max-width:820px){.sp-hero .gh-stage{height:clamp(430px,118vw,560px)}.sp-hero .gh-scr.a{left:4%;top:2%}.sp-hero .gh-scr.b{right:4%;top:6%}.sh-rc{left:24%;bottom:0}}
+@media (max-width:820px){.sp-hero .gh-stage{height:clamp(500px,140vw,640px)}.sp-hero .gh-stage>.sh-rc{bottom:2%}}
