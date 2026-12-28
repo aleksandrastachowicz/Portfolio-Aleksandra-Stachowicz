@@ -578,3 +578,8 @@
     a.querySelector('.gd-imp-v').dataset.v = b.dataset.bv;
   })));
 })();
+
+// GSD hero: click a task card to tick it off (a throw is not a click)
+document.querySelectorAll('[data-tick]').forEach(function (c) {
+  c.addEventListener('click', function () { if (!c.dataset.moved) c.classList.toggle('on'); });
+});

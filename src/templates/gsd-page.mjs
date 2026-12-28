@@ -9,6 +9,10 @@ const S3 = (n) => `/assets/img/cases/gsd3/${n}.webp`;
 const WEEK = [['Pn', 'Mon', 0], ['Wt', 'Tue', 70], ['Śr', 'Wed', 150], ['Cz', 'Thu', 200], ['Pt', 'Fri', 170], ['So', 'Sat', 70], ['Nd', 'Sun', 0]];
 // emotion along the customer journey, 1 (low) to 5 (high), read off the journey map
 const MOOD = [2, 4, 4, 5, 4, 5, 4, 3, 5, 5, 4, 4];
+// one foot drawn in code, as on the app's step badge (right foot; mirror it for the left)
+const FOOT = '<path d="M10 9C16 9 19.5 13.5 18.6 19.5C17.9 24 14.6 25.4 14.6 29.6C14.6 33.4 12 35.6 8.8 35.2C5.2 34.8 4.2 31.2 5 27C5.8 22.8 3.6 19 3.6 14.6C3.6 11.2 6.4 9 10 9Z"/><ellipse cx="5.2" cy="4.4" rx="3" ry="3.6"/><circle cx="10.4" cy="2.6" r="2.2"/><circle cx="14.6" cy="3.2" r="1.9"/><circle cx="18" cy="5" r="1.6"/><circle cx="20.4" cy="7.8" r="1.3"/>';
+const FEET = `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" class="bg"/><g class="ft"><g transform="translate(30 10) rotate(10) scale(.78)">${FOOT}</g><g transform="translate(26 26) rotate(-6) scale(-.78 .78)">${FOOT}</g></g></svg>`;
+const STEP = (left) => `<svg viewBox="0 0 24 38" aria-hidden="true"><g${left ? ' transform="translate(24 0) scale(-1 1)"' : ''}>${FOOT}</g></svg>`;
 
 const T = {
   pl: {
@@ -25,6 +29,7 @@ const T = {
       ['Rozwój', 'Wskaźniki, kolejne iteracje i testy.'],
     ],
     resL: 'Research',
+    heroHint: 'Złap ekran albo kartę i rzuć. Kliknij zadanie, żeby je odhaczyć.',
     stats: [['5', 'osób w wywiadach i testach'], ['4', 'aplikacje w analizie konkurencji'], ['6', 'hipotez do sprawdzenia'], ['9', 'obszarów w notatkach z testów']],
     deskT: 'Analiza konkurencji',
     deskX: 'Przejrzałyśmy aplikacje do produktywności, opinie ich użytkowników i trendy, żeby znaleźć miejsce dla naszej.',
@@ -117,6 +122,7 @@ const T = {
       ['Working with a developer', 'Making sure the app matched the design.'],
       ['Development', 'KPIs, further iterations and tests.'],
     ],
+    heroHint: 'Grab a screen or a card and throw it. Click a task to tick it off.',
     resL: 'Research',
     stats: [['5', 'people in interviews and tests'], ['4', 'apps in the competitive analysis'], ['6', 'hypotheses to check'], ['9', 'areas in the test notes']],
     deskT: 'Competitive analysis',
@@ -209,12 +215,21 @@ export function gsdPage({ lang, project, next, nextHref }) {
   const list = (xs) => `<ul class="gs-list">${xs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 
   const hero = `
-  <header class="cs-hero gd-hero">
+  <header class="cs-hero gd-hero" data-throw-area>
     <div class="cs-hero-text">
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
+      <p class="gh-hint">${esc(L.heroHint)}</p>
     </div>
-    <div class="gd-float" aria-hidden="true">${img('t-main0', 'g1')}${img('t-main1', 'g2')}${img('t-congrats', 'g3')}${img('t-check', 'g4')}</div>
+    <div class="gh-stage" aria-hidden="true">
+      <span class="gh-scr a" data-throw>${scr('step1')}</span>
+      <span class="gh-scr b" data-throw>${scr('home1')}</span>
+      <span class="gh-feet" data-throw>${FEET}</span>
+      <span class="gh-card gh-steps" data-throw><span class="t">${STEP(false)}Beat Procrastination<b>★</b></span><span class="bar"><i></i></span><span class="dots">${[1, 2, 3, 4, 5, 6, 7].map((n) => `<i${n <= 3 ? ' class="on"' : ''}>${n}</i>`).join('')}</span></span>
+      <span class="gh-card gh-check on" data-throw data-tick><span>Identify potential distractions</span><i></i></span>
+      <span class="gh-card gh-check c2" data-throw data-tick><span>Turn off non-essential notifications</span><i></i></span>
+      <span class="gh-pts" data-throw>+35 points</span>
+    </div>
   </header>`;
 
   const intro = `
@@ -226,7 +241,7 @@ export function gsdPage({ lang, project, next, nextHref }) {
   const problem = sec(J.problem.label, `<h3 class="cs-h3 gd-big" data-reveal>${esc(J.problem.statement)}</h3><p class="cs-text" data-reveal>${esc(J.problem.text)}</p>`);
 
   const process = sec(L.procL, `${h3(L.procT)}
-    <ol class="gs-proc">${L.proc.map(([h, x]) => `<li><b>${esc(h)}</b><span>${esc(x)}</span></li>`).join('')}</ol>`);
+    <ol class="gs-proc">${L.proc.map(([h, x], i) => `<li data-reveal>${STEP(i % 2 === 0)}<b>${esc(h)}</b><span>${esc(x)}</span></li>`).join('')}</ol>`);
 
   // the journey line: 12 points, emotion 1 to 5
   const jW = 1200, jH = 220, px = (i) => 50 + i * ((jW - 100) / 11), py = (v) => 30 + (5 - v) * ((jH - 60) / 4);
@@ -242,7 +257,6 @@ export function gsdPage({ lang, project, next, nextHref }) {
     </div>`;
 
   const research = sec(L.resL, `
-    <dl class="gs-stats">${L.stats.map(([n, t]) => `<div><dt>${esc(n)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl>
 
     <div class="gs-block">${h4(L.deskT)}<p class="cs-text">${esc(L.deskX)}</p>
       <ul class="gs-apps">${L.desk.map(([a, x]) => `<li><b>${esc(a)}</b><span>${esc(x)}</span></li>`).join('')}</ul>

@@ -1321,3 +1321,89 @@
 .gsd .gs-screens .gs-screen{flex:1 1 0;width:auto;max-width:210px}
 @media (max-width:820px){.gsd .gd-fp{grid-template-columns:minmax(0,1fr)}.gsd .gs-screens{gap:10px}}
 @media (max-width:820px){.gs-imp.wide .gs-ba figure:first-child .gs-screen{max-width:200px}}
+/* GSD hero: whole screens and the app's own pieces, coded, all throwable */
+.gd-hero .gd-float{display:none}
+.gh-hint{margin:16px 0 0;font-size:.875rem;font-weight:500;color:rgba(251,251,251,.82);max-width:34ch}
+.gh-stage{position:absolute;top:0;right:0;bottom:0;width:60%;z-index:2}
+.gh-stage>*{position:absolute;cursor:grab;touch-action:none;user-select:none;animation:gdFloat 8s ease-in-out infinite}
+.gh-stage>.grabbing{cursor:grabbing;animation-play-state:paused}
+.gh-scr{width:clamp(180px,18vw,240px);border-radius:26px;overflow:hidden;background:#FBFBF7;box-shadow:0 30px 60px rgba(0,40,40,.38)}
+.gh-scr img{display:block;width:100%;height:auto;pointer-events:none}
+.gh-scr.a{right:33%;top:12%;--rot:-6deg;animation-delay:-2s}
+.gh-scr.b{right:7%;top:9%;--rot:5deg;animation-delay:-5s}
+.gh-feet{width:clamp(72px,7vw,100px);left:4%;top:7%;--rot:-10deg;animation-delay:-1s;filter:drop-shadow(0 14px 22px rgba(0,40,40,.35))}
+.gh-feet svg{display:block;width:100%;height:auto}
+.gh-feet .bg{fill:#17736C}.gh-feet .ft{fill:#FBFBFB}
+.gh-card{display:block;background:#FBFBF7;color:#1B4D3E;border-radius:14px;box-shadow:0 18px 36px rgba(0,40,40,.3);font:700 .9375rem/1.3 var(--font-body)}
+.gh-steps{width:clamp(250px,23vw,300px);padding:14px 16px 16px;left:0;bottom:15%;--rot:-4deg;animation-delay:-3s}
+.gh-steps .t{display:flex;align-items:center;gap:8px;font-size:1rem}
+.gh-steps .t svg{width:14px;height:auto;fill:#17736C}
+.gh-steps .t b{margin-left:auto;color:#F2B544;font-size:1.25rem;line-height:1}
+.gh-steps .bar{display:block;height:8px;margin:10px 0 12px;border-radius:8px;background:#D6EDE4;overflow:hidden}
+.gh-steps .bar i{display:block;width:42%;height:100%;border-radius:8px;background:#3E9B5F}
+.gh-steps .dots{display:flex;justify-content:space-between;position:relative}
+.gh-steps .dots::before{content:"";position:absolute;left:8px;right:8px;top:50%;height:2px;background:#3E9B5F}
+.gh-steps .dots i{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:2px solid #3E9B5F;background:#FBFBF7;color:#3E9B5F;font:800 .75rem/1 var(--font-body);font-style:normal}
+.gh-steps .dots i.on{background:#3E9B5F;color:#FBFBF7}
+.gh-check{display:flex;align-items:center;gap:14px;width:clamp(220px,20vw,264px);padding:14px 16px;--rot:3deg}
+.gh-check span{flex:1}
+.gh-check i{flex:none;width:22px;height:22px;border-radius:5px;border:2px solid #2B6E66;position:relative;transition:background-color .15s ease}
+.gh-check.on span{text-decoration:line-through;text-decoration-thickness:2px;color:#4F7D72}
+.gh-check.on i{background:#17736C;border-color:#17736C}
+.gh-check.on i::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #FBFBF7;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.gh-check{right:2%;bottom:7%;animation-delay:-4s}
+.gh-check.c2{right:auto;left:8%;bottom:auto;top:38%;--rot:-3deg;animation-delay:-6s}
+.gh-pts{left:36%;top:4%;padding:8px 14px;border-radius:999px;background:#E8FFAA;color:#0F0F0F;font:800 .9375rem/1 var(--font-body);--rot:-8deg;animation-delay:-7s;box-shadow:0 12px 24px rgba(0,40,40,.25)}
+@media (max-width:820px){
+  .gd-hero.cs-hero{display:flex;flex-direction:column;aspect-ratio:auto;height:auto;min-height:0}
+  .gh-stage{position:relative;width:100%;height:clamp(470px,128vw,600px);margin-top:4px}
+  .gh-scr{width:min(42vw,210px);border-radius:20px}
+  .gh-scr.a{right:auto;left:5%;top:8%}
+  .gh-scr.b{right:5%;top:4%}
+  .gh-feet{width:64px;left:auto;right:40%;top:0}
+  .gh-pts{left:4%;top:1%}
+  .gh-steps{left:4%;bottom:7%;width:min(74vw,280px)}
+  .gh-check{right:3%;bottom:1%;width:min(64vw,240px)}
+  .gh-check.c2{display:none}
+}
+@media (prefers-reduced-motion:reduce){.gh-stage>*{animation:none;transform:rotate(var(--rot))}}
+/* process as a trail of steps */
+.gs-proc{gap:36px 20px}
+.gs-proc li{border-top:0;padding-top:0;align-content:start}
+.gs-proc li svg{width:22px;height:auto;fill:var(--gt2);margin-bottom:6px;transform:rotate(12deg)}
+.gs-proc li:nth-child(even){margin-top:28px}
+.gs-proc li:nth-child(even) svg{transform:rotate(-12deg)}
+.gs-proc li:nth-child(n+5) svg{fill:#2FA79C}
+[data-theme="light"] .gs-proc li svg{fill:#17736C}
+.gs-proc b{font-size:1.0625rem}
+/* research: each method is its own block with a sticker heading */
+.gs-block{margin-top:clamp(88px,9vw,140px);padding-top:0}
+.gs-block:first-child{margin-top:0}
+.gs-block>.gs-h{display:inline-block;margin:0 0 20px;padding:10px 18px 12px;border-radius:14px;background:var(--st,#E8FFAA);color:#0F0F0F;font:800 clamp(1.5rem,2.4vw,2.125rem)/1.1 var(--font-display);letter-spacing:-.02em;transform:rotate(var(--sr,-1.5deg))}
+.gs-block:nth-child(2){--st:#FFC9DA;--sr:1.2deg}
+.gs-block:nth-child(3){--st:#E8D4FE;--sr:-1deg}
+.gs-block:nth-child(4){--st:#A0CCFF;--sr:1.5deg}
+.gs-block:nth-child(5){--st:#9ED8D0;--sr:-1.4deg}
+.gs-block:nth-child(6){--st:#FFE29A;--sr:1deg}
+.gs-block:nth-child(7){--st:#FFC9DA;--sr:-1.2deg}
+/* hero layout v2: the stage covers the hero, pieces sit in the empty areas around the title */
+.gh-stage{left:0;width:100%}
+.gh-scr.a{right:auto;left:50%;top:13%}
+.gh-scr.b{right:auto;left:74%;top:8%}
+.gh-pts{left:69%;top:4%}
+.gh-feet{left:6%;top:auto;bottom:10%}
+.gh-steps{left:19%;bottom:9%}
+.gh-check{right:auto;left:42%;bottom:4%}
+.gh-check.c2{left:73%;top:auto;bottom:6%}
+@media (max-width:1100px){.gh-scr.a{left:44%}.gh-scr.b{left:70%}.gh-steps{left:4%;bottom:26%}.gh-feet{left:6%;bottom:6%}.gh-check{left:22%}.gh-check.c2{left:62%}}
+@media (max-width:820px){
+  .gh-stage{height:clamp(460px,130vw,620px)}
+  .gh-scr.a{left:5%;top:9%}
+  .gh-scr.b{left:auto;right:5%;top:5%}
+  .gh-pts{left:3%;top:1%}
+  .gh-feet{left:auto;right:41%;top:0;bottom:auto}
+  .gh-steps{left:5%;bottom:3%}
+  .gh-check,.gh-check.c2{display:none}
+}
+@media (min-width:1101px){.gh-check{left:47%;bottom:5%}}
+.gs-apps li{align-content:start}
