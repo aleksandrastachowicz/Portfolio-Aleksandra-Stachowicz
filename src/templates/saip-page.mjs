@@ -148,7 +148,7 @@ export function saipPage({ lang, project, next, nextHref }) {
   const hero = `
   <header class="cs-hero sp-hero">
     <div class="cs-hero-text">
-      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
+      <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
     <div class="sp-stack" aria-hidden="true">${browser('saip-priority', 's1')}${browser('saip-mark-info', 's2')}${browser('saip-confirmation', 's3')}</div>

@@ -22,67 +22,93 @@
 <link rel="icon" href="/assets/img/logo-as.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://aleksandra.stachowicz.workers.dev/en/about/","inLanguage":"en","mainEntity":{"@type":"Person","@id":"https://aleksandra.stachowicz.workers.dev/#person","name":"Aleksandra Stachowicz","jobTitle":"UX designer","description":"I’m Aleksandra, a UX designer with 5 years of experience designing and researching digital products. I design features end to end, from the first research to release. My work is grounded in research: interviews, usability tests and UX audits I’ve run for clients in Poland and the MENA region. Beyond UX, I create visual identities, graphics and illustrations.","url":"https://aleksandra.stachowicz.workers.dev/en/","image":"https://aleksandra.stachowicz.workers.dev/assets/img/about-1280.webp","email":"mailto:aleksandra.stachowicz.ux@gmail.com","sameAs":["https://www.linkedin.com/in/aleksandra-stachowicz/","https://www.instagram.com/st.aleksandra.collage/"],"knowsAbout":["UX design","UX research","Usability testing","UX audits","Product design","Service design","Visual identity","Illustration"],"knowsLanguage":["pl","en"]}}</script>
 <meta name="color-scheme" content="dark light">
-<script>(function(){var t='light';try{var s=localStorage.getItem('as-theme');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.dataset.theme=t;document.documentElement.classList.add('js');})();</script>
-<link rel="preload" href="/assets/fonts/Inter-Bold.woff" as="font" type="font/woff" crossorigin>
+<script>(function(){var t='dark';try{var s=localStorage.getItem('as-theme-v2');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.dataset.theme=t;})();</script>
+<link rel="preload" href="/assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/css/tokens.css">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/work.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
 </head>
-<body class="page-about">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="site-header-in">
-  <a class="site-brand" href="/en/" aria-label="Aleksandra Stachowicz, home"></a>
+  <a class="site-brand" href="/en/" aria-label="Aleksandra Stachowicz — start"></a>
   <nav class="site-nav" aria-label="Main">
-    <a class="nav-link" href="/en/#projects">Work</a>
-    <a class="nav-link" href="/en/projects/grafika/">Graphics</a>
-    <a class="nav-link" href="/en/about/" aria-current="page">About</a>
+    <a href="/en/#projects">Work</a>
+    <a href="/en/projects/grafika/">Graphics</a>
+    <a href="/en/about/" aria-current="page">About</a>
+    <a class="pill" href="#contact">Contact</a>
     <a class="lang" href="/o-mnie/" hreflang="pl" lang="pl" aria-label="Wersja polska">PL</a>
     <button class="theme-toggle" type="button" data-label-light="Switch to light mode" data-label-dark="Switch to dark mode" aria-label="Switch to light mode">
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
-    <a class="btn" href="#contact">Email me</a>
   </nav>
-  </div>
 </header>
 <main id="main">
 <div class="about-page"><section class="about" id="about" aria-labelledby="about-title">
-  <div class="container about-grid">
-    <div class="about-photo"><img src="/assets/img/about-640.webp" srcset="/assets/img/about-640.webp 640w, /assets/img/about-1280.webp 1280w" sizes="(max-width: 60rem) 92vw, 40vw" width="1280" height="1600" alt="Aleksandra Stachowicz" decoding="async"></div>
+  <div class="section-head">
+    <h1 id="about-title" class="about-h">About</h1>
+    <p class="kicker">UX &amp; Visual Designer</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-photo"><img src="/assets/img/about-640.webp" srcset="/assets/img/about-640.webp 640w, /assets/img/about-1280.webp 1280w" sizes="(max-width: 820px) 90vw, 45vw" width="1280" height="1600" alt="Aleksandra Stachowicz" loading="lazy" decoding="async"></div>
     <div class="about-text">
-      <h1 id="about-title">About</h1>
-      <p class="lead">I’m Aleksandra, a UX designer with 5 years of experience designing and researching digital products.</p>
+      <p class="about-lead">I’m Aleksandra, a UX designer with 5 years of experience designing and researching digital products.</p>
       <p>I design features end to end, from the first research to release. My work is grounded in research: interviews, usability tests and UX audits I’ve run for clients in Poland and the MENA region. Beyond UX, I create visual identities, graphics and illustrations.</p>
-      <h2 class="about-sub">How I can help</h2>
-      <ol class="services"><li><span class="s-t">UX research</span><span class="s-d">Interviews, usability tests and data analysis turned into concrete design decisions.</span></li><li><span class="s-t">Product design</span><span class="s-d">Information architecture, flows and interfaces for products with many roles. From the process map to the prototype.</span></li><li><span class="s-t">Visual identity</span><span class="s-d">Strategy, logo, colour and type that add up to one consistent, recognisable system.</span></li><li><span class="s-t">Illustration</span><span class="s-d">Original characters and graphics that make a brand recognisable.</span></li></ol>
+      <h3 class="label">How I can help</h3>
+      <ol class="services"><li><span class="num">01</span><strong>UX research</strong><span>Interviews, usability tests and data analysis turned into concrete design decisions.</span></li><li><span class="num">02</span><strong>Product design</strong><span>Information architecture, flows and interfaces for products with many roles. From the process map to the prototype.</span></li><li><span class="num">03</span><strong>Visual identity</strong><span>Strategy, logo, colour and type that add up to one consistent, recognisable system.</span></li><li><span class="num">04</span><strong>Illustration</strong><span>Original characters and graphics that make a brand recognisable.</span></li></ol>
     </div>
   </div>
 </section><section class="clients" aria-labelledby="clients-title">
-  <div class="container cl-grid">
-    <h2 id="clients-title">I’ve worked with</h2>
-    <ul class="logos" role="list"><li><img class="" src="/assets/img/logos/crafton.png" alt="Crafton" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/saip.png" alt="Saudi Authority for Intellectual Property" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/siepomaga.png" alt="Siepomaga" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/bsh.png" alt="BSH" loading="lazy" decoding="async"></li><li><img class="sq" src="/assets/img/logos/swps.png" alt="Uniwersytet SWPS" loading="lazy" decoding="async"></li><li><img class="sq" src="/assets/img/logos/akademia.png" alt="Akademia Lidera Przyszłości" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/your-way.png" alt="Your Way" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/gmaro.png" alt="GMARO Magazine" loading="lazy" decoding="async"></li><li><img class="sq" src="/assets/img/logos/kids-code-fun.png" alt="Kids Code Fun" loading="lazy" decoding="async"></li></ul>
+  <h2 class="label" id="clients-title">I’ve worked with</h2>
+  <div class="marquee"><ul class="logo-row"><li><img class="" src="/assets/img/logos/crafton.png" alt="Crafton" loading="lazy"></li><li><img class="" src="/assets/img/logos/saip.png" alt="Saudi Authority for Intellectual Property" loading="lazy"></li><li><img class="" src="/assets/img/logos/siepomaga.png" alt="Siepomaga" loading="lazy"></li><li><img class="" src="/assets/img/logos/bsh.png" alt="BSH" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/swps.png" alt="Uniwersytet SWPS" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/akademia.png" alt="Akademia Lidera Przyszłości" loading="lazy"></li><li><img class="" src="/assets/img/logos/your-way.png" alt="Your Way" loading="lazy"></li><li><img class="" src="/assets/img/logos/gmaro.png" alt="GMARO Magazine" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/kids-code-fun.png" alt="Kids Code Fun" loading="lazy"></li></ul><ul class="logo-row" aria-hidden="true"><li><img class="" src="/assets/img/logos/crafton.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/saip.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/siepomaga.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/bsh.png" alt="" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/swps.png" alt="" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/akademia.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/your-way.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/gmaro.png" alt="" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/kids-code-fun.png" alt="" loading="lazy"></li></ul></div>
+</section></div><section class="brand" id="brand" aria-labelledby="brand-title">
+  <div class="section-head">
+    <h2 id="brand-title">AS Brand</h2>
+    <p class="kicker">Visual identity and brand strategy</p>
   </div>
-</section></div>
+  <div class="brand-grid">
+    <div class="logo-stage" data-logo3d>
+      <span class="logo-fallback" role="img" aria-label="AS logo"></span>
+      <p class="stage-hint">Move your cursor or finger to turn the logo</p>
+    </div>
+    <div class="brand-side">
+      <p class="brand-lead">I designed the whole brand, from strategy to applications: vision, mission and values, the logo, the colour system, typography and the materials it all lives in.</p>
+      <dl class="pillars"><div><dt>Strategy</dt><dd>Vision, mission and five values: empathy, transparency, collaboration, innovation and customer satisfaction.</dd></div><div><dt>Identity</dt><dd>The AS logo with its joined mark, 6 primary and 6 pastel colours, and type built on Inter.</dd></div><div><dt>Applications</dt><dd>Business cards, posters, merch and illustrations: the quirky characters that give the brand its personality.</dd></div></dl>
+      <a class="pill pill--accent" href="/en/projects/marka-as/">See the full brand project →</a>
+      <h3 class="label">Logo versions</h3>
+      <div class="variants">
+        <span class="variant v-night"></span><span class="variant v-white"></span><span class="variant v-rose"></span>
+      </div>
+      <h3 class="label">Primary colours</h3>
+      <ul class="swatches"><li><span class="sw" style="--c:#CA005C"></span><span class="sw-name">Rose Red</span><span class="sw-hex">#CA005C</span></li><li><span class="sw" style="--c:#F60D78"></span><span class="sw-name">Rose</span><span class="sw-hex">#F60D78</span></li><li><span class="sw" style="--c:#FFCADE"></span><span class="sw-name">Fairy Tale</span><span class="sw-hex">#FFCADE</span></li><li><span class="sw" style="--c:#FBFBFB"></span><span class="sw-name">White</span><span class="sw-hex">#FBFBFB</span></li><li><span class="sw" style="--c:#B8B8B8"></span><span class="sw-name">Silver</span><span class="sw-hex">#B8B8B8</span></li><li><span class="sw" style="--c:#0F0F0F"></span><span class="sw-name">Night</span><span class="sw-hex">#0F0F0F</span></li></ul>
+      <h3 class="label">Scale</h3>
+      <div class="scale"><span class="scale-item"><span class="logo-mask" style="--s:16px"></span><small>16px</small></span><span class="scale-item"><span class="logo-mask" style="--s:32px"></span><small>32px</small></span><span class="scale-item"><span class="logo-mask" style="--s:64px"></span><small>64px</small></span><span class="scale-item"><span class="logo-mask" style="--s:128px"></span><small>128px</small></span></div>
+    </div>
+  </div>
+</section>
 </main>
 <footer class="site-footer" id="contact">
-  <p class="footer-cta" data-split>Have a project? Let’s talk.</p>
+  <p class="footer-cta">Have a project? Let’s talk.</p>
   <div class="contact-grid">
     <form class="contact-form" data-contact data-key="" data-to="aleksandra.stachowicz.ux@gmail.com" data-subject="Message from your portfolio" data-msg-ok="Thank you! Your message arrived, I’ll reply as soon as I can." data-msg-err="Couldn’t send it. Email me directly at the address alongside." data-msg-mail="Your email app is opening with the message ready. Just press Send." data-msg-invalid="Add your name, a valid email and a message." data-msg-sending="Sending…" novalidate>
       <h2 class="contact-h">Send a message</h2>
       <div class="cf-row">
-        <div class="cf-field"><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="cf-name-err"><p class="cf-err" id="cf-name-err" data-msg="Enter your name."></p></div>
-        <div class="cf-field"><label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="cf-email-err"><p class="cf-err" id="cf-email-err" data-msg-empty="Enter your email address." data-msg="This email address looks incomplete, check the @ and the domain."></p></div>
+        <label class="cf-field"><span>Name</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
+        <label class="cf-field"><span>Your email</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
       </div>
-      <div class="cf-field"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="5" required maxlength="5000" aria-describedby="cf-msg-err"></textarea><p class="cf-err" id="cf-msg-err" data-msg="Write a few words of your message."></p></div>
+      <label class="cf-field"><span>Message</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
       <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
-      <div class="cf-actions"><button class="btn btn--big btn--primary" type="submit">Send message</button><p class="cf-status" role="status" aria-live="polite"></p></div>
+      <div class="cf-actions"><button class="pill pill--big pill--accent" type="submit">Send message</button><p class="cf-status" role="status" aria-live="polite"></p></div>
     </form>
     <div class="contact-direct">
       <p class="contact-or">or email me directly</p>
       <a class="contact-mail" href="mailto:aleksandra.stachowicz.ux@gmail.com">aleksandra.stachowicz.ux@gmail.com</a>
       <div class="footer-links">
-                <button class="btn" type="button" data-copy="aleksandra.stachowicz.ux@gmail.com" data-copied="Copied">Copy address</button>
-        <a class="btn" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener">LinkedIn</a>
+        <a class="pill" href="mailto:aleksandra.stachowicz.ux@gmail.com">Email me</a>
+        <button class="pill" type="button" data-copy="aleksandra.stachowicz.ux@gmail.com" data-copied="Copied">Copy address</button>
+        <a class="pill" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener" target="_blank">LinkedIn ↗</a>
       </div>
     </div>
   </div>
@@ -90,9 +116,12 @@
 </footer>
 <script src="/assets/js/contact.js" defer></script>
 <script src="/assets/js/theme.js" defer></script>
-<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/throw.js" defer></script>
+<script type="module" src="/assets/js/logo3d.js"></script>
+<script type="module" src="/assets/js/hero3d.js"></script>
 <script src="/assets/js/tiles.js" defer></script>
 <script src="/assets/js/intro.js" defer></script>
+<script src="/assets/js/swirls.js" defer></script>
 <button type="button" class="to-top" aria-label="Back to top"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>(function(){var b=document.querySelector('.to-top');if(!b)return;var f=function(){b.classList.toggle('show',scrollY>innerHeight*1.2)};addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});var t=document.querySelector('.skip');});})();</script>
 </body>

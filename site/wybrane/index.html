@@ -22,189 +22,170 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/img/logo-as.svg" type="image/svg+xml">
 <meta name="color-scheme" content="dark light">
-<script>(function(){var t='light';try{var s=localStorage.getItem('as-theme');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.dataset.theme=t;document.documentElement.classList.add('js');})();</script>
-<link rel="preload" href="/assets/fonts/Inter-Bold.woff" as="font" type="font/woff" crossorigin>
+<script>(function(){var t='dark';try{var s=localStorage.getItem('as-theme-v2');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.dataset.theme=t;})();</script>
+<link rel="preload" href="/assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>
 <script>try{if(sessionStorage.getItem('as-intro')!=='1')["/assets/img/intro/w-rd25.webp","/assets/img/intro/w-rd26.webp","/assets/img/intro/w-rd23.webp","/assets/img/intro/w-rd24.webp","/assets/img/intro/w-rd27.webp","/assets/img/intro/w-rd21.webp","/assets/img/intro/w-rd22.webp","/assets/img/intro/w-rd28.webp"].forEach(function(s,i){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=s;if(i<4)l.fetchPriority='high';document.head.appendChild(l)})}catch(e){}</script>
 <link rel="stylesheet" href="/assets/css/tokens.css">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/work.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
 </head>
-<body class="page-home">
+<body>
 <a class="skip" href="#main">Przejdź do treści</a>
 <header class="site-header">
-  <div class="site-header-in">
-  <a class="site-brand" href="/" aria-label="Aleksandra Stachowicz, strona główna"></a>
+  <a class="site-brand" href="/" aria-label="Aleksandra Stachowicz — start"></a>
   <nav class="site-nav" aria-label="Główna">
-    <a class="nav-link" href="/#projects">Projekty</a>
-    <a class="nav-link" href="/projekty/grafika/">Grafika</a>
-    <a class="nav-link" href="/o-mnie/">O mnie</a>
+    <a href="/#projects">Projekty</a>
+    <a href="/projekty/grafika/">Grafika</a>
+    <a href="/o-mnie/">O mnie</a>
+    <a class="pill" href="#contact">Kontakt</a>
     <a class="lang" href="/en/selected/" hreflang="en" lang="en" aria-label="English version">EN</a>
     <button class="theme-toggle" type="button" data-label-light="Włącz tryb jasny" data-label-dark="Włącz tryb ciemny" aria-label="Włącz tryb jasny">
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
-    <a class="btn" href="#contact">Napisz do mnie</a>
   </nav>
-  </div>
 </header>
 <main id="main">
-<div class="intro" id="intro" aria-hidden="true" data-frames='[&quot;/assets/img/intro/w-rd25.webp&quot;,&quot;/assets/img/intro/w-rd26.webp&quot;,&quot;/assets/img/intro/w-rd23.webp&quot;,&quot;/assets/img/intro/w-rd24.webp&quot;,&quot;/assets/img/intro/w-rd27.webp&quot;,&quot;/assets/img/intro/w-rd21.webp&quot;,&quot;/assets/img/intro/w-rd22.webp&quot;,&quot;/assets/img/intro/w-rd28.webp&quot;]'><div class="intro-row"><span>A</span><span class="intro-slot"><svg class="intro-draw" viewBox="0 0 120 120" aria-hidden="true"><path d="M22 86c8-30 22-52 38-54 18-2 16 26 0 30-14 4-22-14-8-26 16-14 40-4 44 18 3 18-10 32-28 30"/></svg></span><span>S</span></div></div><section class="h-hero" aria-labelledby="hero-title">
-  <div class="container h-top">
-    <h1 id="hero-title" data-split>Aleksandra Stachowicz</h1>
-    <div class="h-side">
-      <p class="lead">UX designerka z 5-letnim doświadczeniem w projektowaniu i badaniu produktów cyfrowych.</p>
-      <div class="h-actions">
-        <a class="btn btn--big btn--primary" href="#work">Zobacz projekty</a>
-        <a class="btn btn--big" href="#contact">Napisz do mnie</a>
-      </div>
+<div class="intro" id="intro" aria-hidden="true" data-frames='[&quot;/assets/img/intro/w-rd25.webp&quot;,&quot;/assets/img/intro/w-rd26.webp&quot;,&quot;/assets/img/intro/w-rd23.webp&quot;,&quot;/assets/img/intro/w-rd24.webp&quot;,&quot;/assets/img/intro/w-rd27.webp&quot;,&quot;/assets/img/intro/w-rd21.webp&quot;,&quot;/assets/img/intro/w-rd22.webp&quot;,&quot;/assets/img/intro/w-rd28.webp&quot;]'><div class="intro-row"><span>A</span><span class="intro-slot"><svg class="intro-draw" viewBox="0 0 120 120" aria-hidden="true"><path d="M22 86c8-30 22-52 38-54 18-2 16 26 0 30-14 4-22-14-8-26 16-14 40-4 44 18 3 18-10 32-28 30"/></svg></span><span>S</span></div></div><section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="hero-stage"><div class="hero-3d" data-hero3d aria-hidden="true"></div>
+  <h1 class="hero-name" id="hero-title"><span class="hero-line">Aleksandra</span><span class="hero-line">Stachowicz</span></h1></div>
+  <div class="hero-meta">
+    <p class="hero-role">UX &amp; Visual Designer</p>
+    <p class="hero-lead">UX designerka z 5-letnim doświadczeniem w projektowaniu i badaniu produktów cyfrowych.</p>
+    <div class="hero-ctas">
+      <a class="pill pill--accent" href="#projects">Zobacz projekty</a>
+      <a class="pill" href="#contact">Napisz do mnie</a>
     </div>
   </div>
-  <div class="container h-index" id="projects">
-    <ol class="idx" aria-label="Projekty">
-      <li><a class="idx-row on" href="/wybrane/projekty/zachmurzenie/" data-for="zachmurzenie" data-name="Projekt Zachmurzenie" data-what="Service design o zaburzeniach afektywnych">
-        <span class="idx-n num">01<svg class="ring" viewBox="0 0 96 56" aria-hidden="true" focusable="false"><path d="M60 7C38 3 9 10 6 27c-3 16 22 24 46 22 22-2 40-11 38-25C88 11 66 5 44 8"/></svg></span>
-        <span class="idx-name">Projekt Zachmurzenie</span>
-        <span class="idx-what">Service design o zaburzeniach afektywnych</span>
-        <span class="idx-year num">2020/21</span>
-      </a></li>
-      <li><a class="idx-row" href="/wybrane/projekty/marka-as/" data-for="marka-as" data-name="Marka AS" data-what="Identyfikacja wizualna i strategia marki">
-        <span class="idx-n num">02<svg class="ring" viewBox="0 0 96 56" aria-hidden="true" focusable="false"><path d="M60 7C38 3 9 10 6 27c-3 16 22 24 46 22 22-2 40-11 38-25C88 11 66 5 44 8"/></svg></span>
-        <span class="idx-name">Marka AS</span>
-        <span class="idx-what">Identyfikacja wizualna i strategia marki</span>
-        <span class="idx-year num"></span>
-      </a></li>
-      <li><a class="idx-row" href="/wybrane/projekty/grafika/" data-for="grafika" data-name="Grafika" data-what="Kolaże, grafiki AI i świrki">
-        <span class="idx-n num">03<svg class="ring" viewBox="0 0 96 56" aria-hidden="true" focusable="false"><path d="M60 7C38 3 9 10 6 27c-3 16 22 24 46 22 22-2 40-11 38-25C88 11 66 5 44 8"/></svg></span>
-        <span class="idx-name">Grafika</span>
-        <span class="idx-what">Kolaże, grafiki AI i świrki</span>
-        <span class="idx-year num">od 2019</span>
-      </a></li>
-      <li><a class="idx-row" href="/wybrane/projekty/saip/" data-for="saip" data-name="SAIP" data-what="Rejestracja znaków towarowych w systemie rządowym">
-        <span class="idx-n num">04<svg class="ring" viewBox="0 0 96 56" aria-hidden="true" focusable="false"><path d="M60 7C38 3 9 10 6 27c-3 16 22 24 46 22 22-2 40-11 38-25C88 11 66 5 44 8"/></svg></span>
-        <span class="idx-name">SAIP</span>
-        <span class="idx-what">Rejestracja znaków towarowych w systemie rządowym</span>
-        <span class="idx-year num">2024</span>
-      </a></li>
-      <li><a class="idx-row" href="/wybrane/projekty/ilmi/" data-for="ilmi" data-name="ilmi" data-what="Wejście do aplikacji i onboarding">
-        <span class="idx-n num">05<svg class="ring" viewBox="0 0 96 56" aria-hidden="true" focusable="false"><path d="M60 7C38 3 9 10 6 27c-3 16 22 24 46 22 22-2 40-11 38-25C88 11 66 5 44 8"/></svg></span>
-        <span class="idx-name">ilmi</span>
-        <span class="idx-what">Wejście do aplikacji i onboarding</span>
-        <span class="idx-year num">2024</span>
-      </a></li>
-      <li><a class="idx-row" href="/wybrane/projekty/get-it-done/" data-for="get-it-done" data-name="Get Sh*t Done" data-what="Aplikacja, która rozbija zadania na kroki">
-        <span class="idx-n num">06<svg class="ring" viewBox="0 0 96 56" aria-hidden="true" focusable="false"><path d="M60 7C38 3 9 10 6 27c-3 16 22 24 46 22 22-2 40-11 38-25C88 11 66 5 44 8"/></svg></span>
-        <span class="idx-name">Get Sh*t Done</span>
-        <span class="idx-what">Aplikacja, która rozbija zadania na kroki</span>
-        <span class="idx-year num">2021</span>
-      </a></li>
-    </ol>
-    <div class="idx-side" aria-hidden="true">
-      <div class="idx-preview"><span class="pv on" data-pv="zachmurzenie" style="--field:var(--jordy)"><span class="m-print"><img src="/assets/img/work/zach-poster.webp" alt="" loading="eager" fetchpriority="high" decoding="async"></span></span><span class="pv" data-pv="marka-as" style="--field:var(--rose)"><span class="m-logo" aria-hidden="true"></span></span><span class="pv" data-pv="grafika" style="--field:var(--thistle)"><span class="m-print"><img src="/assets/img/work/gfx-collage.webp" alt="" loading="lazy" decoding="async"></span></span><span class="pv" data-pv="saip" style="--field:var(--thistle)"><span class="m-screen"><img src="/assets/img/work/saip-mark-info.webp" alt="" loading="lazy" decoding="async"></span></span><span class="pv" data-pv="ilmi" style="--field:var(--mauve)"><span class="m-phones n2"><span class="phone"><img src="/assets/img/work/ilmi-onboarding.webp" alt="" loading="lazy" decoding="async"></span><span class="phone"><img src="/assets/img/work/ilmi-quick-login.webp" alt="" loading="lazy" decoding="async"></span></span></span><span class="pv" data-pv="get-it-done" style="--field:var(--jordy)"><span class="m-phones n2"><span class="phone"><img src="/assets/img/work/gid-home3.webp" alt="" loading="lazy" decoding="async"></span><span class="phone"><img src="/assets/img/work/gid-step3.webp" alt="" loading="lazy" decoding="async"></span></span></span></div>
-      <p class="pv-cap"><b>Projekt Zachmurzenie</b><span>Service design o zaburzeniach afektywnych</span></p>
-    </div>
+</section><section class="work" id="projects" aria-labelledby="work-title">
+  <div class="section-head">
+    <h2 id="work-title">Projekty</h2>
+    <p class="kicker">Wybrane realizacje 2020–2026</p>
   </div>
-</section><section class="ux" id="work" aria-labelledby="ux-title">
-  <div class="container">
-    <div class="s-head">
-      <h2 id="ux-title" data-split>Projekty UX z bliska</h2>
-      <p class="lead">Od badań i map procesów po gotowe ekrany.</p>
-    </div>
-    <div class="bento">
-    <a class="tile lead-tile" href="/wybrane/projekty/saip/" data-tile>
-      <span class="t-media" data-img style="--field:var(--thistle);--sf:var(--mindaro-2)"><span class="m-screen"><img src="/assets/img/work/saip-mark-info.webp" alt="" loading="lazy" decoding="async"></span><span class="peek" data-swirl="s3" aria-hidden="true"></span><span class="t-over" aria-hidden="true">Zobacz case study<svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-      <span class="t-cap">
-        <span class="t-title">SAIP</span>
-        <span class="t-what">Rejestracja znaków towarowych w systemie rządowym</span>
-        <span class="t-meta"><span class="num">2024</span><span>UX</span><span>Procesy</span><span>Web</span></span>
+  <div class="tiles">
+    <a class="tile" href="/wybrane/projekty/zachmurzenie/" style="--bg:#A0CCFF;--ink:#1D3F8F;--pw:#A0CCFF;--tb:#1C0B2B;--tw:#F60D78;--sf:#FBFBFB" data-tile>
+      <span class="tile-media kind-clouds" data-throw-area>
+        <span class="tile-word" aria-hidden="true" data-fit>Zachmurzenie</span>
+        <span data-throw class="dev cloud neon n-agresja k1" aria-label="Agresja"><svg viewBox="0 0 933 444" overflow="visible"><path class="tube" fill-rule="evenodd" stroke-width="9.8" stroke-linejoin="round" d="M926 278 L921 262 L912 247 L907 243 L902 236 L898 235 L891 228 L888 228 L868 217 L849 216 L848 215 L832 216 L829 212 L829 204 L830 203 L829 179 L826 168 L826 163 L824 160 L823 154 L819 148 L819 145 L815 141 L815 138 L809 132 L807 128 L796 117 L792 116 L784 109 L779 108 L771 103 L757 97 L746 97 L741 95 L731 95 L730 94 L718 94 L705 97 L691 98 L672 108 L669 108 L663 111 L657 116 L650 119 L647 117 L640 98 L635 89 L632 86 L632 84 L626 77 L624 72 L607 53 L604 52 L595 42 L591 41 L584 34 L579 33 L570 26 L561 24 L550 17 L539 16 L536 14 L518 9 L505 8 L504 7 L494 7 L493 6 L470 8 L461 11 L457 11 L445 16 L434 17 L420 25 L416 25 L406 33 L399 36 L394 41 L391 42 L382 52 L379 53 L374 60 L370 62 L368 66 L354 82 L352 87 L349 89 L347 94 L340 103 L340 105 L331 117 L331 119 L327 123 L325 123 L318 117 L313 116 L300 108 L294 108 L282 103 L267 100 L239 100 L234 102 L225 103 L214 108 L207 108 L196 115 L189 117 L182 124 L178 125 L165 138 L164 141 L159 145 L159 147 L148 165 L148 168 L142 181 L142 186 L140 188 L137 204 L135 206 L132 205 L127 200 L123 200 L119 197 L101 189 L66 189 L63 191 L58 192 L51 195 L46 199 L40 200 L33 207 L29 208 L24 215 L20 218 L17 225 L14 228 L12 235 L9 239 L9 244 L7 248 L7 254 L6 255 L6 276 L9 291 L15 305 L18 308 L18 310 L29 324 L34 326 L43 334 L46 334 L50 336 L53 339 L64 345 L71 345 L77 348 L99 353 L113 353 L115 354 L123 368 L123 371 L125 373 L129 383 L136 393 L137 397 L142 402 L143 406 L150 411 L154 411 L159 409 L166 400 L170 398 L175 391 L180 388 L184 382 L187 381 L199 366 L204 362 L208 355 L213 351 L214 348 L218 345 L220 345 L226 353 L231 357 L240 371 L245 375 L248 381 L259 392 L262 398 L265 400 L271 400 L282 389 L284 385 L291 378 L293 374 L296 372 L299 366 L304 362 L307 356 L313 351 L315 347 L319 344 L325 345 L328 348 L331 353 L343 365 L347 372 L351 375 L354 381 L357 383 L359 387 L364 392 L366 397 L371 402 L373 408 L377 412 L379 417 L381 418 L384 425 L386 426 L393 426 L396 423 L398 419 L401 417 L404 411 L407 409 L412 400 L415 398 L418 392 L422 389 L424 385 L429 380 L430 377 L435 372 L438 366 L442 362 L446 362 L450 366 L453 372 L456 374 L459 380 L463 384 L465 389 L467 390 L470 396 L474 400 L476 406 L481 412 L481 414 L489 428 L492 431 L495 431 L502 425 L505 420 L510 416 L512 412 L518 407 L521 401 L526 397 L527 394 L540 381 L543 375 L549 370 L553 364 L557 364 L586 393 L587 396 L592 401 L594 406 L600 413 L601 417 L604 420 L609 429 L609 431 L611 433 L611 435 L613 437 L621 437 L624 430 L629 424 L630 420 L635 414 L635 412 L640 406 L642 401 L646 397 L646 395 L660 376 L665 371 L668 365 L676 356 L680 356 L696 372 L699 373 L707 381 L709 381 L717 389 L720 390 L726 397 L729 398 L740 409 L743 410 L747 414 L751 414 L755 410 L758 409 L763 401 L768 397 L771 391 L779 381 L780 377 L784 373 L788 363 L790 362 L798 347 L803 342 L806 342 L810 345 L816 345 L836 353 L846 353 L847 354 L874 353 L891 345 L895 345 L907 334 L910 333 L916 325 L918 319 L921 315 L921 312 L924 306 L924 301 L926 298ZM914 279 L914 296 L912 300 L911 307 L909 309 L906 318 L903 320 L897 328 L895 328 L885 336 L880 336 L877 338 L862 342 L842 341 L829 336 L822 336 L806 328 L796 328 L790 336 L781 353 L778 356 L778 358 L773 365 L770 373 L767 375 L759 388 L750 398 L747 398 L741 392 L738 391 L732 384 L729 383 L721 375 L719 375 L708 364 L705 363 L699 356 L696 355 L688 347 L683 344 L681 341 L678 339 L675 339 L666 348 L656 362 L653 364 L648 373 L645 375 L644 378 L637 387 L636 390 L633 392 L631 397 L626 403 L624 409 L618 416 L616 416 L610 408 L607 401 L604 398 L601 392 L596 388 L595 385 L590 381 L588 377 L566 356 L563 355 L558 350 L554 348 L550 349 L543 356 L541 360 L536 364 L533 370 L519 385 L517 389 L504 402 L501 408 L498 411 L494 411 L491 408 L491 406 L488 400 L485 397 L484 393 L480 389 L472 375 L469 373 L465 365 L460 361 L459 358 L452 351 L451 348 L446 345 L441 345 L436 349 L434 353 L429 358 L428 361 L424 364 L420 372 L415 376 L412 382 L409 384 L406 390 L403 392 L401 396 L396 401 L395 404 L391 408 L389 408 L385 403 L385 401 L376 390 L373 384 L369 380 L368 377 L363 373 L359 365 L355 362 L352 356 L346 351 L335 337 L326 328 L323 327 L317 327 L312 331 L311 334 L307 337 L304 343 L298 348 L295 354 L284 365 L281 371 L276 375 L271 383 L266 383 L263 380 L261 376 L257 373 L252 364 L249 362 L239 348 L235 345 L232 339 L223 328 L215 328 L212 331 L211 334 L207 337 L206 340 L204 341 L203 344 L195 354 L191 356 L190 359 L184 364 L176 375 L174 375 L172 379 L160 391 L153 395 L147 390 L146 386 L138 373 L135 364 L132 361 L132 358 L126 347 L120 340 L96 339 L86 336 L77 336 L69 333 L62 328 L58 328 L53 326 L49 322 L42 319 L38 315 L35 310 L30 306 L25 298 L24 293 L21 288 L21 283 L19 280 L18 275 L18 253 L19 252 L19 247 L24 235 L29 227 L32 225 L40 215 L44 214 L52 207 L60 206 L73 201 L81 201 L82 200 L96 201 L99 203 L103 203 L108 206 L113 206 L127 215 L135 225 L137 226 L145 225 L149 202 L152 194 L152 189 L154 187 L154 183 L163 162 L173 148 L187 134 L190 133 L203 123 L207 123 L209 121 L223 115 L230 115 L231 114 L264 113 L265 114 L285 115 L287 117 L296 120 L298 122 L306 124 L328 141 L332 140 L346 118 L346 116 L354 106 L357 99 L362 94 L365 88 L368 86 L370 82 L376 76 L380 69 L384 67 L391 59 L414 40 L419 39 L431 31 L437 31 L441 28 L454 23 L467 23 L482 20 L502 20 L510 22 L529 23 L532 25 L538 26 L547 31 L553 31 L559 34 L565 39 L571 40 L582 50 L585 51 L594 59 L597 60 L609 73 L609 75 L615 81 L625 96 L637 124 L639 134 L642 137 L648 137 L666 123 L671 122 L681 115 L690 114 L699 109 L711 106 L742 106 L755 110 L762 114 L770 115 L779 122 L785 124 L804 144 L814 164 L814 169 L817 179 L817 189 L818 190 L818 206 L817 207 L817 226 L818 228 L826 229 L835 226 L851 226 L862 229 L872 234 L879 235 L887 242 L891 243 L897 249 L899 253 L904 257 L912 272 L912 275Z"/></svg></span><span data-throw class="dev cloud neon n-zmiennosc k2" aria-label="Zmienność"><svg viewBox="0 0 848 528" overflow="visible"><path class="tube" fill-rule="evenodd" stroke-width="11.6" stroke-linejoin="round" d="M835 217 L828 202 L822 194 L816 189 L811 190 L809 193 L809 196 L814 201 L818 209 L821 212 L828 230 L828 236 L829 237 L829 248 L830 249 L829 267 L825 282 L823 284 L820 293 L804 312 L802 312 L797 318 L790 321 L780 329 L754 337 L732 336 L728 340 L728 347 L727 348 L728 351 L726 358 L726 365 L724 369 L720 386 L718 388 L718 391 L714 396 L712 401 L704 411 L696 417 L692 422 L687 423 L674 431 L664 432 L661 434 L654 434 L648 436 L636 436 L635 435 L622 434 L618 432 L606 431 L592 423 L587 422 L582 417 L577 415 L571 409 L567 409 L565 410 L557 424 L556 428 L552 433 L551 437 L546 442 L545 446 L540 452 L537 458 L533 461 L532 464 L527 468 L523 474 L508 487 L506 487 L496 495 L489 496 L484 500 L470 506 L454 507 L448 509 L437 509 L436 510 L433 509 L415 509 L409 507 L392 506 L390 504 L387 504 L372 496 L365 495 L356 488 L351 487 L342 479 L340 479 L319 458 L306 438 L299 423 L296 409 L292 405 L289 405 L281 414 L277 415 L266 423 L260 423 L254 426 L250 426 L245 428 L238 428 L237 429 L224 428 L214 426 L207 423 L199 422 L191 415 L188 415 L178 405 L176 400 L178 396 L183 393 L185 389 L193 382 L196 377 L210 364 L211 359 L208 355 L121 355 L118 358 L117 361 L117 444 L120 449 L127 448 L136 438 L138 438 L145 430 L148 429 L153 422 L156 421 L165 412 L168 412 L172 414 L178 421 L184 424 L188 428 L192 430 L196 430 L200 433 L215 438 L255 438 L272 430 L278 429 L286 423 L290 427 L290 430 L292 432 L293 437 L298 445 L298 448 L303 453 L304 456 L320 476 L323 477 L330 485 L334 486 L341 493 L347 495 L358 504 L365 505 L379 513 L386 513 L400 518 L416 521 L446 521 L462 518 L475 513 L483 513 L496 505 L500 505 L504 503 L530 483 L552 456 L552 454 L557 448 L566 430 L570 425 L574 425 L578 429 L583 430 L586 433 L595 438 L601 438 L612 443 L631 447 L652 447 L666 444 L680 438 L685 438 L695 431 L701 429 L719 411 L729 393 L730 387 L732 385 L733 377 L735 374 L736 362 L738 358 L738 349 L743 346 L766 346 L769 344 L774 343 L782 338 L787 338 L797 330 L801 329 L821 310 L825 303 L829 299 L838 277 L840 257 L841 256 L840 240ZM814 108 L812 104 L808 103 L799 109 L793 110 L779 120 L773 121 L766 125 L759 117 L757 112 L751 106 L749 102 L745 100 L739 93 L736 92 L729 84 L722 81 L713 74 L707 73 L691 65 L682 65 L677 64 L674 62 L654 61 L653 60 L639 61 L622 65 L613 65 L598 73 L593 73 L589 76 L586 76 L583 73 L582 68 L578 62 L577 58 L561 37 L559 37 L552 29 L545 26 L536 18 L530 17 L514 9 L504 9 L494 6 L467 6 L457 9 L446 9 L431 15 L429 17 L422 18 L408 28 L403 29 L394 37 L392 37 L384 45 L381 46 L373 56 L370 57 L350 81 L347 81 L338 73 L333 72 L325 66 L316 64 L302 57 L284 56 L278 54 L256 54 L249 56 L232 57 L218 64 L210 65 L200 73 L195 74 L188 81 L184 82 L173 93 L171 97 L166 101 L165 104 L158 113 L157 117 L154 120 L149 129 L148 135 L145 139 L145 143 L141 148 L135 148 L122 143 L113 143 L112 142 L96 143 L92 145 L85 146 L82 148 L75 148 L66 153 L63 156 L58 157 L52 163 L47 165 L42 172 L29 185 L29 187 L24 193 L18 204 L17 209 L13 216 L7 239 L7 251 L6 252 L7 276 L13 298 L23 318 L26 320 L31 329 L34 331 L38 337 L42 339 L48 346 L51 347 L62 357 L67 358 L78 365 L84 365 L86 362 L85 356 L72 348 L69 348 L60 340 L58 340 L44 327 L41 321 L36 317 L31 310 L29 304 L25 299 L25 296 L22 292 L22 288 L19 282 L19 278 L17 273 L17 244 L19 238 L19 232 L22 226 L22 222 L30 206 L30 204 L36 196 L36 194 L41 189 L42 186 L54 174 L56 174 L67 164 L74 162 L76 160 L78 160 L87 155 L95 155 L96 154 L131 155 L144 162 L149 162 L152 158 L153 150 L155 147 L157 138 L160 134 L161 129 L164 126 L166 121 L169 118 L174 109 L177 107 L180 102 L192 91 L195 90 L204 81 L211 79 L221 72 L230 71 L232 69 L235 69 L241 66 L245 66 L250 64 L257 64 L258 63 L276 63 L292 66 L304 71 L313 72 L326 80 L329 80 L340 90 L343 91 L349 96 L352 96 L359 89 L361 84 L367 78 L369 74 L388 55 L391 54 L398 46 L407 41 L412 36 L417 35 L429 27 L434 27 L443 22 L462 16 L498 16 L516 22 L522 26 L528 27 L539 35 L543 36 L556 48 L564 58 L565 62 L570 69 L570 71 L573 74 L573 78 L576 84 L576 90 L577 91 L588 91 L603 80 L611 79 L619 75 L635 71 L669 71 L670 72 L680 73 L691 77 L693 79 L701 80 L715 90 L722 93 L728 99 L730 99 L742 111 L746 118 L749 120 L753 130 L741 137 L735 137 L717 145 L714 145 L707 148 L701 148 L699 151 L699 154 L703 158 L712 163 L718 163 L736 174 L741 174 L755 182 L763 183 L771 188 L776 188 L782 180 L786 169 L791 161 L791 158 L796 151 L800 139 L802 137 L804 131 L813 115Z"/></svg></span><span data-throw class="dev cloud neon n-apatia k3" aria-label="Apatia"><svg viewBox="0 0 912 366" overflow="visible"><path class="tube" fill-rule="evenodd" stroke-width="8.1" stroke-linejoin="round" d="M6 76 L6 101 L8 105 L8 109 L11 114 L12 119 L17 127 L17 129 L22 134 L25 140 L28 141 L31 146 L36 149 L46 159 L50 160 L60 168 L64 168 L77 176 L81 176 L97 182 L102 182 L109 184 L139 183 L142 186 L143 196 L148 216 L154 230 L159 237 L159 239 L164 244 L167 250 L187 268 L190 268 L205 279 L212 280 L214 282 L226 287 L242 288 L247 290 L262 291 L263 290 L272 290 L276 288 L292 287 L295 285 L300 284 L302 282 L310 280 L314 284 L320 294 L325 298 L329 305 L339 315 L341 315 L348 323 L352 324 L363 334 L368 335 L377 342 L386 344 L398 351 L405 351 L412 354 L416 354 L423 357 L428 357 L434 359 L469 359 L474 357 L480 357 L491 354 L494 352 L505 351 L520 343 L526 342 L535 335 L538 335 L543 332 L551 324 L555 323 L561 316 L564 315 L575 304 L579 297 L582 295 L590 285 L590 283 L593 279 L604 279 L609 282 L612 282 L614 284 L617 284 L624 287 L636 287 L637 288 L678 287 L681 285 L685 285 L700 279 L707 279 L716 274 L719 271 L721 271 L725 268 L729 268 L739 260 L743 259 L750 252 L756 249 L773 232 L776 226 L780 223 L782 218 L787 213 L788 208 L795 196 L801 176 L803 174 L826 173 L830 171 L834 171 L840 168 L848 168 L860 160 L865 159 L876 149 L879 148 L887 140 L890 134 L895 129 L903 109 L904 98 L905 97 L905 79 L901 59 L899 57 L898 52 L893 43 L889 39 L887 34 L876 23 L872 22 L863 15 L855 14 L849 11 L835 8 L811 9 L792 14 L776 15 L767 18 L748 18 L739 15 L724 14 L702 6 L658 6 L639 14 L631 14 L616 22 L605 23 L593 28 L571 29 L557 23 L550 22 L539 15 L531 14 L521 9 L511 6 L465 6 L442 14 L435 14 L418 22 L407 23 L404 25 L401 25 L388 30 L383 31 L354 31 L343 27 L337 23 L330 22 L319 15 L312 14 L300 8 L297 8 L293 6 L259 6 L237 12 L234 14 L221 15 L203 22 L193 22 L192 23 L153 22 L150 20 L147 20 L132 14 L122 14 L115 11 L110 11 L100 8 L79 7 L78 8 L65 9 L54 14 L49 14 L39 22 L35 23 L29 30 L26 31 L21 40 L17 44 L17 46 L12 54ZM894 81 L894 96 L892 101 L892 106 L885 122 L881 126 L878 132 L868 142 L866 142 L856 150 L850 151 L844 156 L837 159 L825 162 L793 162 L791 166 L789 177 L787 180 L786 187 L783 191 L783 194 L781 196 L778 204 L775 206 L772 214 L767 218 L765 223 L744 244 L740 245 L733 252 L727 254 L717 261 L710 262 L708 264 L695 270 L687 270 L684 272 L676 273 L672 275 L655 276 L654 277 L629 275 L615 270 L608 270 L595 262 L590 262 L587 265 L586 268 L584 269 L580 278 L575 283 L575 285 L568 292 L566 296 L562 298 L553 309 L551 309 L543 317 L539 318 L533 324 L526 326 L520 331 L511 336 L503 337 L488 344 L469 345 L459 347 L444 347 L436 345 L416 344 L401 337 L392 336 L378 326 L372 325 L363 317 L359 316 L352 309 L348 307 L342 298 L339 297 L334 290 L329 286 L327 281 L324 279 L321 271 L315 267 L311 267 L305 270 L298 270 L280 278 L276 278 L271 280 L251 280 L230 275 L221 270 L215 270 L209 267 L203 262 L198 261 L190 253 L187 253 L182 246 L177 243 L172 234 L169 232 L168 228 L160 215 L160 211 L157 205 L157 200 L154 191 L154 179 L151 173 L147 170 L124 170 L123 171 L96 170 L79 162 L73 161 L60 151 L55 150 L48 143 L45 142 L33 130 L32 127 L27 122 L26 117 L22 111 L18 97 L19 72 L23 59 L33 42 L45 30 L50 29 L57 24 L64 21 L76 21 L77 20 L110 21 L114 23 L122 24 L134 29 L143 29 L156 34 L167 35 L168 36 L185 36 L186 35 L198 34 L213 29 L223 29 L243 21 L254 21 L266 18 L287 18 L308 23 L315 28 L321 29 L341 40 L349 40 L362 43 L375 43 L389 40 L400 40 L403 38 L414 35 L426 29 L434 29 L452 21 L462 21 L471 18 L479 18 L480 17 L498 17 L516 21 L523 21 L537 29 L542 29 L550 34 L564 40 L595 40 L608 35 L611 35 L624 29 L631 29 L647 21 L654 21 L674 16 L686 16 L687 17 L698 18 L707 21 L716 21 L739 29 L777 29 L803 21 L836 20 L837 21 L848 21 L861 29 L864 29 L880 45 L886 56 L889 59 L889 64 L891 67 L892 76Z"/></svg></span>
+        <span class="tile-meta" aria-hidden="true"><span>01</span><span>2020/21</span></span>
+        <span class="tile-cta" aria-hidden="true">Zobacz case study →</span>
+      </span>
+      <span class="tile-caption">
+        <span class="tile-title"><strong>Projekt Zachmurzenie</strong> · Service design o zaburzeniach afektywnych</span>
+        <span class="tile-tags">Service design · Research · Identyfikacja</span>
       </span>
     </a>
-    <a class="tile" href="/wybrane/projekty/ilmi/" data-tile>
-      <span class="t-media" data-img style="--field:var(--mauve);--sf:var(--mindaro-1)"><span class="m-phones n2"><span class="phone"><img src="/assets/img/work/ilmi-onboarding.webp" alt="" loading="lazy" decoding="async"></span><span class="phone"><img src="/assets/img/work/ilmi-quick-login.webp" alt="" loading="lazy" decoding="async"></span></span><span class="peek" data-swirl="s4" aria-hidden="true"></span><span class="t-over" aria-hidden="true">Zobacz case study<svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-      <span class="t-cap">
-        <span class="t-title">ilmi</span>
-        <span class="t-what">Wejście do aplikacji i onboarding</span>
-        <span class="t-meta"><span class="num">2024</span><span>UX/UI</span><span>Onboarding</span><span>Mobile</span></span>
+    <a class="tile" href="/wybrane/projekty/marka-as/" style="--bg:#F60D78;--ink:#FFCADE;--pw:#F60D78;--tb:#F60D78;--tw:#E8FFAA;--sf:#FFCADE" data-tile>
+      <span class="tile-media kind-chips" data-throw-area>
+        <span class="tile-word" aria-hidden="true">AS</span>
+        <span class="chips"><span data-throw class="dev chip" style="--i:0;--cb:#F60D78"><span class="chip-sw"></span><span class="chip-l"><b>Rose</b><span>#F60D78</span></span></span><span data-throw class="dev chip" style="--i:1;--cb:#CA005C"><span class="chip-sw"></span><span class="chip-l"><b>Rose red</b><span>#CA005C</span></span></span><span data-throw class="dev chip" style="--i:2;--cb:#FFCADE"><span class="chip-sw"></span><span class="chip-l"><b>Fairy tale</b><span>#FFCADE</span></span></span><span data-throw class="dev chip" style="--i:3;--cb:#E8FFAA"><span class="chip-sw"></span><span class="chip-l"><b>Mindaro</b><span>#E8FFAA</span></span></span><span data-throw class="dev chip" style="--i:4;--cb:#A0CCFF"><span class="chip-sw"></span><span class="chip-l"><b>Jordy</b><span>#A0CCFF</span></span></span><span data-throw class="dev chip" style="--i:5;--cb:#E8D4FE"><span class="chip-sw"></span><span class="chip-l"><b>Thistle</b><span>#E8D4FE</span></span></span><span data-throw class="dev chip" style="--i:6;--cb:#0F0F0F"><span class="chip-sw"></span><span class="chip-l"><b>Night</b><span>#0F0F0F</span></span></span></span>
+        <span class="tile-meta" aria-hidden="true"><span>02</span><span>Branding</span></span>
+        <span class="tile-cta" aria-hidden="true">Zobacz case study →</span>
+      </span>
+      <span class="tile-caption">
+        <span class="tile-title"><strong>Marka AS</strong> · Identyfikacja wizualna i strategia marki</span>
+        <span class="tile-tags">Strategia · Logo · System kolorów</span>
       </span>
     </a>
-    <a class="tile" href="/wybrane/projekty/get-it-done/" data-tile>
-      <span class="t-media" data-img style="--field:var(--jordy);--sf:var(--mauve)"><span class="m-phones n2"><span class="phone"><img src="/assets/img/work/gid-home3.webp" alt="" loading="lazy" decoding="async"></span><span class="phone"><img src="/assets/img/work/gid-step3.webp" alt="" loading="lazy" decoding="async"></span></span><span class="peek" data-swirl="s10" aria-hidden="true"></span><span class="t-over" aria-hidden="true">Zobacz case study<svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-      <span class="t-cap">
-        <span class="t-title">Get Sh*t Done</span>
-        <span class="t-what">Aplikacja, która rozbija zadania na kroki</span>
-        <span class="t-meta"><span class="num">2021</span><span>UX/UI</span><span>Research</span><span>Grywalizacja</span></span>
+    <a class="tile" href="/wybrane/projekty/grafika/" style="--bg:#C5ED5E;--ink:#F60D78;--pw:#E8D4FE;--tb:#FFCADE;--tw:#CA005C;--sf:#F60D78" data-tile>
+      <span class="tile-media kind-art" data-throw-area>
+        <span class="tile-word" aria-hidden="true">Art</span>
+        <span data-throw class="dev sticker s1"><img class="shot" src="/assets/img/work/gfx-ai2.webp" alt="" loading="lazy" decoding="async"></span><span data-throw class="dev sticker s2"><img class="shot" src="/assets/img/work/gfx-collage2.webp" alt="" loading="lazy" decoding="async"></span><span data-throw class="dev sticker s3"><img class="shot" src="/assets/img/work/gfx-drawing2.webp" alt="" loading="lazy" decoding="async"></span>
+        <span class="tile-meta" aria-hidden="true"><span>03</span><span>2019–2026</span></span>
+        <span class="tile-cta" aria-hidden="true">Zobacz case study →</span>
+      </span>
+      <span class="tile-caption">
+        <span class="tile-title"><strong>Grafika</strong> · Kolaże, grafiki AI i świrki</span>
+        <span class="tile-tags">Kolaż · AI · Ilustracja</span>
       </span>
     </a>
-    <a class="tile" href="/wybrane/projekty/zachmurzenie/" data-tile>
-      <span class="t-media" data-img style="--field:var(--jordy);--sf:var(--white)"><span class="m-print"><img src="/assets/img/work/zach-poster.webp" alt="" loading="lazy" decoding="async"></span><span class="peek" data-swirl="s5" aria-hidden="true"></span><span class="t-over" aria-hidden="true">Zobacz case study<svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-      <span class="t-cap">
-        <span class="t-title">Projekt Zachmurzenie</span>
-        <span class="t-what">Service design o zaburzeniach afektywnych</span>
-        <span class="t-meta"><span class="num">2020/21</span><span>Service design</span><span>Research</span><span>Identyfikacja</span></span>
+    <a class="tile" href="/wybrane/projekty/saip/" style="--bg:#0D4A3A;--ink:#C5ED5E;--pw:#C5ED5E;--tb:#E8D4FE;--tw:#0F0F0F;--sf:#C5ED5E" data-tile>
+      <span class="tile-media kind-desktop" data-throw-area>
+        <span class="tile-word" aria-hidden="true">SAIP</span>
+        <span data-throw class="dev browser b3"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><img class="shot" src="/assets/img/work/saip-priority.webp" alt="" loading="lazy" decoding="async"></span><span data-throw class="dev browser b1"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><img class="shot" src="/assets/img/work/saip-mark-info.webp" alt="" loading="lazy" decoding="async"></span><span data-throw class="dev browser b2"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><img class="shot" src="/assets/img/work/saip-confirmation.webp" alt="" loading="lazy" decoding="async"></span>
+        <span class="tile-meta" aria-hidden="true"><span>04</span><span>2024</span></span>
+        <span class="tile-cta" aria-hidden="true">Zobacz case study →</span>
+      </span>
+      <span class="tile-caption">
+        <span class="tile-title"><strong>SAIP</strong> · Rejestracja znaków towarowych w systemie rządowym</span>
+        <span class="tile-tags">UX · Procesy · Web</span>
       </span>
     </a>
-    </div>
-  </div>
-</section><section class="art" aria-labelledby="art-title">
-  <div class="container s-head">
-    <h2 id="art-title" data-split>Grafika</h2>
-    <p class="lead">Kolaże, rysunki i grafiki AI, które robię po godzinach.</p>
-  </div>
-  <div class="rail-wrap"><ul class="rail" role="list" tabindex="0" aria-label="Prace graficzne, przewiń w bok"><li><a class="r-item" href="/wybrane/projekty/grafika/"><span class="r-pic" data-img><img src="/assets/img/work/gfx-collage.webp" alt="Kolaż, Aleksandra Stachowicz" loading="lazy" decoding="async"></span><span class="r-cap">Kolaż</span></a></li><li><a class="r-item" href="/wybrane/projekty/grafika/"><span class="r-pic" data-img><img src="/assets/img/work/gfx-drawing.webp" alt="Rysunek, Aleksandra Stachowicz" loading="lazy" decoding="async"></span><span class="r-cap">Rysunek</span></a></li><li><a class="r-item" href="/wybrane/projekty/grafika/"><span class="r-pic" data-img><img src="/assets/img/work/gfx-ai.webp" alt="Grafika AI, Aleksandra Stachowicz" loading="lazy" decoding="async"></span><span class="r-cap">Grafika AI</span></a></li><li><a class="r-item" href="/wybrane/projekty/grafika/"><span class="r-pic" data-img><img src="/assets/img/work/gfx-collage2.webp" alt="Kolaż, Aleksandra Stachowicz" loading="lazy" decoding="async"></span><span class="r-cap">Kolaż</span></a></li><li><a class="r-item" href="/wybrane/projekty/grafika/"><span class="r-pic" data-img><img src="/assets/img/work/gfx-drawing2.webp" alt="Rysunek, Aleksandra Stachowicz" loading="lazy" decoding="async"></span><span class="r-cap">Rysunek</span></a></li><li><a class="r-item" href="/wybrane/projekty/grafika/"><span class="r-pic" data-img><img src="/assets/img/work/gfx-ai2.webp" alt="Grafika AI, Aleksandra Stachowicz" loading="lazy" decoding="async"></span><span class="r-cap">Grafika AI</span></a></li></ul></div>
-</section><section class="brand" id="brand" aria-labelledby="brand-title">
-  <div class="container s-head">
-    <h2 id="brand-title" data-split>Marka AS</h2>
-    <p class="lead">Zaprojektowałam całą markę od strategii po zastosowania: wizję, misję i wartości, logo, system kolorów, typografię oraz materiały, w których to wszystko żyje.</p>
-  </div>
-  <div class="container brand-grid">
-    <div class="b-stage" data-img><span class="b-logo" role="img" aria-label="Logo AS"></span></div>
-    <div class="b-side">
-      <dl class="pillars"><div><dt>Strategia</dt><dd>Wizja, misja i pięć wartości: empatia, przejrzystość, współpraca, innowacja i satysfakcja klienta.</dd></div><div><dt>Identyfikacja</dt><dd>Logo AS z połączonym znakiem, 6 kolorów głównych i 6 pastelowych, typografia oparta na Inter.</dd></div><div><dt>Zastosowania</dt><dd>Wizytówki, plakaty, merch i ilustracje: świrki, które nadają marce charakter.</dd></div></dl>
-      <div class="b-block">
-        <h3>Wersje logo</h3>
-        <div class="variants"><span class="variant v-night"></span><span class="variant v-white"></span><span class="variant v-rose"></span></div>
-      </div>
-      <div class="b-block">
-        <h3>Kolory główne</h3>
-        <ul class="swatches" role="list"><li><span class="sw" style="--c:var(--rose-red)"></span><span class="sw-name">Rose Red</span><span class="sw-hex num">#CA005C</span></li><li><span class="sw" style="--c:var(--rose)"></span><span class="sw-name">Rose</span><span class="sw-hex num">#F60D78</span></li><li><span class="sw" style="--c:var(--fairy-tale)"></span><span class="sw-name">Fairy Tale</span><span class="sw-hex num">#FFCADE</span></li><li><span class="sw" style="--c:var(--white)"></span><span class="sw-name">White</span><span class="sw-hex num">#FBFBFB</span></li><li><span class="sw" style="--c:var(--silver)"></span><span class="sw-name">Silver</span><span class="sw-hex num">#B8B8B8</span></li><li><span class="sw" style="--c:var(--night)"></span><span class="sw-name">Night</span><span class="sw-hex num">#0F0F0F</span></li></ul>
-      </div>
-      <a class="btn" href="/wybrane/projekty/marka-as/">Zobacz cały projekt marki</a>
-    </div>
+    <a class="tile" href="/wybrane/projekty/ilmi/" style="--bg:#BFA9FB;--ink:#3B1F86;--pw:#BFA9FB;--tb:#BFA9FB;--tw:#E8FFAA;--sf:#E8FFAA" data-tile>
+      <span class="tile-media kind-phones" data-throw-area>
+        <span class="tile-word" aria-hidden="true">ilmi</span>
+        <span data-throw class="dev phone p1"><img class="shot" src="/assets/img/work/ilmi-onboarding.webp" alt="" loading="lazy" decoding="async"></span><span data-throw class="dev phone p2"><img class="shot" src="/assets/img/work/ilmi-quick-login.webp" alt="" loading="lazy" decoding="async"></span>
+        <span class="tile-meta" aria-hidden="true"><span>05</span><span>2024</span></span>
+        <span class="tile-cta" aria-hidden="true">Zobacz case study →</span>
+      </span>
+      <span class="tile-caption">
+        <span class="tile-title"><strong>ilmi</strong> · Wejście do aplikacji i onboarding</span>
+        <span class="tile-tags">UX/UI · Onboarding · Mobile</span>
+      </span>
+    </a>
+    <a class="tile" href="/wybrane/projekty/get-it-done/" style="--bg:#E8FFAA;--ink:#3E5410;--pw:#E8FFAA;--tb:#A0CCFF;--tw:#F60D78;--sf:#BFA9FB" data-tile>
+      <span class="tile-media kind-phones" data-throw-area>
+        <span class="tile-word" aria-hidden="true" data-fit>Get sh*t done</span>
+        <span data-throw class="dev phone p1"><img class="shot" src="/assets/img/work/gid-home3.webp" alt="" loading="lazy" decoding="async"></span><span data-throw class="dev phone p2"><img class="shot" src="/assets/img/work/gid-step3.webp" alt="" loading="lazy" decoding="async"></span><span data-throw class="dev phone p3"><img class="shot" src="/assets/img/work/gid-trophies.webp" alt="" loading="lazy" decoding="async"></span>
+        <span class="tile-meta" aria-hidden="true"><span>06</span><span>2021</span></span>
+        <span class="tile-cta" aria-hidden="true">Zobacz case study →</span>
+      </span>
+      <span class="tile-caption">
+        <span class="tile-title"><strong>Get Sh*t Done</strong> · Aplikacja, która rozbija zadania na kroki</span>
+        <span class="tile-tags">UX/UI · Research · Grywalizacja</span>
+      </span>
+    </a>
   </div>
 </section><section class="clients" aria-labelledby="clients-title">
-  <div class="container cl-grid">
-    <h2 id="clients-title">Współpracowałam z</h2>
-    <ul class="logos" role="list"><li><img class="" src="/assets/img/logos/crafton.png" alt="Crafton" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/saip.png" alt="Saudi Authority for Intellectual Property" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/bsh.png" alt="BSH" loading="lazy" decoding="async"></li><li><img class="sq" src="/assets/img/logos/swps.png" alt="Uniwersytet SWPS" loading="lazy" decoding="async"></li><li><img class="sq" src="/assets/img/logos/akademia.png" alt="Akademia Lidera Przyszłości" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/your-way.png" alt="Your Way" loading="lazy" decoding="async"></li><li><img class="" src="/assets/img/logos/gmaro.png" alt="GMARO Magazine" loading="lazy" decoding="async"></li><li><img class="sq" src="/assets/img/logos/kids-code-fun.png" alt="Kids Code Fun" loading="lazy" decoding="async"></li></ul>
+  <h2 class="label" id="clients-title">Współpracowałam z</h2>
+  <div class="marquee"><ul class="logo-row"><li><img class="" src="/assets/img/logos/crafton.png" alt="Crafton" loading="lazy"></li><li><img class="" src="/assets/img/logos/saip.png" alt="Saudi Authority for Intellectual Property" loading="lazy"></li><li><img class="" src="/assets/img/logos/bsh.png" alt="BSH" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/swps.png" alt="Uniwersytet SWPS" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/akademia.png" alt="Akademia Lidera Przyszłości" loading="lazy"></li><li><img class="" src="/assets/img/logos/your-way.png" alt="Your Way" loading="lazy"></li><li><img class="" src="/assets/img/logos/gmaro.png" alt="GMARO Magazine" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/kids-code-fun.png" alt="Kids Code Fun" loading="lazy"></li></ul><ul class="logo-row" aria-hidden="true"><li><img class="" src="/assets/img/logos/crafton.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/saip.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/bsh.png" alt="" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/swps.png" alt="" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/akademia.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/your-way.png" alt="" loading="lazy"></li><li><img class="" src="/assets/img/logos/gmaro.png" alt="" loading="lazy"></li><li><img class="sq" src="/assets/img/logos/kids-code-fun.png" alt="" loading="lazy"></li></ul></div>
+</section><section class="brand" id="brand" aria-labelledby="brand-title">
+  <div class="section-head">
+    <h2 id="brand-title">Marka AS</h2>
+    <p class="kicker">Identyfikacja wizualna i strategia marki</p>
   </div>
-</section><section class="about-h" aria-labelledby="about-h-title">
-  <div class="container ah-grid">
-    <div class="ah-photo" data-img><img src="/assets/img/about-640.webp" srcset="/assets/img/about-640.webp 640w, /assets/img/about-1280.webp 1280w" sizes="(max-width: 60rem) 92vw, 40vw" width="1280" height="1600" alt="Aleksandra Stachowicz" loading="lazy" decoding="async"></div>
-    <div class="ah-text">
-      <h2 id="about-h-title" data-split>Najpierw badania, potem ekrany</h2>
-      <p class="lead">Jestem Aleksandra, UX designerka z 5-letnim doświadczeniem w projektowaniu i badaniu produktów cyfrowych.</p>
-      <p>Projektuję funkcje end-to-end, od pierwszych badań po wdrożenie na produkcję. Projektowanie opieram na badaniach: wywiadach, testach użyteczności i audytach UX, które prowadziłam dla klientów z Polski i regionu MENA. Poza UX tworzę identyfikacje wizualne, grafiki i ilustracje.</p>
-      <a class="btn" href="/o-mnie/">Więcej o mnie</a>
+  <div class="brand-grid">
+    <div class="logo-stage" data-logo3d>
+      <span class="logo-fallback" role="img" aria-label="Logo AS"></span>
+      <p class="stage-hint">Porusz kursorem albo palcem, żeby obrócić logo</p>
+    </div>
+    <div class="brand-side">
+      <p class="brand-lead">Zaprojektowałam całą markę od strategii po zastosowania: wizję, misję i wartości, logo, system kolorów, typografię oraz materiały, w których to wszystko żyje.</p>
+      <dl class="pillars"><div><dt>Strategia</dt><dd>Wizja, misja i pięć wartości: empatia, przejrzystość, współpraca, innowacja i satysfakcja klienta.</dd></div><div><dt>Identyfikacja</dt><dd>Logo AS z połączonym znakiem, 6 kolorów głównych i 6 pastelowych, typografia oparta na Inter.</dd></div><div><dt>Zastosowania</dt><dd>Wizytówki, plakaty, merch i ilustracje: świrki, które nadają marce charakter.</dd></div></dl>
+      <a class="pill pill--accent" href="/projekty/marka-as/">Zobacz cały projekt marki →</a>
+      <h3 class="label">Wersje logo</h3>
+      <div class="variants">
+        <span class="variant v-night"></span><span class="variant v-white"></span><span class="variant v-rose"></span>
+      </div>
+      <h3 class="label">Kolory główne</h3>
+      <ul class="swatches"><li><span class="sw" style="--c:#CA005C"></span><span class="sw-name">Rose Red</span><span class="sw-hex">#CA005C</span></li><li><span class="sw" style="--c:#F60D78"></span><span class="sw-name">Rose</span><span class="sw-hex">#F60D78</span></li><li><span class="sw" style="--c:#FFCADE"></span><span class="sw-name">Fairy Tale</span><span class="sw-hex">#FFCADE</span></li><li><span class="sw" style="--c:#FBFBFB"></span><span class="sw-name">White</span><span class="sw-hex">#FBFBFB</span></li><li><span class="sw" style="--c:#B8B8B8"></span><span class="sw-name">Silver</span><span class="sw-hex">#B8B8B8</span></li><li><span class="sw" style="--c:#0F0F0F"></span><span class="sw-name">Night</span><span class="sw-hex">#0F0F0F</span></li></ul>
+      <h3 class="label">Skala</h3>
+      <div class="scale"><span class="scale-item"><span class="logo-mask" style="--s:16px"></span><small>16px</small></span><span class="scale-item"><span class="logo-mask" style="--s:32px"></span><small>32px</small></span><span class="scale-item"><span class="logo-mask" style="--s:64px"></span><small>64px</small></span><span class="scale-item"><span class="logo-mask" style="--s:128px"></span><small>128px</small></span></div>
     </div>
   </div>
 </section>
 </main>
 <footer class="site-footer" id="contact">
-  <p class="footer-cta" data-split>Masz projekt? Porozmawiajmy.</p>
+  <p class="footer-cta">Masz projekt? Porozmawiajmy.</p>
   <div class="contact-grid">
     <form class="contact-form" data-contact data-key="" data-to="aleksandra.stachowicz.ux@gmail.com" data-subject="Wiadomość z portfolio" data-msg-ok="Dziękuję! Wiadomość dotarła, odpiszę najszybciej, jak się da." data-msg-err="Nie udało się wysłać. Napisz bezpośrednio na adres obok." data-msg-mail="Otwiera się Twój program pocztowy z gotową wiadomością. Wystarczy kliknąć Wyślij." data-msg-invalid="Uzupełnij imię, poprawny e-mail i wiadomość." data-msg-sending="Wysyłam…" novalidate>
       <h2 class="contact-h">Napisz wiadomość</h2>
       <div class="cf-row">
-        <div class="cf-field"><label for="cf-name">Imię</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="cf-name-err"><p class="cf-err" id="cf-name-err" data-msg="Wpisz swoje imię."></p></div>
-        <div class="cf-field"><label for="cf-email">Twój e-mail</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="cf-email-err"><p class="cf-err" id="cf-email-err" data-msg-empty="Wpisz adres e-mail." data-msg="Ten adres e-mail wygląda na niepełny, sprawdź znak @ i domenę."></p></div>
+        <label class="cf-field"><span>Imię</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
+        <label class="cf-field"><span>Twój e-mail</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
       </div>
-      <div class="cf-field"><label for="cf-msg">Wiadomość</label><textarea id="cf-msg" name="message" rows="5" required maxlength="5000" aria-describedby="cf-msg-err"></textarea><p class="cf-err" id="cf-msg-err" data-msg="Napisz kilka słów wiadomości."></p></div>
+      <label class="cf-field"><span>Wiadomość</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
       <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
-      <div class="cf-actions"><button class="btn btn--big btn--primary" type="submit">Wyślij wiadomość</button><p class="cf-status" role="status" aria-live="polite"></p></div>
+      <div class="cf-actions"><button class="pill pill--big pill--accent" type="submit">Wyślij wiadomość</button><p class="cf-status" role="status" aria-live="polite"></p></div>
     </form>
     <div class="contact-direct">
       <p class="contact-or">albo napisz bezpośrednio</p>
       <a class="contact-mail" href="mailto:aleksandra.stachowicz.ux@gmail.com">aleksandra.stachowicz.ux@gmail.com</a>
       <div class="footer-links">
-                <button class="btn" type="button" data-copy="aleksandra.stachowicz.ux@gmail.com" data-copied="Skopiowano">Kopiuj adres</button>
-        <a class="btn" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener">LinkedIn</a>
+        <a class="pill" href="mailto:aleksandra.stachowicz.ux@gmail.com">Napisz do mnie</a>
+        <button class="pill" type="button" data-copy="aleksandra.stachowicz.ux@gmail.com" data-copied="Skopiowano">Kopiuj adres</button>
+        <a class="pill" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener" target="_blank">LinkedIn ↗</a>
       </div>
     </div>
   </div>
@@ -212,9 +193,12 @@
 </footer>
 <script src="/assets/js/contact.js" defer></script>
 <script src="/assets/js/theme.js" defer></script>
-<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/throw.js" defer></script>
+<script type="module" src="/assets/js/logo3d.js"></script>
+<script type="module" src="/assets/js/hero3d.js"></script>
 <script src="/assets/js/tiles.js" defer></script>
 <script src="/assets/js/intro.js" defer></script>
+<script src="/assets/js/swirls.js" defer></script>
 <button type="button" class="to-top" aria-label="Wróć na górę"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>(function(){var b=document.querySelector('.to-top');if(!b)return;var f=function(){b.classList.toggle('show',scrollY>innerHeight*1.2)};addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});var t=document.querySelector('.skip');});})();</script>
 </body>

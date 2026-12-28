@@ -59,7 +59,7 @@ const SURVEY = {
 const T = {
   pl: {
     cta: 'Wznieś się ponad swoje chmury', scroll: 'Przewiń w dół', skip: 'Pomiń',
-    kicker: 'Service design, 2020/21', title: 'Projekt Zachmurzenie', names: { agresja: 'Agresja', zmiennosc: 'Zmienność', apatia: 'Apatia' },
+    kicker: 'Service design · 2020/21', title: 'Projekt Zachmurzenie', names: { agresja: 'Agresja', zmiennosc: 'Zmienność', apatia: 'Apatia' },
     pick: 'Kliknij chmurę', pickHint: 'Każda chmura to inny nastrój. Słowa wokół niej to skojarzenia z ankiety.',
     about: 'O projekcie',
     lead: 'Projekt Zachmurzenie odpowiada na potrzeby osób zmagających się z zaburzeniami afektywnymi. Ma zmniejszać stygmatyzację, zachęcać do otwartej rozmowy i budować świadomość zdrowia psychicznego. Razem z kampanią ma zacząć rozmowę i stworzyć miejsce, w którym każdy może poczuć się akceptowany i wspierany.',
@@ -107,7 +107,7 @@ const T = {
   },
   en: {
     cta: 'Rise above your clouds', scroll: 'Scroll down', skip: 'Skip',
-    kicker: 'Service design, 2020/21', title: 'Projekt Zachmurzenie', names: { agresja: 'Aggression', zmiennosc: 'Volatility', apatia: 'Apathy' },
+    kicker: 'Service design · 2020/21', title: 'Projekt Zachmurzenie', names: { agresja: 'Aggression', zmiennosc: 'Volatility', apatia: 'Apathy' },
     pick: 'Click a cloud', pickHint: 'Each cloud is a different mood. The words around it are associations from the survey.',
     about: 'About project',
     lead: 'Projekt Zachmurzenie responds to the growing needs of people struggling with affective disorders. It aims to reduce stigma, encourage open communication and build awareness of mental health. Together with the campaign it is meant to start a conversation and create an environment where everyone can feel accepted and supported.',

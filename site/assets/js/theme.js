@@ -1,4 +1,4 @@
-// Theme toggle: light paper by default, choice remembered per browser.
+// Theme toggle: dark by default, choice remembered per browser.
 (function () {
   var btn = document.querySelector('.theme-toggle');
   if (!btn) return;
@@ -10,7 +10,7 @@
   }
   btn.addEventListener('click', function () {
     root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-    try { localStorage.setItem('as-theme', root.dataset.theme); } catch (e) {}
+    try { localStorage.setItem('as-theme-v2', root.dataset.theme); } catch (e) {}
     sync();
   });
   sync();
