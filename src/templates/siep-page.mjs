@@ -42,6 +42,7 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   const timeline = (ch) => `<ol class="sp-time">${ch.timeline.map(([d, t]) => `<li><b>${esc(d)}</b><span>${esc(t)}</span></li>`).join('')}</ol>`;
   const quotes = (ch) => `<div class="sx-quotes n${ch.quotes.length}">${ch.quotes.map((q, i) => { const [x, who] = Array.isArray(q) ? q : [q]; return `<figure class="sx-q c${i % 4}"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>${esc(x)}”</p></blockquote>${who ? `<figcaption>${esc(who)}</figcaption>` : ''}</figure>`; }).join('')}</div>`;
 
+  const cards = (items) => `<ul class="sx-cards n${items.length}">${items.map(([h, x], i) => `<li class="c${i % 4}" data-reveal><h4>${esc(h)}</h4><p>${esc(x)}</p></li>`).join('')}</ul>`;
   const Mg = L.messages;
   const messages = () => `
     <p class="cs-text">${esc(Mg.text)}</p>
@@ -76,7 +77,13 @@ export function siepPage({ lang, project, c, next, nextHref }) {
       ${sub(U.decisions, decisions(pt))}
       ${pt.messages ? sub(Mg.title, messages()) : ''}
     </div>`;
-    const extra = ch.parts ? ch.parts.map(part).join('') : '';
+    const extra = ch.story ? `
+    ${ch.role ? `<p class="sx-role">${esc(ch.role)}</p>` : ''}
+    <div class="sp-sub">
+      <h3 class="sp-subh">${esc(ch.story_title)}</h3>
+      <p class="sx-note">${esc(ch.story_note)}</p>
+      <ol class="sx-story">${ch.story.map(([n, h, x], i) => `<li class="c${i % 4}" data-reveal><span class="sx-story-phone"><span class="cs-steps-phone"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span></span><div class="sx-story-text"><h4>${esc(h)}</h4><p>${esc(x)}</p></div></li>`).join('')}</ol>
+    </div>` : '';
     return `
   <section class="sp-ch t-${ch.tag}" id="${ch.id}" aria-labelledby="${ch.id}-h">
     <header class="sp-ch-head">
@@ -93,14 +100,14 @@ export function siepPage({ lang, project, c, next, nextHref }) {
     ${ch.decisions ? sub(U.decisions, decisions(ch)) : ''}
     ${extra}
     ${ch.stats ? sub(U.results, stats(ch)) : ''}
-    ${ch.timeline ? sub(U.shipped, timeline(ch)) : ''}
-    ${ch.findings ? sub(U.findings, `<ul class="sp-learn">${ch.findings.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`) : ''}
+    ${ch.findings ? sub(U.findings, cards(ch.findings)) : ''}
     ${ch.after ? sub(U.after, `<p class="cs-text">${esc(ch.after)}</p>`) : ''}
     ${ch.quotes ? sub(U.quotes, quotes(ch)) : ''}
+    ${ch.timeline ? sub(U.shipped, timeline(ch)) : ''}
   </section>`;
   };
 
-  const learn = sec(L.learn.label, `<ul class="sp-learn">${L.learn.items.map((x) => `<li data-reveal>${esc(x)}</li>`).join('')}</ul>`);
+  const learn = `<section class="sp-end"><h2>${esc(L.learn.label)}</h2>${cards(L.learn.items)}</section>`;
 
   return `
 <article class="case sp" style="--tb:${project.tileBg};--tw:${project.tileWord}">

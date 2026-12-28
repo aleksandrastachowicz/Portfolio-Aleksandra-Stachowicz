@@ -624,11 +624,26 @@
           "Nie wiem, czy się da prościej, w żadnej fundacji nie spotkałam się z tym, żeby było gdzieś prościej"
         ],
         "findings": [
-          "Kluczowym momentem jest pierwszy zwrot. Obawy przed nowym programem ustępowały uldze, gdy pieniądze przychodziły tego samego albo następnego dnia.",
-          "Po miesiącu rozliczanie staje się nawykiem: kilka minut na bieżąco, do pół godziny w tygodniu, często w biegu i „na kolanie”.",
-          "Zgoda na AI bywała mylona z wnioskiem. Z 844 osób, które jej nie dały, dwie trzecie zmieniło zdanie później.",
-          "Granice zasad Podopieczni poznają po odrzuceniach, więc uzasadnienie musi mówić, co poprawić. Kolejne potrzeby to miejsce na opis wydatku i więcej niż jeden plik.",
-          "Odpowiedzią na pierwsze wywiady były pętla „Rozlicz kolejny wydatek”, wysyłanie dokumentu prosto z innej aplikacji i pasek wykorzystania limitu."
+          [
+            "Pierwszy zwrot zmienia wszystko",
+            "Obawy przed nowym programem ustępowały uldze, gdy pieniądze przychodziły tego samego albo następnego dnia."
+          ],
+          [
+            "Rozliczanie staje się nawykiem",
+            "Po miesiącu to kilka minut na bieżąco, do pół godziny w tygodniu, często w biegu i „na kolanie”."
+          ],
+          [
+            "Zgoda na AI myliła się z wnioskiem",
+            "Z 844 osób, które jej nie dały, dwie trzecie zmieniło zdanie później."
+          ],
+          [
+            "Zasady poznaje się po odrzuceniach",
+            "Dlatego uzasadnienie musi mówić, co poprawić. Kolejne potrzeby to opis wydatku i więcej niż jeden plik."
+          ],
+          [
+            "Szybkie poprawki po starcie",
+            "Pętla „Rozlicz kolejny wydatek”, wysyłanie dokumentu prosto z innej aplikacji i pasek wykorzystania limitu."
+          ]
         ],
         "blurb": "Do 5000 zł miesięcznie przez 12 miesięcy, z wnioskiem i rozliczaniem w aplikacji. Projektowałam dołączenie do programu, rozliczanie dokumentów i zgodę na AI."
       },
@@ -658,7 +673,6 @@
             "Pełnomocnictwo online"
           ]
         ],
-        "after": "Ścieżka papierowa została dla osób z telefonem bez internetu. Działy, które wysyłają linki, dostały przewodnik i szkolenie.",
         "quotes": [
           [
             "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da",
@@ -666,143 +680,72 @@
           ]
         ],
         "blurb": "Weryfikacja przez mObywatela albo pracownika Fundacji, także dla osób bez konta, i pełnomocnictwo podpisywane z linku w SMS-ie. Projektowałam magic link, komunikaty i ścieżkę Mocodawcy.",
-        "parts": [
-          {
-            "title": "Weryfikacja tożsamości",
-            "text": "Gdy metody automatyczne zawodziły, Podopieczny nie miał w aplikacji innej drogi, a drugą osobę dało się zweryfikować tylko z jej własnym kontem. Projektowałam magic link, logikę promowanych metod i komunikaty weryfikacji.",
-            "steps": [
-              [
-                "t01",
-                "Metody automatyczne"
-              ],
-              [
-                "t04",
-                "Nieudana próba"
-              ],
-              [
-                "t05",
-                "Pracownik na górze"
-              ],
-              [
-                "t08",
-                "Tożsamość potwierdzona"
-              ]
-            ],
-            "decisions": [
-              [
-                "Pracownik po niepowodzeniach",
-                "Szybsze metody są na start. Po dwóch nieudanych próbach albo 15 minutach bez wyniku na górę wychodzi weryfikacja przez pracownika."
-              ],
-              [
-                "Link zamiast zakładania konta",
-                "Drugi rodzic nie musi mieć konta. Dostaje link w SMS-ie, potwierdza numer kodem i widzi tylko ekrany weryfikacji. Link wygasa po 24 godzinach."
-              ]
-            ],
-            "messages": true
-          },
-          {
-            "title": "Pełnomocnictwo online",
-            "text": "Pełnomocnictwo jest potrzebne zawsze, gdy pełnoletnią osobę zgłasza ktoś inny, na przykład rodzic dorosłego dziecka albo małżonek. Bez niego nie da się podpisać Porozumienia, więc zbiórka czeka. Odbiorcą środków zostawała automatycznie osoba, która pierwsza zweryfikowała numer konta, i około 4 tysięcy osób nie miało wskazanego odbiorcy.",
-            "role": "Mój zakres: iteracja projektu i prototyp, koncepcja wyboru Odbiorcy środków, komunikaty, SMS-y, maile, pushe i PDF oświadczenia, ekrany startowe i modal wyjścia z procesu oraz zasady wyznaczania Odbiorcy środków spisane dla zespołu i Działu Weryfikacji.",
-            "process": [
-              [
-                "Styczeń–marzec",
-                "Iteracja istniejącego projektu i prototyp w Axure"
-              ],
-              [
-                "Marzec–kwiecień",
-                "Warsztat decyzji z Product Ownerem i prawnikami"
-              ],
-              [
-                "Wiosna",
-                "Komunikacja całej ścieżki: statusy, SMS-y, maile, pushe i PDF"
-              ],
-              [
-                "27.07",
-                "Pierwsza wersja na produkcji, potem wywiady z rodzinami"
-              ],
-              [
-                "Wrzesień",
-                "Wersja z wyborem Odbiorcy środków i szkolenie pracowników"
-              ]
-            ],
-            "flows": [
-              [
-                "Pełnomocnik",
-                [
-                  "Uzupełnia swoje dane i dane osoby zgłaszanej",
-                  "Wybiera ścieżkę: zdalnie, papierowo albo „Nie możesz uzyskać pełnomocnictwa?”",
-                  "Wysyła SMS z linkiem na numer Mocodawcy",
-                  "Na pulpicie widzi status: przesłano prośbę, trwa weryfikacja, udzielone"
-                ]
-              ],
-              [
-                "Mocodawca, z linku i bez konta",
-                [
-                  "Ekran „przygotuj się” z listą potrzebnych danych",
-                  "Kod z SMS-a i 4 cyfry PESEL albo data urodzenia",
-                  "Oświadczenie: udziel pełnomocnictwa albo zgłoś uwagi",
-                  "Wybór Odbiorcy środków",
-                  "Weryfikacja tożsamości, która działa jak podpis",
-                  "Podziękowanie, a PDF pełnomocnictwa trafia do dokumentów"
-                ]
-              ]
-            ],
-            "steps": [
-              [
-                "p06",
-                "Zdalnie albo papierowo"
-              ],
-              [
-                "p07",
-                "Numer Mocodawcy"
-              ],
-              [
-                "m01",
-                "Prośba z SMS-a"
-              ],
-              [
-                "m05",
-                "Oświadczenie"
-              ],
-              [
-                "m07",
-                "Wybór Odbiorcy środków"
-              ],
-              [
-                "m08",
-                "Podpis weryfikacją"
-              ]
-            ],
-            "decisions": [
-              [
-                "Najpierw oświadczenie, potem podpis",
-                "Weryfikacja tożsamości po przeczytaniu treści działa jak podpis. Nie trzeba papieru ani zdjęcia dowodu."
-              ],
-              [
-                "Minimum danych z linku",
-                "SMS i pierwszy ekran pokazują tylko imię Pełnomocnika. Wejście wymaga kodu z SMS-a, a link działa 7 dni."
-              ],
-              [
-                "„Mam uwagi” zamiast odrzucenia",
-                "Mocodawca, który nie zgadza się z treścią, nie musi niczego odrzucać. Proces się wstrzymuje, a uwaga trafia do pracownika."
-              ],
-              [
-                "Mocodawca wybiera Odbiorcę środków",
-                "Wybór zapisuje się razem z oświadczeniem, w tym samym podpisie. Zmiana wymaga nowego pełnomocnictwa."
-              ]
-            ]
-          }
+        "role": "Projektowałam pełnomocnictwo online od prototypu po wersję z wyborem Odbiorcy środków, a w weryfikacji magic link, logikę promowanych metod i komunikaty.",
+        "story_title": "Historia jednego pełnomocnictwa",
+        "story_note": "Halina i Jan to konta testowe, na których pokazuję prawdziwe ekrany z produkcji.",
+        "story": [
+          [
+            "p06",
+            "Halina zgłasza dorosłego Jana",
+            "Jan jest pełnoletni, więc do założenia zbiórki potrzebne jest jego pełnomocnictwo. Wcześniej oznaczało to druk, podpis i zdjęcia. Teraz Halina wybiera ścieżkę zdalną, a papierowa zostaje dla osób bez smartfona."
+          ],
+          [
+            "p07",
+            "Prośba idzie SMS-em",
+            "Halina wpisuje numer Jana i przed wysłaniem jeszcze raz go potwierdza. Jan dostanie link, który działa 7 dni."
+          ],
+          [
+            "m01",
+            "Jan nie musi zakładać konta",
+            "Link otwiera okrojoną aplikację z samym procesem. Jan widzi tylko imię Haliny, wchodzi kodem z SMS-a, a jeśli nie zna tej osoby, od razu może to zgłosić."
+          ],
+          [
+            "m05",
+            "Najpierw czyta, potem podpisuje",
+            "Pełna treść pełnomocnictwa jest przed podpisem. Jeśli coś się nie zgadza, Jan wybiera „Mam uwagi” i proces się wstrzymuje, zamiast kończyć odmową."
+          ],
+          [
+            "m07",
+            "Sam decyduje, kto dostanie pieniądze",
+            "Wcześniej Odbiorcą środków zostawał ten, kto pierwszy zweryfikował konto. Teraz wybiera Mocodawca, a wybór zapisuje się razem z podpisem."
+          ],
+          [
+            "m08",
+            "Podpis to weryfikacja tożsamości",
+            "Jan potwierdza tożsamość mObywatelem, przez bank albo zdjęciem dokumentu. To zastępuje odręczny podpis i zdjęcie dowodu."
+          ],
+          [
+            "t05",
+            "A jeśli weryfikacja się nie uda?",
+            "Po dwóch nieudanych próbach na górę wychodzi weryfikacja przez pracownika Fundacji. Komunikat zawsze mówi, co zrobić teraz, więc nikt nie zostaje bez wyjścia."
+          ],
+          [
+            "p15",
+            "Halina widzi postęp na pulpicie",
+            "Status zmienia się razem z krokami Jana: przesłano prośbę, trwa weryfikacja, udzielone. Gdy obie strony są zweryfikowane, pełnomocnictwo akceptuje się samo."
+          ]
         ]
       }
     ],
     "learn": {
       "label": "Wnioski",
       "items": [
-        "Pierwsze doświadczenie decyduje o ocenie. W Programie Codzienne Wydatki był to pierwszy szybki zwrot, przy weryfikacji pierwsza nieudana próba, po której musi być jasna droga dalej.",
-        "Ludzie poznają zasady po błędach, więc każdy komunikat o odrzuceniu albo niepowodzeniu mówi, co można zrobić teraz.",
-        "Projekt nie kończy się na wdrożeniu. Najwięcej dały poprawki po rozmowach z Podopiecznymi i szkoleniu, które pomogło zrozumieć ich codzienność.",
-        "Cyfrowa ścieżka nie wyklucza osób starszych, ale papier zostaje dla tych, którzy go potrzebują."
+        [
+          "Pierwsze wrażenie decyduje",
+          "Przy Programie Codzienne Wydatki był to pierwszy szybki zwrot, przy weryfikacji pierwsza nieudana próba, po której musi być jasna droga dalej."
+        ],
+        [
+          "Zasady poznaje się po błędach",
+          "Dlatego każdy komunikat o odrzuceniu albo niepowodzeniu mówi, co można zrobić teraz."
+        ],
+        [
+          "Wdrożenie to dopiero początek",
+          "Najwięcej dały poprawki po rozmowach z Podopiecznymi i szkoleniu, które pomogło zrozumieć ich codzienność."
+        ],
+        [
+          "Cyfrowo, ale nie tylko",
+          "Starsze osoby radzą sobie z cyfrową ścieżką, a papier zostaje dla tych, którzy go potrzebują."
+        ]
       ]
     }
   },
@@ -1423,11 +1366,26 @@
           "I don't know if it could be simpler, I've never seen anything simpler at any foundation"
         ],
         "findings": [
-          "The key moment is the first reimbursement. Worries about the new programme turned into relief when money arrived the same or the next day.",
-          "After a month, settling becomes a habit: a few minutes at a time, up to half an hour a week, often on the go.",
-          "AI consent was sometimes mistaken for the application itself. Of 844 people who didn't give it, two thirds changed their mind later.",
-          "Beneficiaries learn the limits of the rules through rejections, so a rejection has to say what to fix. Next needs: room to describe an expense and more than one file.",
-          "The first interviews led to a “Settle another expense” loop, sending a document straight from another app and a limit usage bar."
+          [
+            "The first reimbursement changes everything",
+            "Worries about the new programme turned into relief when money arrived the same or the next day."
+          ],
+          [
+            "Settling becomes a habit",
+            "After a month it takes a few minutes at a time, up to half an hour a week, often on the go."
+          ],
+          [
+            "AI consent was mistaken for the application",
+            "Of 844 people who didn’t give it, two thirds changed their mind later."
+          ],
+          [
+            "People learn the rules through rejections",
+            "So a rejection has to say what to fix. Next needs: room to describe an expense and more than one file."
+          ],
+          [
+            "Quick fixes after launch",
+            "A “Settle another expense” loop, sending a document straight from another app and a limit usage bar."
+          ]
         ],
         "blurb": "Up to 5000 PLN a month for 12 months, with the application and settlement in the app. I designed joining the programme, settling documents and the AI consent."
       },
@@ -1457,7 +1415,6 @@
             "Online power of attorney"
           ]
         ],
-        "after": "The paper path stays for people whose phone has no internet. Teams that send links got a guide and training.",
         "quotes": [
           [
             "If old people like us managed it, anyone can",
@@ -1465,143 +1422,72 @@
           ]
         ],
         "blurb": "Verification through mObywatel or a Foundation employee, also for people without an account, and a power of attorney signed from a text link. I designed the magic link, the messages and the grantor's path.",
-        "parts": [
-          {
-            "title": "Identity verification",
-            "text": "When automatic methods failed, beneficiaries had no other way in the app, and a second person could only be verified with their own account. I designed the magic link, the logic of promoted methods and the verification messages.",
-            "steps": [
-              [
-                "t01",
-                "Automatic methods"
-              ],
-              [
-                "t04",
-                "Failed attempt"
-              ],
-              [
-                "t05",
-                "Employee on top"
-              ],
-              [
-                "t08",
-                "Identity confirmed"
-              ]
-            ],
-            "decisions": [
-              [
-                "An employee after failures",
-                "Faster methods come first. After two failed attempts or 15 minutes without a result, verification by an employee moves to the top."
-              ],
-              [
-                "A link instead of an account",
-                "A second parent doesn't need an account. They get a text link, confirm their number with a code and see only the verification screens. The link expires after 24 hours."
-              ]
-            ],
-            "messages": true
-          },
-          {
-            "title": "Online power of attorney",
-            "text": "A power of attorney is needed whenever an adult is registered by someone else, for example a parent of an adult child or a spouse. Without it the Agreement can't be signed, so the fundraiser waits. The recipient of funds used to be whoever first verified a bank account, and about 4,000 people had no recipient set.",
-            "role": "My scope: iterating the design and the prototype, the concept of choosing the recipient of funds, messages, texts, emails, push notifications and the statement PDF, start screens and the exit modal, and the rules for assigning the recipient of funds written up for the team and the verification department.",
-            "process": [
-              [
-                "January–March",
-                "Iterating the existing design and an Axure prototype"
-              ],
-              [
-                "March–April",
-                "A decision workshop with the Product Owner and lawyers"
-              ],
-              [
-                "Spring",
-                "Communication along the whole path: statuses, texts, emails, push and PDF"
-              ],
-              [
-                "27.07",
-                "First version in production, then interviews with families"
-              ],
-              [
-                "September",
-                "A version with recipient choice and employee training"
-              ]
-            ],
-            "flows": [
-              [
-                "Proxy",
-                [
-                  "Fills in their own details and the registered person’s",
-                  "Chooses a path: remote, on paper or “Can’t get a power of attorney?”",
-                  "Sends a text with a link to the grantor’s number",
-                  "Sees the status on the dashboard: request sent, verifying, granted"
-                ]
-              ],
-              [
-                "Grantor, from the link and without an account",
-                [
-                  "A “get ready” screen listing what’s needed",
-                  "A code from the text and 4 digits of the PESEL number or a date of birth",
-                  "The statement: grant the power of attorney or add comments",
-                  "Choosing the recipient of funds",
-                  "Identity verification that works as a signature",
-                  "A thank-you screen, and the PDF goes to documents"
-                ]
-              ]
-            ],
-            "steps": [
-              [
-                "p06",
-                "Remote or on paper"
-              ],
-              [
-                "p07",
-                "Grantor's number"
-              ],
-              [
-                "m01",
-                "Request from a text"
-              ],
-              [
-                "m05",
-                "Statement"
-              ],
-              [
-                "m07",
-                "Choosing the recipient of funds"
-              ],
-              [
-                "m08",
-                "Sign by verifying"
-              ]
-            ],
-            "decisions": [
-              [
-                "Statement first, then signature",
-                "Verifying identity after reading the text works as a signature. No paper and no photo of an ID needed."
-              ],
-              [
-                "Minimum data from the link",
-                "The text and the first screen show only the proxy's first name. Getting in requires a code from the text, and the link works for 7 days."
-              ],
-              [
-                "“I have comments” instead of rejecting",
-                "A grantor who disagrees with the text doesn't have to reject anything. The process pauses and the comment goes to an employee."
-              ],
-              [
-                "The grantor chooses the recipient of funds",
-                "The choice is saved with the statement, in the same signature. Changing it needs a new power of attorney."
-              ]
-            ]
-          }
+        "role": "I designed the online power of attorney from the prototype to the version with recipient choice, and for verification the magic link, the logic of promoted methods and the messages.",
+        "story_title": "The story of one power of attorney",
+        "story_note": "Halina and Jan are test accounts I use to show real production screens.",
+        "story": [
+          [
+            "p06",
+            "Halina registers Jan, an adult",
+            "Jan is an adult, so his power of attorney is needed to start a fundraiser. That used to mean printing, signing and photos. Now Halina picks the remote path, and the paper one stays for people without a smartphone."
+          ],
+          [
+            "p07",
+            "The request goes by text",
+            "Halina enters Jan’s number and confirms it once more before sending. Jan gets a link that works for 7 days."
+          ],
+          [
+            "m01",
+            "Jan doesn’t need an account",
+            "The link opens a trimmed-down app with only this process. Jan sees just Halina’s first name, gets in with a code from the text, and can report it straight away if he doesn’t know her."
+          ],
+          [
+            "m05",
+            "He reads first, then signs",
+            "The full text of the power of attorney comes before the signature. If something is wrong, Jan picks “I have comments” and the process pauses instead of ending in a refusal."
+          ],
+          [
+            "m07",
+            "He decides who gets the money",
+            "The recipient of funds used to be whoever first verified a bank account. Now the grantor chooses, and the choice is saved together with the signature."
+          ],
+          [
+            "m08",
+            "The signature is identity verification",
+            "Jan confirms his identity with mObywatel, his bank or a photo of a document. That replaces a handwritten signature and a photo of his ID."
+          ],
+          [
+            "t05",
+            "What if verification fails?",
+            "After two failed attempts, verification by a Foundation employee moves to the top. The message always says what to do now, so nobody is left stuck."
+          ],
+          [
+            "p15",
+            "Halina sees progress on her dashboard",
+            "The status follows Jan’s steps: request sent, verifying, granted. Once both sides are verified, the power of attorney is accepted automatically."
+          ]
         ]
       }
     ],
     "learn": {
       "label": "What I learned",
       "items": [
-        "The first experience shapes the whole opinion. In the Everyday Expenses Programme it was the first quick reimbursement, for verification the first failed attempt, which needs a clear way forward.",
-        "People learn the rules through mistakes, so every rejection or failure message says what you can do now.",
-        "A project doesn't end at launch. The biggest gains came from fixes after interviews with beneficiaries and a training session that helped us understand their everyday life.",
-        "A digital path doesn't exclude older people, but paper stays for those who need it."
+        [
+          "First impressions decide",
+          "For the Everyday Expenses Programme it was the first quick reimbursement, for verification the first failed attempt, which needs a clear way forward."
+        ],
+        [
+          "People learn rules through mistakes",
+          "So every rejection or failure message says what you can do now."
+        ],
+        [
+          "Launch is only the start",
+          "The biggest gains came from fixes after interviews with beneficiaries and a training session that helped us understand their everyday life."
+        ],
+        [
+          "Digital, but not only",
+          "Older people manage the digital path, and paper stays for those who need it."
+        ]
       ]
     }
   }
