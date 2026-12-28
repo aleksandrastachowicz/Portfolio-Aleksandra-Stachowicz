@@ -31,25 +31,64 @@
     "problem": {
       "label": "Problem",
       "statement": "Pomoc nie może czekać na papier.",
-      "text": "Stała wypłata bez dokumentów musiała zamienić się w rozliczanie paragonów. Weryfikacja tożsamości kończyła się ślepą uliczką, gdy zawodziły metody automatyczne. Pełnomocnictwo trzeba było drukować, podpisywać i fotografować, a zbiórka w tym czasie czekała."
+      "items": [
+        [
+          "pcw",
+          "Stała wypłata bez dokumentów musiała zamienić się w rozliczanie paragonów."
+        ],
+        [
+          "wer",
+          "Weryfikacja tożsamości kończyła się ślepą uliczką, gdy zawodziły metody automatyczne."
+        ],
+        [
+          "poa",
+          "Pełnomocnictwo trzeba było drukować, podpisywać i fotografować, a zbiórka w tym czasie czekała."
+        ]
+      ]
     },
     "research": {
       "label": "Research",
-      "text": "Przy każdym procesie zaczynałam od zgłoszeń i raportów, potem prototyp i testy. Przy Codziennych Wydatkach było co najmniej 26 wywiadów telefonicznych po starcie, przy pełnomocnictwach wywiady z rodzinami po wdrożeniu.",
+      "text": "Przy każdym procesie zaczynałam od zgłoszeń i raportów, potem prototyp i testy.",
       "quotes": [
-        "Przecież to jest sekunda zrobić zdjęcie i wysłać w aplikacji",
-        "Wszystko jest bardzo szybko, jestem w szoku",
-        "Czy to jest jakaś sztuczna inteligencja?",
-        "Z mojego punktu widzenia samotnej mamy, która żyje od pierwszego do pierwszego, tamto było lepsze"
+        [
+          "Wszystko jest bardzo szybko, jestem w szoku",
+          "pcw"
+        ],
+        [
+          "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da",
+          "poa"
+        ],
+        [
+          "Łatwiej naprawdę nie można",
+          "pcw"
+        ],
+        [
+          "Jeśli ja to ogarnęłam, a naprawdę jestem nieinformatyczna, to łatwe",
+          "pcw"
+        ]
       ],
-      "quotes_hint": "Cytaty z wywiadów po starcie Codziennych Wydatków, także te krytyczne. Można je rzucać."
+      "quotes_hint": "Cytaty z wywiadów po wdrożeniu. Można je rzucać.",
+      "items": [
+        [
+          "pcw",
+          "Co najmniej 26 wywiadów telefonicznych po starcie programu i analiza zgłoszeń."
+        ],
+        [
+          "wer",
+          "Analiza raportów weryfikacji i zgłoszeń do Działu Weryfikacji, testy mObywatela na desktopie i telefonie."
+        ],
+        [
+          "poa",
+          "Prototyp z Product Ownerem i prawnikami, a po wdrożeniu wywiady z rodzinami."
+        ]
+      ]
     },
     "flow": {
       "label": "Trzy procesy",
       "title": "Jak to się rozwijało",
       "rows": [
         {
-          "name": "Codzienne Wydatki: zwrot za paragony",
+          "name": "Zwrot za paragony",
           "steps": [
             [
               "14",
@@ -63,10 +102,11 @@
               "17",
               "Rozlicz kolejny"
             ]
-          ]
+          ],
+          "tag": "pcw"
         },
         {
-          "name": "Weryfikacja: nikt nie zostaje bez wyjścia",
+          "name": "Nikt nie zostaje bez wyjścia",
           "steps": [
             [
               "t04",
@@ -76,10 +116,11 @@
               "t05",
               "Pracownik na górze"
             ]
-          ]
+          ],
+          "tag": "wer"
         },
         {
-          "name": "Pełnomocnictwo, strona pełnomocnika: prośba bez papieru",
+          "name": "Strona pełnomocnika: prośba bez papieru",
           "steps": [
             [
               "p06",
@@ -93,10 +134,11 @@
               "p15",
               "Status na pulpicie"
             ]
-          ]
+          ],
+          "tag": "poa"
         },
         {
-          "name": "Pełnomocnictwo, strona Mocodawcy: podpis z linku, bez konta",
+          "name": "Strona Mocodawcy: podpis z linku, bez konta",
           "steps": [
             [
               "m01",
@@ -114,7 +156,8 @@
               "m08",
               "Podpis weryfikacją"
             ]
-          ]
+          ],
+          "tag": "poa"
         }
       ]
     },
@@ -125,19 +168,23 @@
         "rows": [
           [
             "Wydatki",
-            "Stała wypłata, bez dokumentów"
+            "Stała wypłata, bez dokumentów",
+            "pcw"
           ],
           [
             "Weryfikacja",
-            "Tylko automatyczna"
+            "Tylko automatyczna",
+            "wer"
           ],
           [
             "Pełnomocnictwo",
-            "Druk, podpis, zdjęcie"
+            "Druk, podpis, zdjęcie",
+            "poa"
           ],
           [
             "Druga osoba",
-            "Musi mieć konto"
+            "Musi mieć konto",
+            "wer"
           ]
         ]
       },
@@ -146,19 +193,23 @@
         "rows": [
           [
             "Wydatki",
-            "Zwrot za paragony do 5000 zł"
+            "Zwrot za paragony do 5000 zł",
+            "pcw"
           ],
           [
             "Weryfikacja",
-            "mObywatel albo pracownik"
+            "mObywatel albo pracownik",
+            "wer"
           ],
           [
             "Pełnomocnictwo",
-            "Link w SMS-ie i podpis weryfikacją"
+            "Link w SMS-ie i podpis weryfikacją",
+            "poa"
           ],
           [
             "Druga osoba",
-            "Bez konta, z linku"
+            "Bez konta, z linku",
+            "wer"
           ]
         ]
       },
@@ -170,22 +221,26 @@
         [
           "Limit na widoku i jeden dokument naraz",
           "Nowy program ginął obok refundacji, więc wybór jest na pierwszym ekranie, a przy nim pozostały limit. Pętla „Rozlicz kolejny” skraca drogę przy kilku paragonach.",
-          "14"
+          "14",
+          "pcw"
         ],
         [
           "Pracownik odsłania się po niepowodzeniach",
           "Szybsze metody są na start, a po dwóch nieudanych próbach na górę wychodzi weryfikacja przez pracownika Fundacji.",
-          "t05"
+          "t05",
+          "wer"
         ],
         [
           "Najpierw oświadczenie, potem podpis",
           "Weryfikacja tożsamości po przeczytaniu treści działa jak podpis. Mocodawca wie, co podpisuje, i wskazuje, kto dostaje środki.",
-          "m05"
+          "m05",
+          "poa"
         ],
         [
           "AI tylko za zgodą",
           "Zgoda jest dobrowolna i nic nie blokuje. Odwołanie zawsze rozpatruje człowiek.",
-          "07"
+          "07",
+          "pcw"
         ]
       ]
     },
@@ -195,28 +250,41 @@
         [
           "4277",
           "",
-          "zaakceptowanych wniosków do Codziennych Wydatków do 23.11"
+          "zaakceptowanych wniosków do Codziennych Wydatków do 23.11",
+          "pcw"
         ],
         [
           "92",
           "%",
-          "wniosków ze zgodą na AI"
+          "wniosków ze zgodą na AI",
+          "pcw"
         ],
         [
           "6/7",
           "",
-          "osób oceniło łatwość wniosku na 7 w skali 1–7"
+          "osób oceniło łatwość wniosku na 7 w skali 1–7",
+          "pcw"
         ],
         [
           "3",
           "",
-          "procesy, które przeszły z papieru do aplikacji"
+          "procesy, które przeszły z papieru do aplikacji",
+          ""
         ]
       ]
     },
     "learnings": {
       "label": "Wnioski",
-      "text": "Każdy proces dostawał poprawki po starcie: pętlę „Rozlicz kolejny wydatek”, potykacz przy zgodzie na AI, wysyłanie dokumentu z innej aplikacji i pasek wykorzystania limitu. Ścieżka papierowa została dla osób z telefonem bez internetu."
+      "items": [
+        [
+          "pcw",
+          "Po starcie doszły poprawki: pętla „Rozlicz kolejny wydatek”, potykacz przy zgodzie na AI, wysyłanie dokumentu z innej aplikacji i pasek wykorzystania limitu."
+        ],
+        [
+          "poa",
+          "Ścieżka papierowa została dla osób z telefonem bez internetu."
+        ]
+      ]
     },
     "next": "Następny projekt",
     "messages": {
@@ -394,7 +462,8 @@
             "Link traci ważność, a ekran mówi to wprost: „Ten link stracił ważność”."
           ]
         ]
-      }
+      },
+      "tag": "wer"
     },
     "maps": {
       "label": "Skala",
@@ -403,11 +472,13 @@
       "maps": [
         [
           "map-pelnomocnictwo",
-          "Pełnomocnictwo: ścieżka papierowa i na odległość, po stronie pełnomocnika i Mocodawcy"
+          "Pełnomocnictwo: ścieżka papierowa i na odległość, po stronie pełnomocnika i Mocodawcy",
+          "poa"
         ],
         [
           "map-konto",
-          "Ekran weryfikacji numeru konta: wszystkie układy"
+          "Ekran weryfikacji numeru konta: wszystkie układy",
+          "wer"
         ]
       ],
       "accTitle": "Kto widzi jaki numer konta",
@@ -425,9 +496,32 @@
           "Odbiorcą środków jest pełnomocnik",
           "Pełnomocnik widzi przede wszystkim swój numer. Numer Mocodawcy, jeśli go mamy, jest tylko do odczytu."
         ]
-      ]
+      ],
+      "accTag": "wer"
     },
-    "note": "Pokazuję wybrane ekrany i fragmenty, nie całe procesy. Aplikacja przetwarza dane osobowe i dane o zdrowiu Podopiecznych, więc ze względu na RODO i zasady Fundacji część ekranów i szczegółów pomijam. Dane na zrzutach są testowe, a twarze i numery kont ukryte."
+    "note": "Pokazuję wybrane ekrany. Ze względu na RODO część pomijam, a dane na zrzutach są testowe.",
+    "tags": {
+      "pcw": "Codzienne Wydatki",
+      "wer": "Weryfikacje",
+      "poa": "Pełnomocnictwo online"
+    },
+    "legend": {
+      "title": "Ten case łączy trzy osobne projekty. Każdy fragment ma etykietę projektu:",
+      "items": [
+        [
+          "pcw",
+          "zwrot pieniędzy za paragony zamiast stałej wypłaty"
+        ],
+        [
+          "wer",
+          "tożsamość i numer konta, także przez pracownika Fundacji"
+        ],
+        [
+          "poa",
+          "pełnomocnictwo podpisane z linku w SMS-ie, bez papieru"
+        ]
+      ]
+    }
   },
   "en": {
     "lead": "In 2026 I designed three processes in the Moje Siepomaga app that used to need paper, phone calls or manual work at the Foundation. Siepomaga is one of the first NGOs in Poland to run them fully digitally.",
@@ -453,25 +547,64 @@
     "problem": {
       "label": "Problem",
       "statement": "Help can't wait for paperwork.",
-      "text": "A fixed payment with no documents had to become receipt-based reimbursement. Identity verification hit a dead end when automatic methods failed. A power of attorney had to be printed, signed and photographed while the fundraiser waited."
+      "items": [
+        [
+          "pcw",
+          "A fixed payment with no documents had to become receipt-based reimbursement."
+        ],
+        [
+          "wer",
+          "Identity verification hit a dead end when automatic methods failed."
+        ],
+        [
+          "poa",
+          "A power of attorney had to be printed, signed and photographed while the fundraiser waited."
+        ]
+      ]
     },
     "research": {
       "label": "Research",
-      "text": "Each process started with tickets and reports, then a prototype and tests. Everyday Expenses had at least 26 phone interviews after launch, and families were interviewed after the online power of attorney shipped.",
+      "text": "Each process started with tickets and reports, then a prototype and tests.",
       "quotes": [
-        "It takes a second to take a photo and send it in the app",
-        "Everything is so fast, I'm in shock",
-        "Is this some kind of artificial intelligence?",
-        "From where I stand, as a single mum living from one payday to the next, the old way was better"
+        [
+          "Everything is so fast, I'm in shock",
+          "pcw"
+        ],
+        [
+          "If old people like us managed it, anyone can",
+          "poa"
+        ],
+        [
+          "It really couldn't be easier",
+          "pcw"
+        ],
+        [
+          "If I managed it, and I'm really not into computers, it's easy",
+          "pcw"
+        ]
       ],
-      "quotes_hint": "Quotes from interviews after Everyday Expenses launched, critical ones included, translated. You can throw them."
+      "quotes_hint": "Quotes from interviews after launch, translated. You can throw them.",
+      "items": [
+        [
+          "pcw",
+          "At least 26 phone interviews after launch and an analysis of tickets."
+        ],
+        [
+          "wer",
+          "Analysis of verification reports and tickets to the verification team, mObywatel tested on desktop and phone."
+        ],
+        [
+          "poa",
+          "A prototype with the Product Owner and lawyers, then interviews with families after launch."
+        ]
+      ]
     },
     "flow": {
       "label": "Three processes",
       "title": "How it evolved",
       "rows": [
         {
-          "name": "Everyday Expenses: money back for receipts",
+          "name": "Money back for receipts",
           "steps": [
             [
               "14",
@@ -485,10 +618,11 @@
               "17",
               "Settle another"
             ]
-          ]
+          ],
+          "tag": "pcw"
         },
         {
-          "name": "Verification: nobody is left stuck",
+          "name": "Nobody is left stuck",
           "steps": [
             [
               "t04",
@@ -498,10 +632,11 @@
               "t05",
               "Employee on top"
             ]
-          ]
+          ],
+          "tag": "wer"
         },
         {
-          "name": "Power of attorney, the proxy's side: a request without paper",
+          "name": "The proxy's side: a request without paper",
           "steps": [
             [
               "p06",
@@ -515,10 +650,11 @@
               "p15",
               "Status on the dashboard"
             ]
-          ]
+          ],
+          "tag": "poa"
         },
         {
-          "name": "Power of attorney, the grantor's side: signed from a link, no account",
+          "name": "The grantor's side: signed from a link, no account",
           "steps": [
             [
               "m01",
@@ -536,7 +672,8 @@
               "m08",
               "Sign by verifying"
             ]
-          ]
+          ],
+          "tag": "poa"
         }
       ]
     },
@@ -547,19 +684,23 @@
         "rows": [
           [
             "Expenses",
-            "Fixed payment, no documents"
+            "Fixed payment, no documents",
+            "pcw"
           ],
           [
             "Verification",
-            "Automatic only"
+            "Automatic only",
+            "wer"
           ],
           [
             "Power of attorney",
-            "Print, sign, photograph"
+            "Print, sign, photograph",
+            "poa"
           ],
           [
             "Second person",
-            "Needs an account"
+            "Needs an account",
+            "wer"
           ]
         ]
       },
@@ -568,19 +709,23 @@
         "rows": [
           [
             "Expenses",
-            "Receipts reimbursed up to PLN 5,000"
+            "Receipts reimbursed up to PLN 5,000",
+            "pcw"
           ],
           [
             "Verification",
-            "mObywatel or an employee"
+            "mObywatel or an employee",
+            "wer"
           ],
           [
             "Power of attorney",
-            "Text message link, signed by verifying"
+            "Text message link, signed by verifying",
+            "poa"
           ],
           [
             "Second person",
-            "No account, from the link"
+            "No account, from the link",
+            "wer"
           ]
         ]
       },
@@ -592,22 +737,26 @@
         [
           "Limit in view, one document at a time",
           "The new programme got lost next to refunds, so the choice is on the first screen with the remaining limit. “Settle another” shortens the path for several receipts.",
-          "14"
+          "14",
+          "pcw"
         ],
         [
           "The employee option appears after failures",
           "Faster methods come first; after two failed attempts, verification by a Foundation employee moves to the top.",
-          "t05"
+          "t05",
+          "wer"
         ],
         [
           "Statement first, then signature",
           "Verifying identity after reading the text works as a signature. The grantor knows what they sign and chooses who receives the funds.",
-          "m05"
+          "m05",
+          "poa"
         ],
         [
           "AI only with consent",
           "Consent is voluntary and blocks nothing. Appeals always go to a person.",
-          "07"
+          "07",
+          "pcw"
         ]
       ]
     },
@@ -617,28 +766,41 @@
         [
           "4277",
           "",
-          "Everyday Expenses applications accepted by 23.11"
+          "Everyday Expenses applications accepted by 23.11",
+          "pcw"
         ],
         [
           "92",
           "%",
-          "of applications with AI consent"
+          "of applications with AI consent",
+          "pcw"
         ],
         [
           "6/7",
           "",
-          "people rated the application 7 out of 7 for ease"
+          "people rated the application 7 out of 7 for ease",
+          "pcw"
         ],
         [
           "3",
           "",
-          "processes moved from paper into the app"
+          "processes moved from paper into the app",
+          ""
         ]
       ]
     },
     "learnings": {
       "label": "Learnings",
-      "text": "Every process got fixes after launch: the “Settle another expense” loop, a nudge at the AI consent, sending a document from another app and a limit usage bar. The paper path stays for people whose phone has no internet."
+      "items": [
+        [
+          "pcw",
+          "Fixes followed after launch: the “Settle another expense” loop, a nudge at the AI consent, sending a document from another app and a limit usage bar."
+        ],
+        [
+          "poa",
+          "The paper path stays for people whose phone has no internet."
+        ]
+      ]
     },
     "next": "Next project",
     "messages": {
@@ -816,7 +978,8 @@
             "The link expires and the screen says so plainly: “This link has expired”."
           ]
         ]
-      }
+      },
+      "tag": "wer"
     },
     "maps": {
       "label": "Scale",
@@ -825,11 +988,13 @@
       "maps": [
         [
           "map-pelnomocnictwo",
-          "Power of attorney: paper and remote paths, on the attorney's and the principal's side"
+          "Power of attorney: paper and remote paths, on the attorney's and the principal's side",
+          "poa"
         ],
         [
           "map-konto",
-          "Bank account verification screen: every layout"
+          "Bank account verification screen: every layout",
+          "wer"
         ]
       ],
       "accTitle": "Who sees which account number",
@@ -847,8 +1012,31 @@
           "The attorney is the funds recipient",
           "The attorney sees mainly their own number. The principal's number, if we have it, is read-only."
         ]
-      ]
+      ],
+      "accTag": "wer"
     },
-    "note": "I show selected screens and excerpts, not whole processes. The app handles personal and health data of the Foundation's beneficiaries, so because of GDPR and the Foundation's rules some screens and details are left out. Data on the screenshots is test data, and faces and account numbers are hidden."
+    "note": "I show selected screens. Some are left out because of GDPR, and data on the screenshots is test data.",
+    "tags": {
+      "pcw": "Everyday Expenses",
+      "wer": "Verification",
+      "poa": "Online power of attorney"
+    },
+    "legend": {
+      "title": "This case covers three separate projects. Every part is labelled with its project:",
+      "items": [
+        [
+          "pcw",
+          "money back for receipts instead of a fixed payment"
+        ],
+        [
+          "wer",
+          "identity and bank account, also through a Foundation employee"
+        ],
+        [
+          "poa",
+          "a power of attorney signed from a text message link, without paper"
+        ]
+      ]
+    }
   }
 }

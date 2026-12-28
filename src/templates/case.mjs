@@ -5,6 +5,8 @@ import { esc } from '../i18n.mjs';
 export function casePage({ lang, project, c, next, nextHref }) {
   const L = c[lang];
   const img = (n) => `/assets/img/cases/${c.slug}/${n}.webp`;
+  const tg = (k, txt) => (k && L.tags ? `<span class="cs-tag t-${k}">${esc(txt || L.tags[k])}</span>` : (txt ? esc(txt) : ''));
+  const tagged = (items) => `<ul class="cs-tagged">${items.map(([k, x]) => `<li data-reveal>${tg(k)}<p>${esc(x)}</p></li>`).join('')}</ul>`;
   const sec = (label, inner, cls = '') => `<section class="cs ${cls}"><h2 class="cs-label">${esc(label)}</h2><div class="cs-body">${inner}</div></section>`;
 
   const hero = `
@@ -24,14 +26,15 @@ export function casePage({ lang, project, c, next, nextHref }) {
   <section class="cs-intro">
     <p class="cs-lead" data-reveal>${esc(L.lead)}</p>
     <dl class="cs-meta" data-reveal>${L.meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${L.note ? `
-    <p class="cs-note" data-reveal>${esc(L.note)}</p>` : ''}
+    <p class="cs-note" data-reveal>${esc(L.note)}</p>` : ''}${L.legend ? `
+    <div class="cs-legend" data-reveal><p>${esc(L.legend.title)}</p><ul>${L.legend.items.map(([k, x]) => `<li>${tg(k)}<span>${esc(x)}</span></li>`).join('')}</ul></div>` : ''}
   </section>`;
 
-  const problem = sec(L.problem.label, `<p class="cs-statement" data-reveal>${esc(L.problem.statement)}</p><p class="cs-text" data-reveal>${esc(L.problem.text)}</p>`);
+  const problem = sec(L.problem.label, `<p class="cs-statement" data-reveal>${esc(L.problem.statement)}</p>${L.problem.items ? tagged(L.problem.items) : `<p class="cs-text" data-reveal>${esc(L.problem.text)}</p>`}`);
 
-  const research = sec(L.research.label, `<p class="cs-text" data-reveal>${esc(L.research.text)}</p>
-    <div class="cs-quotes" data-throw-area>
-      ${L.research.quotes.map((q, i) => `<blockquote class="cs-quote q${i + 1}" data-throw>„${esc(q)}”</blockquote>`).join('')}
+  const research = sec(L.research.label, `<p class="cs-text" data-reveal>${esc(L.research.text)}</p>${L.research.items ? tagged(L.research.items) : ''}
+    ${L.research.tag ? `<p class="cs-quotes-tag">${tg(L.research.tag)}</p>` : ''}<div class="cs-quotes" data-throw-area>
+      ${L.research.quotes.map((q, i) => { const [x, k] = Array.isArray(q) ? q : [q]; return `<blockquote class="cs-quote q${i + 1}" data-throw>„${esc(x)}”${k ? `<span class="cs-quote-tag">${tg(k)}</span>` : ''}</blockquote>`; }).join('')}
     </div>
     <p class="cs-hint">${esc(L.research.quotes_hint)}</p>`);
 
@@ -40,7 +43,7 @@ export function casePage({ lang, project, c, next, nextHref }) {
       <svg class="cs-flow-lines" aria-hidden="true"></svg>
       ${L.flow.rows.map((r) => `
       <div class="cs-flow-row">
-        <p class="cs-flow-name">${esc(r.name)}</p>
+        <p class="cs-flow-name">${tg(r.tag)} ${esc(r.name)}</p>
         <ol>${r.steps.map(([n, label], i) => `<li class="cs-node"><span class="cs-node-phone"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span><span class="cs-node-label">${esc(label)}</span></li>`).join('')}</ol>
       </div>`).join('')}
     </div>`, 'cs-wide');
@@ -62,19 +65,19 @@ export function casePage({ lang, project, c, next, nextHref }) {
       <p class="cs-text gd-hint">${esc(D.hint)}</p>
     </div>`, 'cs-wide') : '';
   const ba = L.before_after;
-  const side = (s, cls) => `<div class="cs-ba-side ${cls}"><p class="cs-ba-name">${esc(s.name)}</p><dl>${s.rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>`;
+  const side = (s, cls) => `<div class="cs-ba-side ${cls}"><p class="cs-ba-name">${esc(s.name)}</p><dl>${s.rows.map(([k, v, t]) => `<div><dt>${tg(t, k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>`;
   const beforeAfter = sec(ba.label, `
     <div class="cs-ba cs-ba-static">
       ${side(ba.before, 'before')}
       ${side(ba.after, 'after')}
     </div>`, 'cs-wide');
 
-  const decisions = sec(L.decisions.label, `<ol class="cs-decisions">${L.decisions.items.map(([h, p, n], i) => `
-    <li data-reveal><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div><span class="cs-dec-phone" data-tilt><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span></li>`).join('')}
+  const decisions = sec(L.decisions.label, `<ol class="cs-decisions">${L.decisions.items.map(([h, p, n, t], i) => `
+    <li data-reveal><div>${tg(t)}<h3>${esc(h)}</h3><p>${esc(p)}</p></div><span class="cs-dec-phone" data-tilt><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span></li>`).join('')}
   </ol>`, 'cs-wide');
 
   const Mg = L.messages;
-  const messages = Mg ? sec(Mg.label, `<h3 class="cs-h3" data-reveal>${esc(Mg.title)}</h3>
+  const messages = Mg ? sec(Mg.label, `${Mg.tag ? `<p class="cs-sec-tag">${tg(Mg.tag)}</p>` : ''}<h3 class="cs-h3" data-reveal>${esc(Mg.title)}</h3>
     <p class="cs-text" data-reveal>${esc(Mg.text)}</p>
     <div class="vm" data-vm='${JSON.stringify(Mg).replace(/'/g, '&#39;')}'>
       <div class="vm-side">
@@ -121,17 +124,17 @@ export function casePage({ lang, project, c, next, nextHref }) {
   const Mp = L.maps;
   const maps = Mp ? sec(Mp.label, `<h3 class="cs-h3" data-reveal>${esc(Mp.title)}</h3>
     <p class="cs-text" data-reveal>${esc(Mp.text)}</p>
-    <ul class="mp">${Mp.maps.map(([n, t]) => `<li data-reveal><span class="mp-img"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span><p>${esc(t)}</p></li>`).join('')}</ul>
-    <h3 class="cs-h3 vm-mlh" data-reveal>${esc(Mp.accTitle)}</h3>
+    <ul class="mp">${Mp.maps.map(([n, t, k]) => `<li data-reveal><span class="mp-img"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span>${tg(k)}<p>${esc(t)}</p></li>`).join('')}</ul>
+    ${Mp.accTag ? `<p class="cs-sec-tag">${tg(Mp.accTag)}</p>` : ''}<h3 class="cs-h3 vm-mlh" data-reveal>${esc(Mp.accTitle)}</h3>
     <p class="cs-text" data-reveal>${esc(Mp.accText)}</p>
     <ol class="vm-rules mp-acc">${Mp.acc.map(([h, p]) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ol>`, 'cs-wide') : '';
 
   const R = L.results;
   const results = R.timeline
     ? sec(R.label, `<ol class="cs-timeline" data-timeline>${R.timeline.map(([d, t]) => `<li><span class="cs-tl-date">${esc(d)}</span><span class="cs-tl-text">${esc(t)}</span></li>`).join('')}</ol>`, 'cs-wide')
-    : sec(R.label, `<dl class="cs-stats">${R.stats.map(([num, suf, label]) => `<div data-reveal><dt><span data-count="${esc(num)}">${esc(num)}</span>${esc(suf)}</dt><dd>${esc(label)}</dd></div>`).join('')}</dl>`, 'cs-wide');
+    : sec(R.label, `<dl class="cs-stats">${R.stats.map(([num, suf, label, t]) => `<div data-reveal><dt><span data-count="${esc(num)}">${esc(num)}</span>${esc(suf)}</dt><dd>${esc(label)}${t ? `<br>${tg(t)}` : ''}</dd></div>`).join('')}</dl>`, 'cs-wide');
 
-  const learn = sec(L.learnings.label, `<p class="cs-text" data-reveal>${esc(L.learnings.text)}</p>`);
+  const learn = sec(L.learnings.label, L.learnings.items ? tagged(L.learnings.items) : `<p class="cs-text" data-reveal>${esc(L.learnings.text)}</p>`);
 
   return `
 <article class="case" style="--tb:${project.tileBg};--tw:${project.tileWord}">
