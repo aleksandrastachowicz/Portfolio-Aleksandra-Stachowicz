@@ -1512,3 +1512,17 @@
 .zach .zst{gap:clamp(20px,3vw,40px);margin-top:32px}
 [data-theme="light"] .zach .zst-c b,[data-theme="light"] .zach .zev dt{color:#0F0F0F;text-shadow:none}
 @media (max-width:720px){.zach .zev{grid-template-columns:1fr 1fr}}
+/* Siepomaga hero: every piece lives on the right, the title side stays clear (pieces also bounce only inside this area) */
+@media (min-width:821px){
+  .sp-hero .gh-stage{left:48%;width:auto;right:0;bottom:clamp(120px,14vw,200px)}
+  .sp-hero .gh-stage>.sh-pill.id{left:0;top:2%;bottom:auto}
+  .sp-hero .gh-stage>.sh-pill:not(.id){left:56%;top:0;bottom:auto}
+  .sp-hero .gh-stage>.gh-scr.a{left:5%;top:9%}
+  .sp-hero .gh-stage>.gh-scr.b{left:52%;top:7%}
+  .sp-hero .gh-stage>.sh-badge{left:40%;top:52%;bottom:auto}
+  .sp-hero .gh-stage>.sh-rc{left:0;top:auto;bottom:0}
+  .sp-hero .gh-stage>.sh-poa{left:44%;top:auto;bottom:2%}
+}
+@media (min-width:821px) and (max-width:1100px){.sp-hero .gh-stage{left:44%}.sp-hero .gh-stage>.sh-pill:not(.id){display:none}}
+@media (min-width:1101px){.sp-hero .gh-stage>.sh-pill:not(.id){left:60%;top:58%}}
+@media (min-width:1101px){.sp-hero .gh-stage>.sh-pill:not(.id){left:52%;top:62%}}
