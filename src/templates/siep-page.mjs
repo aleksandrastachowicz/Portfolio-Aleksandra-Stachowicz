@@ -20,9 +20,8 @@ export function siepPage({ lang, project, c, next, nextHref }) {
     <div class="cs-hero-text" data-throw-keepout>
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
-      <p class="gh-hint">${esc(H.hint)}</p>
     </div>
-    <span class="cs-word" aria-hidden="true"${project.fit ? ' data-fit' : ''}>${esc(project.word[lang])}</span>
+    <span class="cs-word" aria-hidden="true" data-fit>${esc(project.word[lang])}</span>
     <div class="gh-stage" aria-hidden="true" data-throw-area>
       <span class="gh-scr a" data-throw><img src="${img('14')}" alt="" draggable="false" decoding="async"></span>
       <span class="gh-scr b" data-throw><img src="${img('t05')}" alt="" draggable="false" decoding="async"></span>
