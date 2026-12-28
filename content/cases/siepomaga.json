@@ -47,8 +47,8 @@
       ]
     },
     "research": {
-      "label": "Research",
-      "text": "Przy każdym procesie zaczynałam od zgłoszeń i raportów, potem prototyp i testy.",
+      "label": "Badania zespołu",
+      "text": "Badania prowadziły badaczki z zespołu. Ja pracowałam na ich wynikach, raportach i zgłoszeniach i zamieniałam wnioski w poprawki projektu.",
       "quotes": [
         [
           "Wszystko jest bardzo szybko, jestem w szoku",
@@ -67,19 +67,19 @@
           "pcw"
         ]
       ],
-      "quotes_hint": "Cytaty z wywiadów po wdrożeniu. Można je rzucać.",
+      "quotes_hint": "Cytaty z wywiadów badaczek z zespołu po wdrożeniu. Można je rzucać.",
       "items": [
         [
           "pcw",
-          "Co najmniej 26 wywiadów telefonicznych po starcie programu i analiza zgłoszeń."
+          "Flow i zasady programu rozpisałam z Product Ownerem i prawnikiem. Po starcie badaczki przeprowadziły co najmniej 26 wywiadów telefonicznych, a z ich wniosków powstały poprawki."
         ],
         [
           "wer",
-          "Analiza raportów weryfikacji i zgłoszeń do Działu Weryfikacji, testy mObywatela na desktopie i telefonie."
+          "Logikę promowanych metod oparłam na raportach weryfikacji i zgłoszeniach do Działu Weryfikacji. mObywatela przetestowałam przed wdrożeniem i przygotowałam do niego przewodnik."
         ],
         [
           "poa",
-          "Prototyp z Product Ownerem i prawnikami, a po wdrożeniu wywiady z rodzinami."
+          "Prototyp iterowałam z Product Ownerem i prawnikami. Po wdrożeniu badaczka z zespołu rozmawiała z rodzinami."
         ]
       ]
     },
@@ -573,8 +573,8 @@
       ]
     },
     "research": {
-      "label": "Research",
-      "text": "Each process started with tickets and reports, then a prototype and tests.",
+      "label": "Team research",
+      "text": "Research was run by the team's researchers. I worked from their findings, reports and tickets, and turned the conclusions into design fixes.",
       "quotes": [
         [
           "Everything is so fast, I'm in shock",
@@ -593,19 +593,19 @@
           "pcw"
         ]
       ],
-      "quotes_hint": "Quotes from interviews after launch, translated. You can throw them.",
+      "quotes_hint": "Quotes from interviews the team's researchers ran after launch, translated. You can throw them.",
       "items": [
         [
           "pcw",
-          "At least 26 phone interviews after launch and an analysis of tickets."
+          "I mapped the flow and programme rules with the Product Owner and a lawyer. After launch, the researchers ran at least 26 phone interviews, and their findings led to fixes."
         ],
         [
           "wer",
-          "Analysis of verification reports and tickets to the verification team, mObywatel tested on desktop and phone."
+          "I based the logic of promoted methods on verification reports and tickets to the verification team. I tested mObywatel before launch and wrote a guide for it."
         ],
         [
           "poa",
-          "A prototype with the Product Owner and lawyers, then interviews with families after launch."
+          "I iterated the prototype with the Product Owner and lawyers. After launch, a researcher from the team interviewed families."
         ]
       ]
     },
