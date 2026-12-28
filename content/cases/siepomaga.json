@@ -660,7 +660,10 @@
         ],
         "after": "Ścieżka papierowa została dla osób z telefonem bez internetu. Działy, które wysyłają linki, dostały przewodnik i szkolenie.",
         "quotes": [
-          "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da"
+          [
+            "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da",
+            "74-letni mąż Podopiecznej, po pełnomocnictwie udzielonym przez mObywatel"
+          ]
         ],
         "blurb": "Weryfikacja przez mObywatela albo pracownika Fundacji, także dla osób bez konta, i pełnomocnictwo podpisywane z linku w SMS-ie. Projektowałam magic link, komunikaty i ścieżkę Mocodawcy.",
         "parts": [
@@ -1456,7 +1459,10 @@
         ],
         "after": "The paper path stays for people whose phone has no internet. Teams that send links got a guide and training.",
         "quotes": [
-          "If old people like us managed it, anyone can"
+          [
+            "If old people like us managed it, anyone can",
+            "The 74-year-old husband of a beneficiary, after a power of attorney given through mObywatel"
+          ]
         ],
         "blurb": "Verification through mObywatel or a Foundation employee, also for people without an account, and a power of attorney signed from a text link. I designed the magic link, the messages and the grantor's path.",
         "parts": [

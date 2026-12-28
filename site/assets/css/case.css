@@ -1131,3 +1131,18 @@
 @media (max-width:820px){.sx-flows{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.sx-proc{grid-template-columns:minmax(0,1fr)}}
 .sx-flows li::before{content:none}.sx-flows ol{padding-left:16px}
+
+/* interview quotes: colour cards with a big hanging mark */
+.sx-quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sx-q{position:relative;margin:0;padding:clamp(56px,6vw,80px) clamp(24px,3vw,40px) clamp(24px,3vw,36px);border-radius:28px;color:#0F0F0F;overflow:hidden}
+.sx-q.c0{background:#E8FFAA}.sx-q.c1{background:#FFCADE}.sx-q.c2{background:#E8D4FE}.sx-q.c3{background:#A0CCFF}
+.sx-q-mark{position:absolute;left:clamp(18px,2.4vw,32px);top:-.18em;font:900 clamp(6rem,10vw,9rem)/1 var(--font-display);color:#CA005C}
+.sx-q blockquote{margin:0}
+.sx-q p{margin:0;font:800 clamp(1.25rem,2.1vw,1.75rem)/1.2 var(--font-display);letter-spacing:-.01em;text-wrap:balance}
+.sx-q figcaption{margin-top:16px;font-size:.9375rem;line-height:1.45;opacity:.75}
+.sx-quotes.n1{grid-template-columns:minmax(0,1fr)}
+.sx-quotes.n1 .sx-q{padding-top:clamp(72px,8vw,112px)}
+.sx-quotes.n1 .sx-q p{font-size:clamp(1.75rem,4vw,3.25rem);line-height:1.08;max-width:22ch}
+.sx-quotes.n1 .sx-q-mark{font-size:clamp(8rem,14vw,13rem)}
+@media (max-width:820px){.sx-quotes{grid-template-columns:minmax(0,1fr)}}
+.sx-q-mark{top:-.56em;line-height:1}.sx-q{padding-top:clamp(72px,7vw,92px)}.sx-quotes.n1 .sx-q{padding-top:clamp(96px,10vw,128px)}

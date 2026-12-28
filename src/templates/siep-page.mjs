@@ -40,7 +40,7 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   const decisions = (ch) => `<ul class="sp-dec">${ch.decisions.map(([h, p]) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ul>`;
   const stats = (ch) => `<dl class="sp-stats">${ch.stats.map(([num, suf, label]) => `<div><dt>${esc(num)}${suf === '%' ? '%' : suf ? `<small>${esc(suf)}</small>` : ''}</dt><dd>${esc(label)}</dd></div>`).join('')}</dl>`;
   const timeline = (ch) => `<ol class="sp-time">${ch.timeline.map(([d, t]) => `<li><b>${esc(d)}</b><span>${esc(t)}</span></li>`).join('')}</ol>`;
-  const quotes = (ch) => `<div class="sp-quotes n${ch.quotes.length}">${ch.quotes.map((q) => `<blockquote class="cs-quote">„${esc(q)}”</blockquote>`).join('')}</div>`;
+  const quotes = (ch) => `<div class="sx-quotes n${ch.quotes.length}">${ch.quotes.map((q, i) => { const [x, who] = Array.isArray(q) ? q : [q]; return `<figure class="sx-q c${i % 4}"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>${esc(x)}”</p></blockquote>${who ? `<figcaption>${esc(who)}</figcaption>` : ''}</figure>`; }).join('')}</div>`;
 
   const Mg = L.messages;
   const messages = () => `
