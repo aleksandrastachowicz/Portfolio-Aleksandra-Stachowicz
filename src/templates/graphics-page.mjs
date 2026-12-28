@@ -24,6 +24,11 @@ export function graphicsPage({ lang, project, next, nextHref }) {
     <p class="gx-lead">${esc(t.lead)}</p>
     <nav class="gx-chapters" aria-label="${esc(project.client[lang])}">${t.ch.map((c, i) => `<a href="#ch${[1, 3, 2][i]}">${esc(c)}</a>`).join('')}</nav>
     <span class="cs-word" aria-hidden="true">${esc(project.word[lang])}</span>
+    <div class="gx-stage" aria-hidden="true" data-throw-area>
+      <span class="gx-h a" data-throw><img src="${g('i94.webp')}" alt="" draggable="false" decoding="async"></span>
+      <span class="gx-h b" data-throw><img src="${g('rd25.webp')}" alt="" draggable="false" decoding="async"></span>
+      <span class="gx-h c" data-throw><img src="${g('nb25.webp')}" alt="" draggable="false" decoding="async"></span>
+    </div>
   </header>
 
   <section class="gx-zone" data-zone="paper" aria-labelledby="ch1">
