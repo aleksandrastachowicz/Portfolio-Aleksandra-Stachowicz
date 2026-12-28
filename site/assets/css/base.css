@@ -97,3 +97,6 @@ a{color:inherit}
 .contact-or{margin:0;color:var(--muted)}
 .contact-mail{font:600 clamp(1.125rem,2vw,1.5rem)/1.3 var(--font-body);color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}
 button.pill{font:inherit;font-weight:500;background:transparent;color:inherit;cursor:pointer}
+
+/* phones: solid header so text never runs under the logo */
+@media (max-width:720px){.site-header{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}}

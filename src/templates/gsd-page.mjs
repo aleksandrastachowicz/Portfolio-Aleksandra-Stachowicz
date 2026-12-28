@@ -19,8 +19,8 @@ const T = {
     dashL: 'Dashboard',
     dashT: 'Ekran postępów, który się rusza',
     dashX: 'Odtworzyłam w kodzie ekran postępów z aplikacji, z tymi samymi danymi. Najedź na słupek albo go stuknij, żeby zobaczyć czas z danego dnia.',
-    dash: { points: 'punktów', total: 'Czas zadań w tym tygodniu', started: 'Zaczęte', finished: 'Skończone', most: 'Najwięcej czasu: Znalezienie hobby', min: 'min', tabs: ['Dzień', 'Tydzień', 'Miesiąc'] },
-    dashNotes: [['Punkty na górze', 'Każdy skończony krok daje punkty, więc postęp widać od razu po otwarciu ekranu.'], ['Histogram tygodnia', 'W testach ktoś powiedział, że taki wykres motywowałby go do pracy nad sobą.'], ['Na co idzie czas', 'Podsumowanie pokazuje, które zadanie zajęło najwięcej czasu.']],
+    dash: { points: 'punktów', total: 'Czas zadań w tym tygodniu', done: 'Skończone zadania', of: 'z', share: 'tygodnia', most: 'Najwięcej czasu: Znalezienie hobby', min: 'min', tabs: ['Dzień', 'Tydzień', 'Miesiąc'] },
+    dashNotes: [['Punkty na górze', 'Każdy skończony krok daje punkty, więc postęp widać od razu po otwarciu ekranu.'], ['Wykres tygodnia', 'W testach ktoś powiedział, że taki wykres motywowałby go do pracy nad sobą.'], ['Na co idzie czas', 'Podsumowanie pokazuje, które zadanie zajęło najwięcej czasu.']],
     impL: 'Po testach',
     impT: 'Co zmieniłyśmy po testach użyteczności',
     impX: 'Przełącz między wersją sprzed testów a wersją po poprawkach.',
@@ -44,8 +44,8 @@ const T = {
     dashL: 'Dashboard',
     dashT: 'A progress screen that moves',
     dashX: 'I rebuilt the app’s progress screen in code, with the same data. Hover or tap a bar to see that day’s time.',
-    dash: { points: 'points', total: 'Task time this week', started: 'Started', finished: 'Finished', most: 'Most time: Finding a hobby', min: 'min', tabs: ['Day', 'Week', 'Month'] },
-    dashNotes: [['Points on top', 'Every finished step earns points, so progress shows the moment you open the screen.'], ['Weekly histogram', 'In testing, someone said a chart like this would motivate them to work on themselves.'], ['Where the time goes', 'The summary shows which task took the most time.']],
+    dash: { points: 'points', total: 'Task time this week', done: 'Finished tasks', of: 'of', share: 'of the week', most: 'Most time: Finding a hobby', min: 'min', tabs: ['Day', 'Week', 'Month'] },
+    dashNotes: [['Points on top', 'Every finished step earns points, so progress shows the moment you open the screen.'], ['Weekly chart', 'In testing, someone said a chart like this would motivate them to work on themselves.'], ['Where the time goes', 'The summary shows which task took the most time.']],
     impL: 'After testing',
     impT: 'What we changed after usability tests',
     impX: 'Switch between the version before testing and the version after the fixes.',
@@ -103,14 +103,13 @@ export function gsdPage({ lang, project, next, nextHref }) {
       <div class="gd-d-top"><b data-count="840">0</b><span>${esc(L.dash.points)}</span><i class="gd-check" aria-hidden="true"></i></div>
       <div class="gd-d-tabs" aria-hidden="true">${L.dash.tabs.map((t, i) => `<span${i === 1 ? ' class="on"' : ''}>${esc(t)}</span>`).join('')}</div>
       <p class="gd-d-total">${esc(L.dash.total)}: <b><span data-count="660">0</span> ${esc(L.dash.min)}</b></p>
-      <ol class="gd-bars">${WEEK.map(([pl, en, v], i) => `<li style="--h:${(v / max) * 100}%;--d:${i * 70}ms" tabindex="0" aria-label="${esc(lang === 'pl' ? pl : en)}: ${v} ${esc(L.dash.min)}"><span class="gd-tip">${v} ${esc(L.dash.min)}</span><i></i><small>${esc(lang === 'pl' ? pl : en)}</small></li>`).join('')}</ol>
+      <ol class="gd-bars">${WEEK.map(([pl, en, v], i) => `<li${v === max ? ' class="top"' : ''} style="--h:${(v / max) * 100}%;--d:${i * 70}ms" tabindex="0" aria-label="${esc(lang === 'pl' ? pl : en)}: ${v} ${esc(L.dash.min)}"><span class="gd-tip">${v} ${esc(L.dash.min)}</span><i></i><small>${esc(lang === 'pl' ? pl : en)}</small></li>`).join('')}</ol>
       <div class="gd-d-stats">
-        <div><span>${esc(L.dash.started)}</span><b data-count="3">0</b></div>
-        <div><span>${esc(L.dash.finished)}</span><b data-count="2">0</b></div>
-        <div class="gd-ring"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="fill" cx="22" cy="22" r="18" pathLength="100"/></svg><span>${esc(L.dash.most)}, 175 ${esc(L.dash.min)}</span></div>
+        <div class="gd-done"><span>${esc(L.dash.done)}</span><b><span data-count="2">0</span> ${esc(L.dash.of)} 3</b><i aria-hidden="true"><em></em></i></div>
+        <div class="gd-ring"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="fill" cx="22" cy="22" r="18" pathLength="100"/></svg><span>${esc(L.dash.most)}, 175&nbsp;${esc(L.dash.min)}<small>27% ${esc(L.dash.share)}</small></span></div>
       </div>
     </div>
-    <ol class="gd-notes">${L.dashNotes.map(([h, t], i) => `<li data-reveal style="--d:${i * 90}ms"><span>${i + 1}</span><div><b>${esc(h)}</b><p>${esc(t)}</p></div></li>`).join('')}</ol>
+    <ol class="gd-notes">${L.dashNotes.map(([h, t], i) => `<li data-reveal style="--d:${i * 90}ms"><div><b>${esc(h)}</b><p>${esc(t)}</p></div></li>`).join('')}</ol>
     </div>`);
 
   const research = sec(J.research.label, `

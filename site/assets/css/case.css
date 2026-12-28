@@ -982,3 +982,18 @@
 .zroad-c b,.zmap figcaption,.zmap-c b,.zmap-m,.bl-lock figcaption{text-transform:none;letter-spacing:0}
 @media (max-width:720px){.zmap-c b{letter-spacing:0}}
 @media (max-width:820px){.cs-decisions li{grid-template-columns:1fr}.cs-dec-phone{grid-column:1}}
+
+/* dashboard: flat panel, one highlighted day, zero days visible, plain notes */
+.gd-dwrap{background:#14706A}
+.gd-bars i{min-height:3px;background:#9ED8D0}
+.gd-bars li.top i{background:var(--gt)}
+.gd-d-stats{grid-template-columns:1fr}
+.gd-done{display:grid!important;grid-template-columns:1fr auto;gap:10px 12px}
+.gd-done i{grid-column:1/-1;display:block;height:6px;border-radius:3px;background:#BFE6DF;overflow:hidden}
+.gd-done em{display:block;height:100%;width:0;border-radius:3px;background:var(--gt);transition:width 1s var(--ease-out,ease-out) .3s}
+.gd-dash.on .gd-done em{width:66.7%}
+.gd-ring small{display:block;margin-top:2px;color:#5D6670}
+.gd-notes{gap:0}
+.gd-notes li{grid-template-columns:1fr;padding:18px 0;border-radius:0;background:none;box-shadow:none;border-top:1px solid rgba(255,255,255,.22)}
+.gd-notes li:first-child{border-top:0}
+@media (prefers-reduced-motion:reduce){.gd-done em{transition:none}}
