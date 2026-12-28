@@ -592,3 +592,12 @@ document.querySelectorAll('[data-advance]').forEach(function (c) {
     li[i].className = 'done'; li[i + 1].className = 'cur';
   });
 });
+
+// ilmi hero: the accessibility switches work (a throw is not a click)
+document.querySelectorAll('[data-toggles]').forEach(function (c) {
+  c.addEventListener('click', function (e) {
+    var r = e.target.closest('[data-t]'); if (!r) return;
+    r.classList.toggle('on');
+    c.classList.toggle('big', !!c.querySelector('[data-t].on:nth-of-type(2)') && false);
+  });
+});

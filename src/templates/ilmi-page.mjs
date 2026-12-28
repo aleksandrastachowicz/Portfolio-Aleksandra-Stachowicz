@@ -70,14 +70,19 @@ export function ilmiPage({ lang, project, next, nextHref }) {
   const sec = (label, inner, cls = '') => `<section class="cs cs-wide ${cls}"><h2 class="cs-label">${esc(label)}</h2><div class="cs-body">${inner}</div></section>`;
   const ph = (n, cls = '') => `<span class="il-ph ${cls}"><img src="${P(n)}" alt="" loading="lazy" decoding="async"></span>`;
 
+  const A11Y = lang === 'pl' ? ['Dostępność', ['Większy tekst', 'Wysoki kontrast', 'Czcionka dla osób z dysleksją']] : ['Accessibility', ['Larger text', 'High contrast', 'Dyslexia-friendly font']];
   const hero = `
   <header class="cs-hero il-hero">
     <div class="cs-hero-text">
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
-    <div class="il-fan" aria-hidden="true">${ph('guest-2_170649', 'f1')}${ph('login-2_153886', 'f2')}${ph('login-2_155425', 'f3')}</div>
     <span class="cs-word" aria-hidden="true">ilmi</span>
+    <div class="gh-stage" aria-hidden="true" data-throw-area>
+      <span class="gh-scr a" data-throw><img src="${P('login-2_156564')}" alt="" draggable="false" decoding="async"></span>
+      <span class="gh-scr b" data-throw><img src="${P('login-2_153886')}" alt="" draggable="false" decoding="async"></span>
+      <span class="gh-card il-a11y" data-throw data-toggles><span class="h">${esc(A11Y[0])}</span>${A11Y[1].map((x, i) => `<span class="row${i === 1 ? ' on' : ''}" data-t>${esc(x)}<i></i></span>`).join('')}</span>
+    </div>
   </header>`;
 
   const intro = `

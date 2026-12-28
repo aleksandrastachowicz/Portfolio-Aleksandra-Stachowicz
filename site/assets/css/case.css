@@ -1614,3 +1614,34 @@
 @media (min-width:821px){.sa-hero .gh-stage>.gh-scr.a{width:52%}.sa-hero .gh-stage>.sa-steps{right:2%}.sa-hero .gh-stage>.gh-scr.b{width:56%;left:16%;top:max(48%,calc(8% + 320px))}.sa-steps li{font-size:.75rem}}
 @media (min-width:821px) and (max-width:1100px){.sa-hero .gh-stage>.gh-scr.b{top:auto;bottom:6%}}
 @media (min-width:821px) and (max-width:1100px){.sa-hero .gh-stage>.sa-steps{right:4%;--rot:2deg}.sa-hero .gh-stage>.gh-scr.a{width:44%}}
+/* ilmi hero: two whole screens and the accessibility switches, all on the right */
+.il-hero .gh-stage>*{position:absolute}
+.il-hero .gh-scr{height:min(56%,470px);width:auto;aspect-ratio:375/812;border-radius:26px;overflow:hidden;background:#2B1340;box-shadow:0 30px 60px -20px rgba(10,0,30,.6)}
+.il-hero .gh-scr img{display:block;width:100%;height:100%;object-fit:cover}
+.il-hero .gh-stage>.gh-scr.a{left:6%;top:6%;--rot:-4deg}
+.il-hero .gh-stage>.gh-scr.b{left:52%;top:12%;--rot:4deg}
+.il-a11y{left:4%;bottom:5%;width:clamp(230px,19vw,260px);padding:16px 18px;border-radius:18px;background:#F4ECFF;color:#3B1C66;cursor:pointer;--rot:-3deg;animation-delay:-3s}
+.il-a11y .h{display:block;margin-bottom:10px;font:800 1rem/1.1 var(--font-display);letter-spacing:.01em}
+.il-a11y .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;font:600 .875rem/1.25 var(--font-body);border-top:1px solid rgba(59,28,102,.12)}
+.il-a11y .row i{flex:none;position:relative;width:38px;height:22px;border-radius:22px;background:#CDBDE8;transition:background-color .2s}
+.il-a11y .row i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.il-a11y .row.on i{background:#4FC3E8}.il-a11y .row.on i::after{transform:translateX(16px)}
+@media (min-width:821px){.il-hero .gh-stage{left:46%;right:0;top:0;bottom:0;width:auto}}
+@media (max-width:820px){
+  .il-hero.cs-hero{display:flex;flex-direction:column;aspect-ratio:auto;height:auto;min-height:0;padding-bottom:clamp(90px,26vw,140px)}
+  .il-hero .gh-stage{position:relative;height:clamp(520px,145vw,660px)}
+  .il-hero .gh-scr{height:auto;width:40vw;max-width:200px}
+  .il-hero .gh-stage>.gh-scr.a{left:5%;top:2%}
+  .il-hero .gh-stage>.gh-scr.b{left:auto;right:5%;top:6%}
+  .il-a11y{left:8%;bottom:2%}
+}
+@media (prefers-reduced-motion:reduce){.il-a11y .row i,.il-a11y .row i::after{transition:none}}
+/* ilmi screens without device frames, like the other cases */
+.ilmi .il-ph{background:transparent;padding:0;border-radius:22px;box-shadow:0 22px 44px -22px rgba(10,0,30,.6),0 0 0 1px rgba(255,255,255,.06)}
+.ilmi .il-ph img{border-radius:22px}
+.ilmi .il-acc{background:none;padding:0}
+.il-hero .cs-word{left:.03em;bottom:.03em;line-height:.8}
+@media (max-width:820px){.il-hero .gh-stage{height:clamp(600px,162vw,720px)}.il-hero .gh-stage>.gh-scr.a{--rot:-3deg}.il-hero .gh-stage>.gh-scr.b{--rot:3deg}}
+@media (min-width:821px){.il-hero .gh-stage>.il-a11y{left:2%;bottom:4%}}
+@media (min-width:821px) and (max-width:1100px){.il-hero .gh-stage>.gh-scr.b{left:56%}.il-hero .gh-stage>.il-a11y{width:220px}}
+@media (max-width:820px){.il-hero .gh-scr{width:37vw}}
