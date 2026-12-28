@@ -31,12 +31,12 @@ export function work({ lang, dict, projects, variant }) {
       <span class="tile-media kind-${p.media.kind}" data-throw-area>
         <span class="tile-word" aria-hidden="true"${p.fit ? ' data-fit' : ''}>${esc(p.word[lang])}</span>
         ${media(p.media)}
-        <span class="tile-meta" aria-hidden="true"><span>${p.num}</span><span>${esc(p.year)}</span></span>
+        <span class="tile-meta" aria-hidden="true"><span>${esc(p.year)}</span></span>
         <span class="tile-cta" aria-hidden="true">${p.hasCase ? T('home.work.cta') + ' →' : (lang === 'pl' ? 'Case study wkrótce' : 'Case study soon')}</span>
       </span>
       <span class="tile-caption${p.noCaption ? ' sr-only' : ''}">
-        <span class="tile-title"><strong>${esc(p.client[lang])}</strong> · ${esc(p.title[lang])}</span>
-        <span class="tile-tags">${p.tags[lang].map(esc).join(' · ')}</span>
+        <span class="tile-title"><strong>${esc(p.client[lang])}</strong> <span class="tile-sub">${esc(p.title[lang])}</span></span>
+        <span class="tile-tags">${p.tags[lang].map((x) => `<span>${esc(x)}</span>`).join('')}</span>
       </span>
     </${p.hasCase ? 'a' : 'div'}>`).join('');
   return `<section class="work" id="projects" aria-labelledby="work-title">

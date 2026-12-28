@@ -18,8 +18,8 @@ Portfolio in Polish (https://aleksandra.stachowicz.workers.dev/) and English (ht
 - [Collages, AI art and the quirks](https://aleksandra.stachowicz.workers.dev/en/projects/grafika/): Drawings, collages and AI art full of symbols and character, made for prints, comics and graphics.
 - [Trademark registration in a government system](https://aleksandra.stachowicz.workers.dev/en/projects/saip/): The trademark registration form in the SAIP portal: from the terms and mark details to the priority claim, statuses and payment.
 - [App sign-in and onboarding](https://aleksandra.stachowicz.workers.dev/en/projects/ilmi/): Registration, login, onboarding and guest access in the ilmi science centre app, from wireframes to finished UI.
-- [An app that breaks tasks into steps](https://aleksandra.stachowicz.workers.dev/en/projects/get-it-done/): A to-do app that breaks overwhelming tasks into small steps and rewards each one.
 - [Everyday expenses, verification and online power of attorney](https://aleksandra.stachowicz.workers.dev/en/projects/siepomaga/): In 2026 I designed three processes in the Moje Siepomaga app that used to need paper, phone calls or manual work at the Foundation.
+- [An app that breaks tasks into steps](https://aleksandra.stachowicz.workers.dev/en/projects/get-it-done/): A to-do app that breaks overwhelming tasks into small steps and rewards each one.
 
 ## Pages
 

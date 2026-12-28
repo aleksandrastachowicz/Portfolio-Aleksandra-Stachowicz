@@ -10,7 +10,7 @@ export function casePage({ lang, project, c, next, nextHref }) {
   const hero = `
   <header class="cs-hero" data-throw-area data-scatter>
     <div class="cs-hero-text">
-      <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
+      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
     <span class="cs-word" aria-hidden="true"${project.fit ? ' data-fit' : ''}>${esc(project.word[lang])}</span>
@@ -40,7 +40,7 @@ export function casePage({ lang, project, c, next, nextHref }) {
       ${L.flow.rows.map((r) => `
       <div class="cs-flow-row">
         <p class="cs-flow-name">${esc(r.name)}</p>
-        <ol>${r.steps.map(([n, label], i) => `<li class="cs-node"><span class="cs-node-phone"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span><span class="cs-node-label"><b>${String(i + 1).padStart(2, '0')}</b> ${esc(label)}</span></li>`).join('')}</ol>
+        <ol>${r.steps.map(([n, label], i) => `<li class="cs-node"><span class="cs-node-phone"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span><span class="cs-node-label">${esc(label)}</span></li>`).join('')}</ol>
       </div>`).join('')}
     </div>`, 'cs-wide');
 
@@ -72,7 +72,7 @@ export function casePage({ lang, project, c, next, nextHref }) {
     <p class="cs-hint">${esc(ba.hint)}</p>`, 'cs-wide');
 
   const decisions = sec(L.decisions.label, `<ol class="cs-decisions">${L.decisions.items.map(([h, p, n], i) => `
-    <li data-reveal><span class="cs-dec-n">${String(i + 1).padStart(2, '0')}</span><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div><span class="cs-dec-phone" data-tilt><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span></li>`).join('')}
+    <li data-reveal><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div><span class="cs-dec-phone" data-tilt><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span></li>`).join('')}
   </ol>`, 'cs-wide');
 
   const Mg = L.messages;
@@ -92,7 +92,7 @@ export function casePage({ lang, project, c, next, nextHref }) {
     <ol class="vm-rules">${Mg.rules.map(([h, p]) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ol>
     <h3 class="cs-h3 vm-mlh" data-reveal>${esc(Mg.ml.title)}</h3>
     <p class="cs-text" data-reveal>${esc(Mg.ml.text)}</p>
-    <ol class="vm-ml">${Mg.ml.paths.map(([h, p], i) => `<li data-reveal><span>${String(i + 1).padStart(2, '0')}</span><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ol>`, 'cs-wide') : '';
+    <ol class="vm-ml">${Mg.ml.paths.map(([h, p], i) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ol>`, 'cs-wide') : '';
 
   const P = L.pcw;
   const box = (b) => `<div class="pc-box${b.off ? ' off' : ''}"><b class="pc-h">${esc(b.head || P.title2)}</b>${b.chip ? `<span class="pc-chip ${b.chip[0]}">${esc(b.chip[1])}</span>` : ''}<p${b.chip && b.chip[0] === 'no' ? ' class="pc-link"' : ''}>${esc(b.text)}</p>${b.off ? `<span class="pc-btn dis">${esc(L.pcw.box[0].btn)}</span>` : ''}${b.warn ? `<p class="pc-warn">${esc(b.warn)}</p>` : ''}${b.btn ? `<span class="pc-btn">${esc(b.btn)}</span>` : ''}</div>`;

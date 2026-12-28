@@ -75,7 +75,7 @@ try {
       const aboutSlug = lang === 'pl' ? 'o-mnie/' : 'about/', altAboutSlug = lang === 'pl' ? 'about/' : 'o-mnie/';
       write(path.slice(1) + aboutSlug + 'index.html', layout({
         lang, dict, path: path + aboutSlug, altPath: altPath + altAboutSlug, contact: site.contact, noindex: v.noindex, page: 'about',
-        title: `${dict.nav.about} · Aleksandra Stachowicz`, description: site[lang].meta.description,
+        title: `${dict.nav.about}, Aleksandra Stachowicz`, description: site[lang].meta.description,
         jsonld: [ld({ '@type': 'ProfilePage', url: SITE + path + aboutSlug, inLanguage: lang, mainEntity: person(lang) })],
         body: '<div class="about-page">' + about({ lang, dict, variant: v.id }) + clients({ lang, dict, variant: v.id }) + '</div>' + brand({ lang, dict }),
       }));
@@ -97,7 +97,7 @@ try {
         const altBase = v.id === 'main' ? (lang === 'pl' ? '/en/projects/' : '/projekty/') : (lang === 'pl' ? '/en/selected/projects/' : '/wybrane/projekty/');
         const html = layout({
           lang, dict, path: base + p.slug + '/', altPath: altBase + p.slug + '/', contact: site.contact, noindex: v.noindex, page: 'case',
-          title: `${p.title[lang]} · Aleksandra Stachowicz`, description: caseMeta[p.slug]?.[lang] || c[lang].lead || p.title[lang],
+          title: `${p.title[lang]}, Aleksandra Stachowicz`, description: caseMeta[p.slug]?.[lang] || c[lang].lead || p.title[lang],
           jsonld: [ld({ '@type': 'CreativeWork', name: p.title[lang], headline: p.title[lang], description: caseMeta[p.slug]?.[lang] || c[lang].lead || p.title[lang], url: SITE + base + p.slug + '/', inLanguage: lang, author: { '@type': 'Person', '@id': SITE + '/#person', name: 'Aleksandra Stachowicz', url: SITE + '/' }, keywords: (p.tags?.[lang] || p.tags || []).join?.(', '), ...(/^\d{4}$/.test(String(p.year)) ? { dateCreated: String(p.year) } : {}) })],
           body: isGsd ? gsdPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isIlmi ? ilmiPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isSaip ? saipPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isBrand ? brandPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isZach ? zachPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isGfx ? graphicsPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : casePage({ lang, project: p, c, next, nextHref: base + next.slug + '/' }),
         });

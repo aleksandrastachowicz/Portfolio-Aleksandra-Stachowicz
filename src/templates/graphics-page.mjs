@@ -19,7 +19,7 @@ export function graphicsPage({ lang, project, next, nextHref }) {
   return `
 <article class="gx" style="--tb:${project.tileBg};--tw:${project.tileWord}">
   <header class="gx-hero">
-    <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
+    <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
     <h1 class="cs-title">${esc(t.title)}</h1>
     <p class="gx-lead">${esc(t.lead)}</p>
     <nav class="gx-chapters" aria-label="${esc(project.client[lang])}">${t.ch.map((c, i) => `<a href="#ch${[1, 3, 2][i]}">${esc(c)}</a>`).join('')}</nav>

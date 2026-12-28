@@ -44,7 +44,7 @@
     "graphics": {
       "num": "(09)",
       "title": "Grafika",
-      "kicker": "Ilustracja · świrki",
+      "kicker": "Ilustracja i świrki",
       "lead": "Rysuję postacie, które nazywam świrkami. Pojawiają się w mojej marce, na plakatach i w merchu. Porusz kursorem — patrzą na Ciebie.",
       "hint": "Kliknij świrka"
     },
@@ -142,7 +142,7 @@
     "graphics": {
       "num": "(09)",
       "title": "Graphics",
-      "kicker": "Illustration · the quirks",
+      "kicker": "Illustration and the quirks",
       "lead": "I draw characters I call świrki — little quirks. They live in my brand, on posters and on merch. Move your cursor — they’re watching you.",
       "hint": "Click a character"
     },

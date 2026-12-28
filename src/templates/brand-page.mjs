@@ -73,7 +73,7 @@ export function brandPage({ lang, project, next, nextHref }) {
   const hero = `
   <header class="cs-hero bh">
     <div class="cs-hero-text">
-      <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
+      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
     <button type="button" class="bh-mark" data-mark aria-label="${esc(L.hint)}">${logo}</button>

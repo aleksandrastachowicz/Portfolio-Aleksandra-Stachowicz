@@ -81,7 +81,7 @@ export function about({ lang, dict, variant }) {
       <p class="about-lead">${T('home.about.p1')}</p>
       <p>${T(variant === 'selected' ? 'home.about.p2_alt' : 'home.about.p2')}</p>
       <h3 class="label">${T('home.about.services_title')}</h3>
-      <ol class="services">${services.map((s, i) => `<li><span class="num">0${i + 1}</span><strong>${esc(s.t)}</strong><span>${esc(s.d)}</span></li>`).join('')}</ol>
+      <ol class="services">${services.map((s, i) => `<li><strong>${esc(s.t)}</strong><span>${esc(s.d)}</span></li>`).join('')}</ol>
     </div>
   </div>
 </section>`;

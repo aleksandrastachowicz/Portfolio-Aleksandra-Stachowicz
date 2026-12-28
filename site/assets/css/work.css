@@ -271,3 +271,6 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 .section-head h1{margin:0;font:900 clamp(2.5rem,6vw,5.5rem)/.9 var(--font-display);letter-spacing:-.04em}
 html,body{overflow-x:clip}
 @media (min-width:901px){.brand-grid>:first-child{position:sticky;top:96px;align-self:start}}
+
+/* tags as separate words, no dots */
+.tile-tags{display:flex;flex-wrap:wrap;gap:2px 14px}

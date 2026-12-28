@@ -67,7 +67,7 @@ export function gsdPage({ lang, project, next, nextHref }) {
   const hero = `
   <header class="cs-hero gd-hero">
     <div class="cs-hero-text">
-      <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
+      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
     <div class="gd-float" aria-hidden="true">${img('t-main0', 'g1')}${img('t-main1', 'g2')}${img('t-congrats', 'g3')}${img('t-check', 'g4')}</div>
@@ -107,7 +107,7 @@ export function gsdPage({ lang, project, next, nextHref }) {
       <div class="gd-d-stats">
         <div><span>${esc(L.dash.started)}</span><b data-count="3">0</b></div>
         <div><span>${esc(L.dash.finished)}</span><b data-count="2">0</b></div>
-        <div class="gd-ring"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="fill" cx="22" cy="22" r="18" pathLength="100"/></svg><span>${esc(L.dash.most)} · 175 ${esc(L.dash.min)}</span></div>
+        <div class="gd-ring"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="fill" cx="22" cy="22" r="18" pathLength="100"/></svg><span>${esc(L.dash.most)}, 175 ${esc(L.dash.min)}</span></div>
       </div>
     </div>
     <ol class="gd-notes">${L.dashNotes.map(([h, t], i) => `<li data-reveal style="--d:${i * 90}ms"><span>${i + 1}</span><div><b>${esc(h)}</b><p>${esc(t)}</p></div></li>`).join('')}</ol>

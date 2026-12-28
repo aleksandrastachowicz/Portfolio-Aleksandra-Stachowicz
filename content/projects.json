@@ -222,55 +222,8 @@
   "tileWord": "#E8FFAA"
  },
  {
-  "slug": "get-it-done",
-  "num": "06",
-  "word": {
-   "pl": "Get sh*t done",
-   "en": "Get sh*t done"
-  },
-  "color": "#E8FFAA",
-  "year": "2021",
-  "client": {
-   "pl": "Get Sh*t Done",
-   "en": "Get Sh*t Done"
-  },
-  "title": {
-   "pl": "Aplikacja, która rozbija zadania na kroki",
-   "en": "An app that breaks tasks into steps"
-  },
-  "tags": {
-   "pl": [
-    "UX/UI",
-    "Research",
-    "Grywalizacja"
-   ],
-   "en": [
-    "UX/UI",
-    "Research",
-    "Gamification"
-   ]
-  },
-  "media": {
-   "kind": "phones",
-   "items": [
-    "gid-home3",
-    "gid-step3",
-    "gid-trophies"
-   ]
-  },
-  "bg": "#E8FFAA",
-  "ink": "#3E5410",
-  "swirl": "s10",
-  "swirlFill": "#BFA9FB",
-  "siepomaga": false,
-  "pastel": "#E8FFAA",
-  "fit": true,
-  "tileBg": "#A0CCFF",
-  "tileWord": "#F60D78"
- },
- {
   "slug": "siepomaga",
-  "num": "07",
+  "num": "06",
   "word": {
    "pl": "Siepomaga",
    "en": "Siepomaga"
@@ -314,5 +267,52 @@
   "tileBg": "#E8FFAA",
   "tileWord": "#CA005C",
   "fit": true
+ },
+ {
+  "slug": "get-it-done",
+  "num": "07",
+  "word": {
+   "pl": "Get sh*t done",
+   "en": "Get sh*t done"
+  },
+  "color": "#E8FFAA",
+  "year": "2021",
+  "client": {
+   "pl": "Get Sh*t Done",
+   "en": "Get Sh*t Done"
+  },
+  "title": {
+   "pl": "Aplikacja, która rozbija zadania na kroki",
+   "en": "An app that breaks tasks into steps"
+  },
+  "tags": {
+   "pl": [
+    "UX/UI",
+    "Research",
+    "Grywalizacja"
+   ],
+   "en": [
+    "UX/UI",
+    "Research",
+    "Gamification"
+   ]
+  },
+  "media": {
+   "kind": "phones",
+   "items": [
+    "gid-home3",
+    "gid-step3",
+    "gid-trophies"
+   ]
+  },
+  "bg": "#E8FFAA",
+  "ink": "#3E5410",
+  "swirl": "s10",
+  "swirlFill": "#BFA9FB",
+  "siepomaga": false,
+  "pastel": "#E8FFAA",
+  "fit": true,
+  "tileBg": "#A0CCFF",
+  "tileWord": "#F60D78"
  }
 ]
