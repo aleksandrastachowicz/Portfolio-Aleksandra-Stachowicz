@@ -216,7 +216,7 @@ export function gsdPage({ lang, project, next, nextHref }) {
 
   const hero = `
   <header class="cs-hero gd-hero" data-throw-area>
-    <div class="cs-hero-text">
+    <div class="cs-hero-text" data-throw-keepout>
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
       <p class="gh-hint">${esc(L.heroHint)}</p>

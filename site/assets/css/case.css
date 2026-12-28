@@ -1456,3 +1456,9 @@
 .sp .cs-steps-phone{border:0;border-radius:20px;background:#fff;box-shadow:0 22px 44px -22px rgba(0,0,0,.55),0 0 0 1px rgba(15,15,15,.06)}
 @media (min-width:821px) and (max-width:1100px){.sh-badge{left:88%;bottom:40%}}
 @media (max-width:820px){.sh-badge{display:none}.sh-rc{bottom:4%}.sh-poa{bottom:9%}}
+/* the title stays readable: text above the pieces, pieces only cross it while held */
+.sp-hero.cs-hero{background:var(--tb,#E8FFAA)}
+.sp-hero .cs-hero-text,.gd-hero .cs-hero-text{position:relative;z-index:3}
+.gh-stage>.grabbing{z-index:5}
+.sp-hero .gh-stage:has(.grabbing),.gd-hero .gh-stage:has(.grabbing){z-index:4}
+.sh-pill.id{left:64%;top:3%}

@@ -17,7 +17,7 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   const hero = `
   <header class="cs-hero sp-hero" data-throw-area>
-    <div class="cs-hero-text">
+    <div class="cs-hero-text" data-throw-keepout>
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
       <p class="gh-hint">${esc(H.hint)}</p>
