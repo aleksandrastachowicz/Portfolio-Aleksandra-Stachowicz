@@ -23,7 +23,8 @@ export function casePage({ lang, project, c, next, nextHref }) {
   const intro = `
   <section class="cs-intro">
     <p class="cs-lead" data-reveal>${esc(L.lead)}</p>
-    <dl class="cs-meta" data-reveal>${L.meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+    <dl class="cs-meta" data-reveal>${L.meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>${L.note ? `
+    <p class="cs-note" data-reveal>${esc(L.note)}</p>` : ''}
   </section>`;
 
   const problem = sec(L.problem.label, `<p class="cs-statement" data-reveal>${esc(L.problem.statement)}</p><p class="cs-text" data-reveal>${esc(L.problem.text)}</p>`);
@@ -63,13 +64,10 @@ export function casePage({ lang, project, c, next, nextHref }) {
   const ba = L.before_after;
   const side = (s, cls) => `<div class="cs-ba-side ${cls}"><p class="cs-ba-name">${esc(s.name)}</p><dl>${s.rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>`;
   const beforeAfter = sec(ba.label, `
-    <div class="cs-ba" data-ba style="--pos:50%">
-      ${side(ba.after, 'after')}
+    <div class="cs-ba cs-ba-static">
       ${side(ba.before, 'before')}
-      <input class="cs-ba-range" type="range" min="0" max="100" value="50" aria-label="${esc(ba.hint)}">
-      <span class="cs-ba-handle" aria-hidden="true"></span>
-    </div>
-    <p class="cs-hint">${esc(ba.hint)}</p>`, 'cs-wide');
+      ${side(ba.after, 'after')}
+    </div>`, 'cs-wide');
 
   const decisions = sec(L.decisions.label, `<ol class="cs-decisions">${L.decisions.items.map(([h, p, n], i) => `
     <li data-reveal><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div><span class="cs-dec-phone" data-tilt><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span></li>`).join('')}

@@ -1,13 +1,11 @@
 {
   "slug": "siepomaga",
   "hero": [
-    "02",
     "14",
     "t05",
     "m05",
     "m07",
-    "17",
-    "t08"
+    "17"
   ],
   "pl": {
     "lead": "W 2026 roku zaprojektowałam w aplikacji Moje Siepomaga trzy procesy, które wcześniej wymagały papieru, telefonów albo ręcznej pracy Fundacji. Siepomaga jest tu jedną z pierwszych organizacji pozarządowych w Polsce, które robią to w pełni cyfrowo.",
@@ -39,12 +37,12 @@
       "label": "Research",
       "text": "Przy każdym procesie zaczynałam od zgłoszeń i raportów, potem prototyp i testy. Przy Codziennych Wydatkach było co najmniej 26 wywiadów telefonicznych po starcie, przy pełnomocnictwach wywiady z rodzinami po wdrożeniu.",
       "quotes": [
-        "Łatwiej naprawdę nie można",
-        "Jeśli ja to ogarnęłam, a naprawdę jestem nieinformatyczna, to łatwe",
-        "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da",
-        "Tamto rozwiązanie jest lepsze, bo nie ma takiego dyskomfortu, że trzeba to wysyłać"
+        "Przecież to jest sekunda zrobić zdjęcie i wysłać w aplikacji",
+        "Wszystko jest bardzo szybko, jestem w szoku",
+        "Czy to jest jakaś sztuczna inteligencja?",
+        "Z mojego punktu widzenia samotnej mamy, która żyje od pierwszego do pierwszego, tamto było lepsze"
       ],
-      "quotes_hint": "Cytaty z wywiadów. Też można je rzucać."
+      "quotes_hint": "Cytaty z wywiadów po starcie Codziennych Wydatków, także te krytyczne. Można je rzucać."
     },
     "flow": {
       "label": "Trzy procesy",
@@ -53,18 +51,6 @@
         {
           "name": "Codzienne Wydatki: zwrot za paragony",
           "steps": [
-            [
-              "02",
-              "Karta na pulpicie"
-            ],
-            [
-              "04",
-              "Trzy dane o domu"
-            ],
-            [
-              "07",
-              "Zgoda na AI"
-            ],
             [
               "14",
               "Limit na widoku"
@@ -83,10 +69,6 @@
           "name": "Weryfikacja: nikt nie zostaje bez wyjścia",
           "steps": [
             [
-              "t01",
-              "Metody automatyczne"
-            ],
-            [
               "t04",
               "Nieudana próba"
             ],
@@ -97,15 +79,36 @@
           ]
         },
         {
-          "name": "Pełnomocnictwo: podpis bez papieru",
+          "name": "Pełnomocnictwo, strona pełnomocnika: prośba bez papieru",
           "steps": [
+            [
+              "p06",
+              "Zdalnie albo papierowo"
+            ],
             [
               "p07",
               "Numer Mocodawcy"
             ],
             [
+              "p15",
+              "Status na pulpicie"
+            ]
+          ]
+        },
+        {
+          "name": "Pełnomocnictwo, strona Mocodawcy: podpis z linku, bez konta",
+          "steps": [
+            [
+              "m01",
+              "Prośba z SMS-a"
+            ],
+            [
               "m05",
               "Oświadczenie"
+            ],
+            [
+              "m07",
+              "Wybór Odbiorcy środków"
             ],
             [
               "m08",
@@ -393,98 +396,6 @@
         ]
       }
     },
-    "pcw": {
-      "label": "Codzienne Wydatki",
-      "title": "Jeden box, każdy stan programu",
-      "text": "Codzienne Wydatki mają kilka stanów: od zaproszenia, przez rozpatrywany wniosek, po odrzucenie albo brak warunków do złożenia wniosku. Każdy z nich zaprojektowałam jako ten sam box na pulpicie, który zawsze mówi, co można zrobić dalej. Poniżej wycinek.",
-      "boxLabel": "Box na pulpicie",
-      "title2": "Program Codzienne Wydatki",
-      "box": [
-        {
-          "name": "Zaproszenie",
-          "chip": null,
-          "head": "Dołącz do Programu Codzienne Wydatki",
-          "text": "Nawet 5000 złotych miesięcznie na pokrycie podstawowych wydatków związanych z życiem codziennym, np. prąd, ogrzewanie, żywność, odzież.",
-          "btn": "Dołącz do programu",
-          "warn": null,
-          "off": false
-        },
-        {
-          "name": "Wniosek przesłany",
-          "chip": [
-            "wait",
-            "Wniosek przesłany"
-          ],
-          "head": null,
-          "text": "Czekamy na decyzję. Damy znać w powiadomieniu.",
-          "btn": null,
-          "warn": null,
-          "off": false
-        },
-        {
-          "name": "Wniosek odrzucony",
-          "chip": [
-            "no",
-            "Wniosek odrzucony"
-          ],
-          "head": null,
-          "text": "Zobacz powód odrzucenia",
-          "btn": "Wnioskuj ponownie",
-          "warn": null,
-          "off": false,
-          "note": "Osoba, której wniosek odrzucono, zawsze może złożyć go ponownie."
-        },
-        {
-          "name": "Brak zweryfikowanego konta",
-          "chip": null,
-          "head": "Dołącz do Programu Codzienne Wydatki",
-          "text": "Nawet 5000 złotych miesięcznie na pokrycie podstawowych wydatków związanych z życiem codziennym.",
-          "btn": "Dokończ weryfikację",
-          "warn": "Zweryfikuj numer konta bankowego, aby złożyć wniosek.",
-          "off": true,
-          "note": "Przycisk programu jest wyłączony, a obok od razu jest droga do odblokowania."
-        }
-      ],
-      "fileLabel": "Jeden dokument naraz",
-      "fileText": "W programie każdy wydatek rozlicza się osobno. Gdy załączone są dwa pliki, opcja Codziennych Wydatków się blokuje i mówi dlaczego. Usuń jeden plik, żeby ją odblokować.",
-      "files": [
-        "paragon-1.jpg",
-        "paragon-2.jpg"
-      ],
-      "remove": "Usuń",
-      "opt": [
-        "Program Codzienne Wydatki",
-        "Prześlij paragon, rachunek lub fakturę za wydatki niemedyczne. W tym miesiącu pozostało Ci do wykorzystania: 1800 zł."
-      ],
-      "lock": "W Programie możesz dodać tylko jeden plik.",
-      "reset": "Przywróć plik",
-      "histLabel": "Historia i powiadomienia",
-      "hist": [
-        [
-          "ok",
-          "Rozliczono",
-          "Saldo: Subkonto",
-          "−250 zł"
-        ],
-        [
-          "wait",
-          "Trwa weryfikacja",
-          "",
-          ""
-        ],
-        [
-          "no",
-          "Odrzucono",
-          "Komentarz: duplikat faktury",
-          ""
-        ]
-      ],
-      "doc": "Dokument w Programie Codzienne Wydatki",
-      "notif": [
-        "Codzienne Wydatki: Nie mogliśmy rozliczyć wydatku",
-        "Zobacz dlaczego."
-      ]
-    },
     "maps": {
       "label": "Skala",
       "title": "Za każdym ekranem jest mapa sytuacji",
@@ -493,14 +404,6 @@
         [
           "map-pelnomocnictwo",
           "Pełnomocnictwo: ścieżka papierowa i na odległość, po stronie pełnomocnika i Mocodawcy"
-        ],
-        [
-          "map-link",
-          "Pełnomocnictwo: ponowne wejście w link"
-        ],
-        [
-          "map-komunikaty",
-          "Komunikaty na pulpicie, w powiadomieniach i w żółtych banerach"
         ],
         [
           "map-konto",
@@ -523,7 +426,8 @@
           "Pełnomocnik widzi przede wszystkim swój numer. Numer Mocodawcy, jeśli go mamy, jest tylko do odczytu."
         ]
       ]
-    }
+    },
+    "note": "Pokazuję wybrane ekrany i fragmenty, nie całe procesy. Aplikacja przetwarza dane osobowe i dane o zdrowiu Podopiecznych, więc ze względu na RODO i zasady Fundacji część ekranów i szczegółów pomijam. Dane na zrzutach są testowe, a twarze i numery kont ukryte."
   },
   "en": {
     "lead": "In 2026 I designed three processes in the Moje Siepomaga app that used to need paper, phone calls or manual work at the Foundation. Siepomaga is one of the first NGOs in Poland to run them fully digitally.",
@@ -555,12 +459,12 @@
       "label": "Research",
       "text": "Each process started with tickets and reports, then a prototype and tests. Everyday Expenses had at least 26 phone interviews after launch, and families were interviewed after the online power of attorney shipped.",
       "quotes": [
-        "It really couldn't be easier",
-        "If I managed it, and I'm really not into computers, it's easy",
-        "If old people like us managed it, anyone can",
-        "The old way was better, there was no discomfort of having to send things"
+        "It takes a second to take a photo and send it in the app",
+        "Everything is so fast, I'm in shock",
+        "Is this some kind of artificial intelligence?",
+        "From where I stand, as a single mum living from one payday to the next, the old way was better"
       ],
-      "quotes_hint": "Quotes from interviews, translated. You can throw these too."
+      "quotes_hint": "Quotes from interviews after Everyday Expenses launched, critical ones included, translated. You can throw them."
     },
     "flow": {
       "label": "Three processes",
@@ -569,18 +473,6 @@
         {
           "name": "Everyday Expenses: money back for receipts",
           "steps": [
-            [
-              "02",
-              "Dashboard card"
-            ],
-            [
-              "04",
-              "Three household facts"
-            ],
-            [
-              "07",
-              "AI consent"
-            ],
             [
               "14",
               "Limit in view"
@@ -599,10 +491,6 @@
           "name": "Verification: nobody is left stuck",
           "steps": [
             [
-              "t01",
-              "Automatic methods"
-            ],
-            [
               "t04",
               "Failed attempt"
             ],
@@ -613,15 +501,36 @@
           ]
         },
         {
-          "name": "Power of attorney: signed without paper",
+          "name": "Power of attorney, the proxy's side: a request without paper",
           "steps": [
+            [
+              "p06",
+              "Remote or on paper"
+            ],
             [
               "p07",
               "Grantor's number"
             ],
             [
+              "p15",
+              "Status on the dashboard"
+            ]
+          ]
+        },
+        {
+          "name": "Power of attorney, the grantor's side: signed from a link, no account",
+          "steps": [
+            [
+              "m01",
+              "Request from a text"
+            ],
+            [
               "m05",
               "Statement"
+            ],
+            [
+              "m07",
+              "Choosing the recipient of funds"
             ],
             [
               "m08",
@@ -909,98 +818,6 @@
         ]
       }
     },
-    "pcw": {
-      "label": "Everyday Expenses",
-      "title": "One box for every programme state",
-      "text": "Everyday Expenses has several states: an invitation, an application under review, a rejection, or missing conditions to apply. I designed each one as the same dashboard box that always says what you can do next. Below is an excerpt.",
-      "boxLabel": "Dashboard box",
-      "title2": "Everyday Expenses Programme",
-      "box": [
-        {
-          "name": "Invitation",
-          "chip": null,
-          "head": "Join the Everyday Expenses Programme",
-          "text": "Up to 5,000 zł a month for basic everyday costs such as electricity, heating, food and clothing.",
-          "btn": "Join the programme",
-          "warn": null,
-          "off": false
-        },
-        {
-          "name": "Application sent",
-          "chip": [
-            "wait",
-            "Application sent"
-          ],
-          "head": null,
-          "text": "We're waiting for a decision. We'll let you know in a notification.",
-          "btn": null,
-          "warn": null,
-          "off": false
-        },
-        {
-          "name": "Application rejected",
-          "chip": [
-            "no",
-            "Application rejected"
-          ],
-          "head": null,
-          "text": "See why it was rejected",
-          "btn": "Apply again",
-          "warn": null,
-          "off": false,
-          "note": "Someone whose application was rejected can always apply again."
-        },
-        {
-          "name": "No verified account",
-          "chip": null,
-          "head": "Join the Everyday Expenses Programme",
-          "text": "Up to 5,000 zł a month for basic everyday costs.",
-          "btn": "Finish verification",
-          "warn": "Verify your bank account number to apply.",
-          "off": true,
-          "note": "The programme button is disabled, and the way to unlock it sits right next to it."
-        }
-      ],
-      "fileLabel": "One document at a time",
-      "fileText": "In the programme each expense is settled separately. With two files attached, the Everyday Expenses option locks and says why. Remove one file to unlock it.",
-      "files": [
-        "receipt-1.jpg",
-        "receipt-2.jpg"
-      ],
-      "remove": "Remove",
-      "opt": [
-        "Everyday Expenses Programme",
-        "Send a receipt, bill or invoice for non-medical costs. This month you have 1,800 zł left."
-      ],
-      "lock": "In the programme you can add only one file.",
-      "reset": "Bring the file back",
-      "histLabel": "History and notifications",
-      "hist": [
-        [
-          "ok",
-          "Settled",
-          "Balance: Sub-account",
-          "−250 zł"
-        ],
-        [
-          "wait",
-          "Being verified",
-          "",
-          ""
-        ],
-        [
-          "no",
-          "Rejected",
-          "Comment: duplicate invoice",
-          ""
-        ]
-      ],
-      "doc": "Document in the Everyday Expenses Programme",
-      "notif": [
-        "Everyday Expenses: We couldn't settle the expense",
-        "See why."
-      ]
-    },
     "maps": {
       "label": "Scale",
       "title": "Behind every screen there is a map of situations",
@@ -1009,14 +826,6 @@
         [
           "map-pelnomocnictwo",
           "Power of attorney: paper and remote paths, on the attorney's and the principal's side"
-        ],
-        [
-          "map-link",
-          "Power of attorney: opening the link again"
-        ],
-        [
-          "map-komunikaty",
-          "Messages on the dashboard, in notifications and in yellow banners"
         ],
         [
           "map-konto",
@@ -1039,6 +848,7 @@
           "The attorney sees mainly their own number. The principal's number, if we have it, is read-only."
         ]
       ]
-    }
+    },
+    "note": "I show selected screens and excerpts, not whole processes. The app handles personal and health data of the Foundation's beneficiaries, so because of GDPR and the Foundation's rules some screens and details are left out. Data on the screenshots is test data, and faces and account numbers are hidden."
   }
 }
