@@ -10,13 +10,16 @@
   // Index: hover or focus a row, its project shows in the preview.
   var rows = document.querySelectorAll('.idx-row');
   var pvs = document.querySelectorAll('[data-pv]');
-  function show(slug) {
+  var cap = document.querySelector('.pv-cap');
+  function show(r) {
+    var slug = r.dataset.for;
     pvs.forEach(function (p) { p.classList.toggle('on', p.dataset.pv === slug); });
-    rows.forEach(function (r) { r.classList.toggle('on', r.dataset.for === slug); });
+    rows.forEach(function (x) { x.classList.toggle('on', x === r); });
+    if (cap) { cap.children[0].textContent = r.dataset.name; cap.children[1].textContent = r.dataset.what; }
   }
   rows.forEach(function (r) {
-    r.addEventListener('pointerenter', function () { show(r.dataset.for); });
-    r.addEventListener('focus', function () { show(r.dataset.for); });
+    r.addEventListener('pointerenter', function () { show(r); });
+    r.addEventListener('focus', function () { show(r); });
   });
 
   // Świrki: loaded when near the screen.

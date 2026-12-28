@@ -30,7 +30,7 @@ export function casePage({ lang, project, c, next, nextHref }) {
 
   const research = sec(L.research.label, `<p class="cs-text" data-reveal>${esc(L.research.text)}</p>
     <div class="cs-quotes" data-throw-area>
-      ${L.research.quotes.map((q, i) => `<blockquote class="cs-quote q${i + 1}" data-throw>„${esc(q)}”</blockquote>`).join('')}
+      ${L.research.quotes.map((q, i) => `<blockquote class="cs-quote q${i + 1}"><span class="q-o">„</span>${esc(q)}”</blockquote>`).join('')}
     </div>
     <p class="cs-hint">${esc(L.research.quotes_hint)}</p>`);
 

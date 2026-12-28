@@ -31,8 +31,8 @@
 .idx-row:focus-visible{outline-offset:-2px;border-radius:0}
 .idx-n{position:relative;display:inline-grid;place-items:center;width:40px;height:28px;font-size:var(--text-sm);color:var(--color-muted)}
 .idx-name{font-weight:500;font-size:var(--text-lg)}
-.idx-what{color:var(--color-muted);font-size:var(--text-sm)}
-.idx-year{justify-self:end;color:var(--color-muted);font-size:var(--text-sm)}
+.idx-what{color:var(--color-ink-2);font-size:.9375rem}
+.idx-year{justify-self:end;color:var(--color-ink-2);font-size:.9375rem}
 /* the signature: a hand-drawn ring around the project in focus */
 .ring{position:absolute;left:50%;top:50%;width:64px;height:38px;transform:translate(-50%,-50%) rotate(-4deg);overflow:visible;pointer-events:none}
 .ring path{fill:none;stroke:var(--color-marker);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
@@ -40,7 +40,7 @@
 .idx-row:hover .ring,.idx-row:focus-visible .ring,.idx-row.on .ring{clip-path:inset(0 0 0 0)}
 .idx-row:hover .idx-n,.idx-row:focus-visible .idx-n,.idx-row.on .idx-n{color:var(--color-ink)}
 .idx-preview{grid-column:9 / span 4;position:sticky;top:96px;aspect-ratio:1;border-radius:var(--radius-card);overflow:hidden;background:var(--color-paper-2)}
-.pv{position:absolute;inset:0;display:grid;place-items:center;background:var(--field);opacity:0;transition:opacity var(--dur-short) var(--ease-out)}
+.pv{position:absolute;inset:0;display:grid;place-items:center;background:var(--field-bg);opacity:0;transition:opacity var(--dur-fade) var(--ease-in-out)}
 .pv.on{opacity:1}
 @media (max-width:60rem){
   .h-top h1,.h-side{grid-column:1 / -1}
@@ -52,14 +52,14 @@
 
 /* what a project shows: her screens and prints on its own field */
 .m-phones{display:flex;align-items:center;justify-content:center;gap:4%;width:100%;height:100%;padding:8%}
-.m-phones .phone{width:27%;height:auto;aspect-ratio:390/843;border-radius:clamp(10px,1.6vw,22px);overflow:hidden;box-shadow:var(--shadow);background:var(--white)}
+.m-phones .phone{width:27%;height:auto;aspect-ratio:390/843;border-radius:clamp(10px,1.6vw,22px);overflow:hidden;box-shadow:var(--tinted-shadow);background:var(--white)}
 .m-phones.n3 .phone:nth-child(2){width:30%}
 .m-phones.n2 .phone{width:34%}
 .m-phones .phone img{display:block;width:100%;height:100%;object-fit:cover}
 .m-screen{width:100%;height:100%;display:grid;place-items:center;padding:8%}
-.m-screen img{display:block;width:100%;height:auto;border-radius:var(--radius-control);box-shadow:var(--shadow)}
+.m-screen img{display:block;width:100%;height:auto;border-radius:var(--radius-control);box-shadow:var(--tinted-shadow)}
 .m-print{width:100%;height:100%;display:grid;place-items:center;padding:10%}
-.m-print img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;border-radius:4px;box-shadow:var(--shadow)}
+.m-print img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;border-radius:4px;box-shadow:var(--tinted-shadow)}
 .m-logo{width:44%;aspect-ratio:285/203;background:var(--white);-webkit-mask:url(/assets/img/logo-as.svg) center/contain no-repeat;mask:url(/assets/img/logo-as.svg) center/contain no-repeat}
 
 /* ---------- section heads ---------- */
@@ -74,7 +74,7 @@
 .tile{grid-column:span 4;display:grid;gap:var(--space-md);text-decoration:none;min-width:0}
 .tile.lead-tile{grid-column:span 8}
 .tile.lead-tile + .tile{grid-column:span 4}
-.t-media{position:relative;display:grid;place-items:center;height:400px;border-radius:var(--radius-card);overflow:hidden;background:var(--field)}
+.t-media{position:relative;display:grid;place-items:center;height:400px;border-radius:var(--radius-card);overflow:hidden;background:var(--field-bg)}
 .lead-tile .t-media,.lead-tile + .tile .t-media{height:560px}
 .t-media > :not(.peek){transition:transform var(--dur-long) var(--ease-out)}
 .tile:hover .t-media > :not(.peek){transform:translateY(-6px)}
@@ -82,7 +82,7 @@
 .t-title{font-weight:var(--display-weight);font-size:var(--text-title);letter-spacing:-.01em;line-height:1.2}
 .tile:hover .t-title{text-decoration:underline;text-decoration-color:var(--color-marker);text-decoration-thickness:2px;text-underline-offset:.2em}
 .t-what{color:var(--color-ink-2)}
-.t-meta{display:flex;flex-wrap:wrap;gap:var(--space-2xs) var(--space-md);font-size:var(--text-sm);color:var(--color-muted)}
+.t-meta{display:flex;flex-wrap:wrap;gap:var(--space-2xs) var(--space-md);font-size:.9375rem;color:var(--color-muted)}
 .tile:focus-visible{outline-offset:6px;border-radius:var(--radius-card)}
 /* the świrek who peeks out of a tile */
 .peek{position:absolute;right:7%;bottom:0;z-index:2;width:clamp(72px,8vw,132px);aspect-ratio:191/247;transform:translateY(105%) rotate(8deg);transition:transform var(--dur-long) var(--ease-out)}
@@ -98,16 +98,16 @@
 @media (max-width:40rem){.t-media,.lead-tile .t-media,.lead-tile + .tile .t-media{aspect-ratio:1}}
 
 /* ---------- brand and graphics: a rail ---------- */
-.art{padding-block:var(--section-gap-s);background:var(--color-paper-2)}
+.art{padding-block:var(--section-gap);background:var(--band-rose)}
 .rail-wrap{max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(220px,24vw,320px);gap:var(--gap-columns);margin:0 calc(var(--gutter) * -1);padding:0 var(--gutter) var(--space-lg);list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gutter);scrollbar-width:thin}
-.rail:focus-visible{outline-offset:-2px}
-.rail li{scroll-snap-align:start;min-width:0}
+.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2xl) var(--gap-columns);margin:0;padding:0;list-style:none}
+@media (max-width:60rem){.rail{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--space-xl)}}
+.rail li{min-width:0}
 .r-item{display:grid;gap:var(--space-sm);text-decoration:none}
 .r-pic{display:grid;place-items:center;aspect-ratio:4/5;border-radius:var(--radius-card);overflow:hidden;background:var(--color-paper-3)}
 .r-pic img{display:block;width:100%;height:100%;object-fit:cover}
 .r-brand{background:var(--rose)}
-.r-cap{font-size:var(--text-sm);color:var(--color-ink-2)}
+.r-cap{font-size:.9375rem;color:var(--color-ink-2)}
 .r-item:hover .r-cap{text-decoration:underline;text-decoration-color:var(--color-marker);text-underline-offset:.2em}
 
 /* ---------- clients: a still row ---------- */
@@ -121,7 +121,7 @@
 @media (max-width:60rem){.cl-grid h2,.logos{grid-column:1 / -1}.logos{margin-top:var(--space-lg);gap:var(--space-lg) var(--space-xl)}}
 
 /* ---------- about, on the home page ---------- */
-.about-h{padding-block:var(--section-gap)}
+.about-h{padding-block:var(--section-gap);background:var(--band-lilac)}
 .ah-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap-columns);align-items:center}
 .ah-photo{grid-column:1 / span 5;aspect-ratio:4/5;border-radius:var(--radius-card);overflow:hidden;background:var(--night)}
 .ah-photo img,.about-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
@@ -175,3 +175,40 @@
 .sw{grid-row:span 2;width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px var(--color-rule)}
 .sw-hex{color:var(--color-muted)}
 @media (max-width:60rem){.b-stage,.b-side{grid-column:1 / -1;position:static}.b-side{margin-top:var(--space-xl)}}
+
+/* fields: a soft gradient inside the project's own colour, and shadows tinted by it */
+.pv,.t-media,.b-stage{--field-bg:linear-gradient(160deg,color-mix(in oklab,var(--field,var(--color-paper-2)) 55%,var(--white)) 0%,var(--field,var(--color-paper-2)) 72%);--sh:color-mix(in oklab,var(--field,var(--color-ink)) 40%,var(--night))}
+.pv,.t-media,.r-pic,.ah-photo,.about-photo,.b-stage{--tinted-shadow:0 1px 2px color-mix(in oklab,var(--sh) 14%,transparent),0 10px 20px -8px color-mix(in oklab,var(--sh) 22%,transparent),0 32px 64px -20px color-mix(in oklab,var(--sh) 42%,transparent)}
+.r-pic{--sh:var(--rose-red);box-shadow:var(--tinted-shadow)}
+.ah-photo,.about-photo{--sh:var(--ink-violet);box-shadow:var(--tinted-shadow)}
+.b-stage{--sh:var(--rose-red);box-shadow:var(--tinted-shadow);background:radial-gradient(120% 100% at 50% 40%,color-mix(in oklab,var(--night) 86%,var(--rose-red)) 0%,var(--night) 70%)}
+/* the hero preview says what it shows */
+.idx-side{grid-column:9 / span 4;position:sticky;top:96px;display:grid;gap:var(--space-sm)}
+.idx-side .idx-preview{grid-column:auto;position:relative;top:auto}
+.pv-cap{display:grid;gap:var(--space-3xs);min-height:3.2em}
+.pv-cap b{font-weight:500;font-size:var(--text-md)}
+.pv-cap span{color:var(--color-ink-2);font-size:.9375rem}
+@media (max-width:60rem){.idx-side{display:none}}
+
+/* ---------- motion: one curve, once, visible without script ---------- */
+/* text reveal: words rise from behind a mask */
+[data-split] .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+[data-split] .wi{display:inline-block}
+.motion [data-split]:not(.in) .wi{transform:translateY(105%)}
+.motion [data-split] .wi{transition:transform .8s var(--ease-out);transition-delay:calc(var(--i) * 40ms)}
+/* image reveal: the frame opens from a smaller rounded window, the picture settles */
+.motion [data-img]{transition:clip-path 1s var(--ease-out)}
+.motion [data-img]:not(.in){clip-path:inset(8% 8% 8% 8% round 28px)}
+.motion [data-img].in{clip-path:inset(0 round var(--radius-card))}
+.motion [data-img] img{transition:transform 1.2s var(--ease-out)}
+.motion [data-img]:not(.in) img{transform:scale(1.08)}
+/* background change: the hero takes a breath of the project in focus */
+.h-hero{background:color-mix(in oklab,var(--tint,var(--color-paper)) 16%,var(--color-paper));transition:background-color var(--dur-fade) var(--ease-in-out)}
+/* shape change: a tile's corners soften as you reach it */
+.t-media{transition:border-radius var(--dur-long) var(--ease-out),clip-path 1s var(--ease-out)}
+.tile:hover .t-media,.tile:focus-visible .t-media{border-radius:32px}
+/* UI overlay: a quiet label rises over the picture */
+.t-over{position:absolute;left:var(--space-md);bottom:var(--space-md);z-index:3;display:inline-flex;align-items:center;gap:var(--space-xs);min-height:40px;padding:0 var(--space-md);border-radius:var(--radius-control);background:color-mix(in oklab,var(--color-paper) 92%,transparent);color:var(--color-ink);font-size:var(--text-sm);font-weight:500;white-space:nowrap;box-shadow:var(--tinted-shadow);opacity:0;transform:translateY(8px);transition:opacity var(--dur-short) var(--ease-out),transform var(--dur-short) var(--ease-out)}
+.tile:hover .t-over,.tile:focus-visible .t-over{opacity:1;transform:none}
+@media (hover:none){.t-over{display:none}}
+@media (prefers-reduced-motion:reduce){.t-media,.t-over{transition:none}}

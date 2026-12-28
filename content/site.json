@@ -33,7 +33,11 @@
       "or": "albo napisz bezpośrednio",
       "copy": "Kopiuj adres",
       "copied": "Skopiowano",
-      "subject": "Wiadomość z portfolio"
+      "subject": "Wiadomość z portfolio",
+      "err_name": "Wpisz swoje imię.",
+      "err_email_empty": "Wpisz adres e-mail.",
+      "err_email": "Ten adres e-mail wygląda na niepełny, sprawdź znak @ i domenę.",
+      "err_msg": "Napisz kilka słów wiadomości."
     }
   },
   "en": {
@@ -70,7 +74,11 @@
       "or": "or email me directly",
       "copy": "Copy address",
       "copied": "Copied",
-      "subject": "Message from your portfolio"
+      "subject": "Message from your portfolio",
+      "err_name": "Enter your name.",
+      "err_email_empty": "Enter your email address.",
+      "err_email": "This email address looks incomplete, check the @ and the domain.",
+      "err_msg": "Write a few words of your message."
     }
   },
   "contact": {

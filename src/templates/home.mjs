@@ -44,16 +44,17 @@ export function home({ lang, dict, projects, variant }) {
   const T = (k) => esc(t(dict, k, lang));
   const base = caseBase(lang, variant);
   const rows = projects.filter((p) => p.hasCase).map((p, i) => `
-      <li><a class="idx-row${i === 0 ? ' on' : ''}" href="${base}${p.slug}/" data-for="${p.slug}">
+      <li><a class="idx-row${i === 0 ? ' on' : ''}" href="${base}${p.slug}/" data-for="${p.slug}" data-name="${esc(p.client[lang])}" data-what="${esc(p.title[lang])}">
         <span class="idx-n num">${String(i + 1).padStart(2, '0')}${RING}</span>
         <span class="idx-name">${esc(p.client[lang])}</span>
         <span class="idx-what">${esc(p.title[lang])}</span>
         <span class="idx-year num">${esc(yearOf(p, lang, dict))}</span>
       </a></li>`).join('');
+  const first = projects.find((p) => p.hasCase);
   const previews = projects.filter((p) => p.hasCase).map((p, i) => `<span class="pv${i === 0 ? ' on' : ''}" data-pv="${p.slug}" style="--field:${tok((SHOW[p.slug] || {}).field)}">${i === 0 ? media(p.slug, lang).replace('loading="lazy"', 'loading="eager" fetchpriority="high"') : media(p.slug, lang)}</span>`).join('');
   return `<section class="h-hero" aria-labelledby="hero-title">
   <div class="container h-top">
-    <h1 id="hero-title">${T('home.hero.first')} ${T('home.hero.last')}</h1>
+    <h1 id="hero-title" data-split>${T('home.hero.first')} ${T('home.hero.last')}</h1>
     <div class="h-side">
       <p class="lead">${T('home.hero.lead')}</p>
       <div class="h-actions">
@@ -65,7 +66,10 @@ export function home({ lang, dict, projects, variant }) {
   <div class="container h-index" id="projects">
     <ol class="idx" aria-label="${T('home.index.label')}">${rows}
     </ol>
-    <div class="idx-preview" aria-hidden="true">${previews}</div>
+    <div class="idx-side" aria-hidden="true">
+      <div class="idx-preview">${previews}</div>
+      <p class="pv-cap"><b>${esc(first.client[lang])}</b><span>${esc(first.title[lang])}</span></p>
+    </div>
   </div>
 </section>`;
 }
@@ -76,7 +80,7 @@ export function work({ lang, dict, projects, variant }) {
   const ux = UX.map((s) => projects.find((p) => p.slug === s && p.hasCase)).filter(Boolean);
   const tiles = ux.map((p, i) => `
     <a class="tile${i === 0 ? ' lead-tile' : ''}" href="${base}${p.slug}/" data-tile>
-      <span class="t-media" style="--field:${tok(SHOW[p.slug].field)};--sf:${tok(p.swirlFill || '#F60D78')}">${media(p.slug, lang)}<span class="peek" data-swirl="${esc(p.swirl || 's1')}" aria-hidden="true"></span></span>
+      <span class="t-media" data-img style="--field:${tok(SHOW[p.slug].field)};--sf:${tok(p.swirlFill || '#F60D78')}">${media(p.slug, lang)}<span class="peek" data-swirl="${esc(p.swirl || 's1')}" aria-hidden="true"></span><span class="t-over" aria-hidden="true">${T('home.work.cta')}<svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
       <span class="t-cap">
         <span class="t-title">${esc(p.client[lang])}</span>
         <span class="t-what">${esc(p.title[lang])}</span>
@@ -86,7 +90,7 @@ export function work({ lang, dict, projects, variant }) {
   return `<section class="ux" id="work" aria-labelledby="ux-title">
   <div class="container">
     <div class="s-head">
-      <h2 id="ux-title">${T('home.ux.title')}</h2>
+      <h2 id="ux-title" data-split>${T('home.ux.title')}</h2>
       <p class="lead">${T('home.ux.lead')}</p>
     </div>
     <div class="bento">${tiles}
@@ -102,10 +106,10 @@ export function art({ lang, dict, projects, variant }) {
   const base = caseBase(lang, variant);
   const has = (s) => projects.some((p) => p.slug === s && p.hasCase);
   const brandItem = has('marka-as') ? `<li><a class="r-item" href="${base}marka-as/"><span class="r-pic r-brand"><span class="m-logo" aria-hidden="true"></span></span><span class="r-cap">${T('home.art.brand')}</span></a></li>` : '';
-  const items = has('grafika') ? ART.map(([n, k]) => `<li><a class="r-item" href="${base}grafika/"><span class="r-pic">${img(n, `${t(dict, `home.art.${k}`, lang)}, Aleksandra Stachowicz`)}</span><span class="r-cap">${T(`home.art.${k}`)}</span></a></li>`).join('') : '';
+  const items = has('grafika') ? ART.map(([n, k]) => `<li><a class="r-item" href="${base}grafika/"><span class="r-pic" data-img>${img(n, `${t(dict, `home.art.${k}`, lang)}, Aleksandra Stachowicz`)}</span><span class="r-cap">${T(`home.art.${k}`)}</span></a></li>`).join('') : '';
   return `<section class="art" aria-labelledby="art-title">
   <div class="container s-head">
-    <h2 id="art-title">${T('home.art.title')}</h2>
+    <h2 id="art-title" data-split>${T('home.art.title')}</h2>
     <p class="lead">${T('home.art.lead')}</p>
   </div>
   <div class="rail-wrap"><ul class="rail" role="list" tabindex="0" aria-label="${T('home.art.rail')}">${items}</ul></div>
@@ -120,11 +124,11 @@ export function brand({ lang, dict, projects, variant }) {
   const href = caseBase(lang, variant) + 'marka-as/';
   return `<section class="brand" id="brand" aria-labelledby="brand-title">
   <div class="container s-head">
-    <h2 id="brand-title">${T('home.brand.title')}</h2>
+    <h2 id="brand-title" data-split>${T('home.brand.title')}</h2>
     <p class="lead">${T('home.brand.lead')}</p>
   </div>
   <div class="container brand-grid">
-    <div class="b-stage"><span class="b-logo" role="img" aria-label="${T('home.brand.logo_alt')}"></span></div>
+    <div class="b-stage" data-img><span class="b-logo" role="img" aria-label="${T('home.brand.logo_alt')}"></span></div>
     <div class="b-side">
       <dl class="pillars">${['strategy', 'identity', 'applications'].map((k) => `<div><dt>${T(`home.brand.pillars.${k}.title`)}</dt><dd>${T(`home.brand.pillars.${k}.body`)}</dd></div>`).join('')}</dl>
       <div class="b-block">
@@ -145,9 +149,9 @@ export function aboutHome({ lang, dict }) {
   const T = (k) => esc(t(dict, k, lang));
   return `<section class="about-h" aria-labelledby="about-h-title">
   <div class="container ah-grid">
-    <div class="ah-photo"><img src="/assets/img/about-640.webp" srcset="/assets/img/about-640.webp 640w, /assets/img/about-1280.webp 1280w" sizes="(max-width: 60rem) 92vw, 40vw" width="1280" height="1600" alt="${T('home.about.photo_alt')}" loading="lazy" decoding="async"></div>
+    <div class="ah-photo" data-img><img src="/assets/img/about-640.webp" srcset="/assets/img/about-640.webp 640w, /assets/img/about-1280.webp 1280w" sizes="(max-width: 60rem) 92vw, 40vw" width="1280" height="1600" alt="${T('home.about.photo_alt')}" loading="lazy" decoding="async"></div>
     <div class="ah-text">
-      <h2 id="about-h-title">${T('home.about_home.title')}</h2>
+      <h2 id="about-h-title" data-split>${T('home.about_home.title')}</h2>
       <p class="lead">${T('home.about.p1')}</p>
       <p>${T('home.about.p2')}</p>
       <a class="btn" href="${lang === 'pl' ? '/o-mnie/' : '/en/about/'}">${T('home.about_home.more')}</a>

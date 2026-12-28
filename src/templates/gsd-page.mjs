@@ -115,7 +115,7 @@ export function gsdPage({ lang, project, next, nextHref }) {
 
   const research = sec(J.research.label, `
     <p class="cs-text" data-reveal>${esc(J.research.text)}</p>
-    <ul class="gd-quotes">${J.research.quotes.map((q, i) => `<li data-reveal style="--r:${[-2, 1.5, -1, 2][i % 4]}deg">„${esc(q)}”</li>`).join('')}</ul>`);
+    <ul class="gd-quotes">${J.research.quotes.map((q, i) => `<li data-reveal style="--r:${[-2, 1.5, -1, 2][i % 4]}deg"><span class="q-o">„</span>${esc(q)}”</li>`).join('')}</ul>`);
 
   const imps = sec(L.impL, `
     <h3 class="cs-h3" data-reveal>${esc(L.impT)}</h3>

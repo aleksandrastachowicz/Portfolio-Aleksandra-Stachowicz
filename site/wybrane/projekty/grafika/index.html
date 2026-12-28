@@ -28,9 +28,8 @@
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/work.css">
 <link rel="stylesheet" href="/assets/css/case.css">
-<script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
 </head>
-<body>
+<body class="page-case">
 <a class="skip" href="#main">Przejdź do treści</a>
 <header class="site-header">
   <div class="site-header-in">
@@ -173,15 +172,15 @@
 </article>
 </main>
 <footer class="site-footer" id="contact">
-  <p class="footer-cta">Masz projekt? Porozmawiajmy.</p>
+  <p class="footer-cta" data-split>Masz projekt? Porozmawiajmy.</p>
   <div class="contact-grid">
     <form class="contact-form" data-contact data-key="" data-to="aleksandra.stachowicz.ux@gmail.com" data-subject="Wiadomość z portfolio" data-msg-ok="Dziękuję! Wiadomość dotarła, odpiszę najszybciej, jak się da." data-msg-err="Nie udało się wysłać. Napisz bezpośrednio na adres obok." data-msg-mail="Otwiera się Twój program pocztowy z gotową wiadomością. Wystarczy kliknąć Wyślij." data-msg-invalid="Uzupełnij imię, poprawny e-mail i wiadomość." data-msg-sending="Wysyłam…" novalidate>
       <h2 class="contact-h">Napisz wiadomość</h2>
       <div class="cf-row">
-        <label class="cf-field"><span>Imię</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
-        <label class="cf-field"><span>Twój e-mail</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        <div class="cf-field"><label for="cf-name">Imię</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="cf-name-err"><p class="cf-err" id="cf-name-err" data-msg="Wpisz swoje imię."></p></div>
+        <div class="cf-field"><label for="cf-email">Twój e-mail</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="cf-email-err"><p class="cf-err" id="cf-email-err" data-msg-empty="Wpisz adres e-mail." data-msg="Ten adres e-mail wygląda na niepełny, sprawdź znak @ i domenę."></p></div>
       </div>
-      <label class="cf-field"><span>Wiadomość</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+      <div class="cf-field"><label for="cf-msg">Wiadomość</label><textarea id="cf-msg" name="message" rows="5" required maxlength="5000" aria-describedby="cf-msg-err"></textarea><p class="cf-err" id="cf-msg-err" data-msg="Napisz kilka słów wiadomości."></p></div>
       <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
       <div class="cf-actions"><button class="btn btn--big btn--primary" type="submit">Wyślij wiadomość</button><p class="cf-status" role="status" aria-live="polite"></p></div>
     </form>
@@ -198,6 +197,7 @@
 </footer>
 <script src="/assets/js/contact.js" defer></script>
 <script src="/assets/js/theme.js" defer></script>
+<script src="/assets/js/motion.js" defer></script>
 <script src="/assets/js/case.js" defer></script>
 <button type="button" class="to-top" aria-label="Wróć na górę"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>(function(){var b=document.querySelector('.to-top');if(!b)return;var f=function(){b.classList.toggle('show',scrollY>innerHeight*1.2)};addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});var t=document.querySelector('.skip');});})();</script>

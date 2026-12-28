@@ -42,9 +42,8 @@ export function layout({ lang, dict, title, description, path, altPath, body, co
 <link rel="stylesheet" href="/assets/css/tokens.css">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/work.css">${page === 'case' ? '\n<link rel="stylesheet" href="/assets/css/case.css">' : ''}
-<script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
 </head>
-<body>
+<body class="page-${page}">
 <a class="skip" href="#main">${T('nav.skip')}</a>
 <header class="site-header">
   <div class="site-header-in">
@@ -65,15 +64,15 @@ export function layout({ lang, dict, title, description, path, altPath, body, co
 ${body}
 </main>
 <footer class="site-footer" id="contact">
-  <p class="footer-cta">${T('footer.cta')}</p>
+  <p class="footer-cta" data-split>${T('footer.cta')}</p>
   <div class="contact-grid">
     <form class="contact-form" data-contact data-key="${esc(contact.web3forms_key || '')}" data-to="${esc(contact.email)}" data-subject="${T('footer.subject')}" data-msg-ok="${T('footer.form_ok')}" data-msg-err="${T('footer.form_err')}" data-msg-mail="${T('footer.form_mail_ok')}" data-msg-invalid="${T('footer.form_invalid')}" data-msg-sending="${T('footer.form_sending')}" novalidate>
       <h2 class="contact-h">${T('footer.form_title')}</h2>
       <div class="cf-row">
-        <label class="cf-field"><span>${T('footer.form_name')}</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
-        <label class="cf-field"><span>${T('footer.form_email')}</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        <div class="cf-field"><label for="cf-name">${T('footer.form_name')}</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="cf-name-err"><p class="cf-err" id="cf-name-err" data-msg="${T('footer.err_name')}"></p></div>
+        <div class="cf-field"><label for="cf-email">${T('footer.form_email')}</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="cf-email-err"><p class="cf-err" id="cf-email-err" data-msg-empty="${T('footer.err_email_empty')}" data-msg="${T('footer.err_email')}"></p></div>
       </div>
-      <label class="cf-field"><span>${T('footer.form_msg')}</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+      <div class="cf-field"><label for="cf-msg">${T('footer.form_msg')}</label><textarea id="cf-msg" name="message" rows="5" required maxlength="5000" aria-describedby="cf-msg-err"></textarea><p class="cf-err" id="cf-msg-err" data-msg="${T('footer.err_msg')}"></p></div>
       <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
       <div class="cf-actions"><button class="btn btn--big btn--primary" type="submit">${T('footer.form_send')}</button><p class="cf-status" role="status" aria-live="polite"></p></div>
     </form>
@@ -90,6 +89,7 @@ ${body}
 </footer>
 <script src="/assets/js/contact.js" defer></script>
 <script src="/assets/js/theme.js" defer></script>
+<script src="/assets/js/motion.js" defer></script>
 ${page === 'case' ? '<script src="/assets/js/case.js" defer></script>' : `<script src="/assets/js/tiles.js" defer></script>
 <script src="/assets/js/intro.js" defer></script>`}
 <button type="button" class="to-top" aria-label="${lang === 'pl' ? 'Wróć na górę' : 'Back to top'}"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
