@@ -1037,3 +1037,9 @@
 @media (max-width:900px){.cs-steps ol{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:520px){.cs-steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.cs-steps-phone{transition:none}}
+
+/* quotes: calm grid, no throwing */
+.cs-quotes{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0;background:none;overflow:visible;border-radius:0;touch-action:auto}
+.cs-quote,.cs-quote.q1,.cs-quote.q2,.cs-quote.q3,.cs-quote.q4{position:static;max-width:none;left:auto;top:auto;cursor:auto;user-select:text;transform:none;rotate:none;padding:24px;border-radius:20px;font-size:clamp(1.0625rem,1.5vw,1.25rem)}
+@media (max-width:820px){.cs-quotes{grid-template-columns:minmax(0,1fr);height:auto}.cs-quote,.cs-quote.q1,.cs-quote.q2,.cs-quote.q3,.cs-quote.q4{max-width:none;font-size:1rem}}
+.cs-quote,.cs-quote.q1,.cs-quote.q2,.cs-quote.q3,.cs-quote.q4{background:#F4F2EF}

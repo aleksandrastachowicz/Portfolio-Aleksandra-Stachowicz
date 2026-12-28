@@ -1,5 +1,8 @@
 import { t, esc } from '../i18n.mjs';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+const assetV = (p) => { try { return '?v=' + createHash('sha1').update(readFileSync(new URL('../../site' + p, import.meta.url))).digest('hex').slice(0, 8); } catch (e) { return ''; } };
+const A = (p) => p + assetV(p);
 const INTRO_FRAMES = JSON.parse(readFileSync(new URL('../../content/intro-frames.json', import.meta.url), 'utf8'));
 
 // Sets the theme before first paint: saved choice, else dark (site default).
@@ -39,9 +42,9 @@ export function layout({ lang, dict, title, description, path, altPath, body, co
 <meta name="color-scheme" content="dark light">
 <script>${themeInit}</script>
 <link rel="preload" href="/assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>${page === 'home' ? `\n<script>try{if(sessionStorage.getItem('as-intro')!=='1')${JSON.stringify(INTRO_FRAMES)}.forEach(function(s,i){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=s;if(i<4)l.fetchPriority='high';document.head.appendChild(l)})}catch(e){}</script>` : ''}
-<link rel="stylesheet" href="/assets/css/tokens.css">
-<link rel="stylesheet" href="/assets/css/base.css">
-<link rel="stylesheet" href="/assets/css/work.css">${page === 'case' ? '\n<link rel="stylesheet" href="/assets/css/case.css">' : ''}
+<link rel="stylesheet" href="${A('/assets/css/tokens.css')}">
+<link rel="stylesheet" href="${A('/assets/css/base.css')}">
+<link rel="stylesheet" href="${A('/assets/css/work.css')}">${page === 'case' ? `\n<link rel="stylesheet" href="${A('/assets/css/case.css')}">` : ''}
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
 </head>
@@ -88,14 +91,14 @@ ${body}
   </div>
   <p class="footer-meta">© ${new Date().getFullYear()} Aleksandra Stachowicz. ${T('footer.rights')}</p>
 </footer>
-<script src="/assets/js/contact.js" defer></script>
-<script src="/assets/js/theme.js" defer></script>
-<script src="/assets/js/throw.js" defer></script>
-${page === 'case' ? '<script src="/assets/js/case.js" defer></script>' : `<script type="module" src="/assets/js/logo3d.js"></script>
-<script type="module" src="/assets/js/hero3d.js"></script>
-<script src="/assets/js/tiles.js" defer></script>
-<script src="/assets/js/intro.js" defer></script>
-<script src="/assets/js/swirls.js" defer></script>`}
+<script src="${A('/assets/js/contact.js')}" defer></script>
+<script src="${A('/assets/js/theme.js')}" defer></script>
+<script src="${A('/assets/js/throw.js')}" defer></script>
+${page === 'case' ? `<script src="${A('/assets/js/case.js')}" defer></script>` : `<script type="module" src="${A('/assets/js/logo3d.js')}"></script>
+<script type="module" src="${A('/assets/js/hero3d.js')}"></script>
+<script src="${A('/assets/js/tiles.js')}" defer></script>
+<script src="${A('/assets/js/intro.js')}" defer></script>
+<script src="${A('/assets/js/swirls.js')}" defer></script>`}
 <button type="button" class="to-top" aria-label="${lang === 'pl' ? 'Wróć na górę' : 'Back to top'}"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>(function(){var b=document.querySelector('.to-top');if(!b)return;var f=function(){b.classList.toggle('show',scrollY>innerHeight*1.2)};addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});var t=document.querySelector('.skip');});})();</script>
 </body>

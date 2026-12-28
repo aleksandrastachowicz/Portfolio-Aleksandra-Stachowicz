@@ -33,10 +33,10 @@ export function casePage({ lang, project, c, next, nextHref }) {
   const problem = sec(L.problem.label, `<p class="cs-statement" data-reveal>${esc(L.problem.statement)}</p>${L.problem.items ? tagged(L.problem.items) : `<p class="cs-text" data-reveal>${esc(L.problem.text)}</p>`}`);
 
   const research = sec(L.research.label, `<p class="cs-text" data-reveal>${esc(L.research.text)}</p>${L.research.items ? tagged(L.research.items) : ''}
-    ${L.research.tag ? `<p class="cs-quotes-tag">${tg(L.research.tag)}</p>` : ''}<div class="cs-quotes" data-throw-area>
-      ${L.research.quotes.map((q, i) => { const [x, k] = Array.isArray(q) ? q : [q]; return `<blockquote class="cs-quote q${i + 1}" data-throw>„${esc(x)}”${k ? `<span class="cs-quote-tag">${tg(k)}</span>` : ''}</blockquote>`; }).join('')}
+    ${L.research.tag ? `<p class="cs-quotes-tag">${tg(L.research.tag)}</p>` : ''}<div class="cs-quotes">
+      ${L.research.quotes.map((q, i) => { const [x, k] = Array.isArray(q) ? q : [q]; return `<blockquote class="cs-quote q${i + 1}">„${esc(x)}”${k ? `<span class="cs-quote-tag">${tg(k)}</span>` : ''}</blockquote>`; }).join('')}
     </div>
-    <p class="cs-hint">${esc(L.research.quotes_hint)}</p>`);
+    ${L.research.quotes_hint ? `<p class="cs-hint">${esc(L.research.quotes_hint)}</p>` : ''}`);
 
   const flow = sec(L.flow.label, `<h3 class="cs-h3" data-reveal>${esc(L.flow.title)}</h3>
     ${L.flow.rows.map((r) => `
