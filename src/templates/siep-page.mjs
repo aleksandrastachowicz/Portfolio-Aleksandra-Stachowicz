@@ -31,7 +31,7 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   </section>
   <nav class="sp-nav" aria-label="${esc(L.nav_title)}">
     <h2 class="sp-nav-h">${esc(L.nav_title)}</h2>
-    <ul>${L.chapters.map((ch) => `<li><a href="#${ch.id}" class="t-${ch.tag}"><b>${esc(ch.title)}</b><span>${esc(ch.sub)}</span><small>${esc(U.shipped)} ${esc(ch.since)}</small></a></li>`).join('')}</ul>
+    <ul>${L.chapters.map((ch) => `<li><a href="#${ch.id}" class="t-${ch.tag}"><b>${esc(ch.title)}</b><span class="sp-nav-sub">${esc(ch.sub)}</span><span class="sp-nav-blurb">${esc(ch.blurb)}</span><small>${esc(U.shipped)} ${esc(ch.since)}</small></a></li>`).join('')}</ul>
   </nav>`;
 
   const team = sec(L.team.label, `<p class="cs-text" data-reveal>${esc(L.team.text)}</p>`);

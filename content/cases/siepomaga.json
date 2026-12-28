@@ -627,13 +627,14 @@
           "Zgoda na AI bywała mylona z wnioskiem. Z 844 osób, które jej nie dały, dwie trzecie zmieniło zdanie później.",
           "Granice zasad Podopieczni poznają po odrzuceniach, więc uzasadnienie musi mówić, co poprawić. Kolejne potrzeby to miejsce na opis wydatku i więcej niż jeden plik.",
           "Odpowiedzią na pierwsze wywiady były pętla „Rozlicz kolejny wydatek”, wysyłanie dokumentu prosto z innej aplikacji i pasek wykorzystania limitu."
-        ]
+        ],
+        "blurb": "Do 5000 zł miesięcznie przez 12 miesięcy, z wnioskiem i rozliczaniem w aplikacji. Projektowałam dołączenie do programu, rozliczanie dokumentów i zgodę na AI."
       },
       {
         "id": "tozsamosc-i-pelnomocnictwo",
         "tag": "wer",
         "title": "Tożsamość i pełnomocnictwo",
-        "sub": "Weryfikacja bez ślepych uliczek i pełnomocnictwo podpisane z linku w SMS-ie",
+        "sub": "Bez ślepych uliczek i bez papieru",
         "since": "od 23.03.2026",
         "was": "Tylko automatyczne metody weryfikacji, a gdy zawodziły, nie było innej drogi. Pełnomocnictwo trzeba było wydrukować, podpisać i sfotografować, a zbiórka w tym czasie czekała.",
         "now": "Weryfikacja przez mObywatela albo pracownika Fundacji, także dla osób bez konta. Pełnomocnictwo Mocodawca podpisuje weryfikacją tożsamości, prosto z linku w SMS-ie.",
@@ -702,7 +703,8 @@
         "after": "Ścieżka papierowa została dla osób z telefonem bez internetu. Działy, które wysyłają linki, dostały przewodnik i szkolenie.",
         "quotes": [
           "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da"
-        ]
+        ],
+        "blurb": "Weryfikacja przez mObywatela albo pracownika Fundacji, także dla osób bez konta, i pełnomocnictwo podpisywane z linku w SMS-ie. Projektowałam magic link, komunikaty i ścieżkę Mocodawcy."
       }
     ],
     "learn": {
@@ -1335,13 +1337,14 @@
           "AI consent was sometimes mistaken for the application itself. Of 844 people who didn't give it, two thirds changed their mind later.",
           "Beneficiaries learn the limits of the rules through rejections, so a rejection has to say what to fix. Next needs: room to describe an expense and more than one file.",
           "The first interviews led to a “Settle another expense” loop, sending a document straight from another app and a limit usage bar."
-        ]
+        ],
+        "blurb": "Up to 5000 PLN a month for 12 months, with the application and settlement in the app. I designed joining the programme, settling documents and the AI consent."
       },
       {
         "id": "tozsamosc-i-pelnomocnictwo",
         "tag": "wer",
         "title": "Identity and power of attorney",
-        "sub": "Verification without dead ends and a power of attorney signed from a text message link",
+        "sub": "No dead ends and no paper",
         "since": "since 23.03.2026",
         "was": "Only automatic verification methods, and when they failed there was no other way. A power of attorney had to be printed, signed and photographed while the fundraiser waited.",
         "now": "Verification through mObywatel or a Foundation employee, also for people without an account. The grantor signs the power of attorney by verifying their identity, straight from a text link.",
@@ -1410,7 +1413,8 @@
         "after": "The paper path stays for people whose phone has no internet. Teams that send links got a guide and training.",
         "quotes": [
           "If old people like us managed it, anyone can"
-        ]
+        ],
+        "blurb": "Verification through mObywatel or a Foundation employee, also for people without an account, and a power of attorney signed from a text link. I designed the magic link, the messages and the grantor's path."
       }
     ],
     "learn": {
