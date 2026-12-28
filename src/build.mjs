@@ -78,7 +78,7 @@ try {
         lang, dict, path: path + aboutSlug, altPath: altPath + altAboutSlug, contact: site.contact, noindex: v.noindex, page: 'about',
         title: `${dict.nav.about}, Aleksandra Stachowicz`, description: site[lang].meta.description,
         jsonld: [ld({ '@type': 'ProfilePage', url: SITE + path + aboutSlug, inLanguage: lang, mainEntity: person(lang) })],
-        body: '<div class="about-page">' + about({ lang, dict, variant: v.id }) + clients({ lang, dict, variant: v.id }) + '</div>' + brand({ lang, dict }),
+        body: '<div class="about-page">' + about({ lang, dict, variant: v.id }) + clients({ lang, dict, variant: v.id }) + '</div>',
       }));
       if (!v.noindex) sitemap.push([path + aboutSlug, altPath + altAboutSlug]);
     }
