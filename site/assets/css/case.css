@@ -1224,3 +1224,8 @@
 .sx-q p,.sx-quotes.n1 .sx-q p{font:800 clamp(1.1875rem,1.6vw,1.4375rem)/1.25 var(--font-display);letter-spacing:-.01em;text-wrap:balance}
 .sx-q,.sx-quotes.n1 .sx-q{padding:clamp(52px,5vw,64px) 28px 26px}
 .sx-q-mark,.sx-quotes.n1 .sx-q-mark{font-size:5.5rem;left:26px}
+/* quotes: semibold, smaller marks */
+.sx-q p,.sx-quotes.n1 .sx-q p{font:600 clamp(1.125rem,1.4vw,1.3125rem)/1.35 var(--font-body);letter-spacing:-.005em}
+.sx-q,.sx-quotes.n1 .sx-q{padding:40px 26px 24px}
+.sx-q-mark,.sx-quotes.n1 .sx-q-mark{font-size:3rem;left:24px;top:-.42em;color:#CA005C;opacity:.85}
+.sx-q p,.sx-quotes.n1 .sx-q p{font-weight:700}
