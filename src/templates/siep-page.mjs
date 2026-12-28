@@ -1,0 +1,106 @@
+import { esc } from '../i18n.mjs';
+
+// Siepomaga: one case, three separate projects. A short intro with a map of the three,
+// then one chapter per project: before and now, key screens, decisions, impact.
+export function siepPage({ lang, project, c, next, nextHref }) {
+  const L = c[lang];
+  const U = L.ui;
+  const img = (n) => `/assets/img/cases/${c.slug}/${n}.webp`;
+  const tg = (k) => `<span class="cs-tag t-${k}">${esc(L.tags[k])}</span>`;
+  const sec = (label, inner, cls = '') => `<section class="cs ${cls}"><h2 class="cs-label">${esc(label)}</h2><div class="cs-body">${inner}</div></section>`;
+  const sub = (label, inner) => `<div class="sp-sub"><h3 class="sp-subh">${esc(label)}</h3>${inner}</div>`;
+
+  const hero = `
+  <header class="cs-hero" data-throw-area data-scatter>
+    <div class="cs-hero-text">
+      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
+      <h1 class="cs-title">${esc(project.title[lang])}</h1>
+    </div>
+    <span class="cs-word" aria-hidden="true"${project.fit ? ' data-fit' : ''}>${esc(project.word[lang])}</span>
+    <div class="cs-collage" aria-hidden="true">
+      ${c.hero.map((n, i) => `<span class="cs-shot s${i + 1}" data-throw><img src="${img(n)}" alt="" draggable="false" decoding="async"></span>`).join('')}
+    </div>
+    <p class="cs-drag-hint" aria-hidden="true">${esc(L.drag_hint)} ↗</p>
+  </header>`;
+
+  const intro = `
+  <section class="cs-intro">
+    <p class="cs-lead" data-reveal>${esc(L.lead)}</p>
+    <dl class="cs-meta" data-reveal>${L.meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+    <p class="cs-note">${esc(L.note)}</p>
+  </section>
+  <nav class="sp-nav" aria-label="${esc(L.nav_title)}">
+    <h2 class="sp-nav-h">${esc(L.nav_title)}</h2>
+    <ul>${L.chapters.map((ch) => `<li><a href="#${ch.id}" class="t-${ch.tag}"><b>${esc(ch.title)}</b><span>${esc(ch.sub)}</span><small>${esc(U.shipped)} ${esc(ch.since)}</small></a></li>`).join('')}</ul>
+  </nav>`;
+
+  const team = sec(L.team.label, `<p class="cs-text" data-reveal>${esc(L.team.text)}</p>`);
+
+  const steps = (ch) => `<ol class="sx-steps n${ch.steps.length}">${ch.steps.map(([n, label]) => `<li><span class="cs-steps-phone"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span><span class="cs-steps-label">${esc(label)}</span></li>`).join('')}</ol>`;
+  const decisions = (ch) => `<ul class="sp-dec">${ch.decisions.map(([h, p]) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ul>`;
+  const stats = (ch) => `<dl class="sp-stats">${ch.stats.map(([num, suf, label]) => `<div><dt>${esc(num)}${suf === '%' ? '%' : suf ? `<small>${esc(suf)}</small>` : ''}</dt><dd>${esc(label)}</dd></div>`).join('')}</dl>`;
+  const timeline = (ch) => `<ol class="sp-time">${ch.timeline.map(([d, t]) => `<li><b>${esc(d)}</b><span>${esc(t)}</span></li>`).join('')}</ol>`;
+  const quotes = (ch) => `<div class="sp-quotes n${ch.quotes.length}">${ch.quotes.map((q) => `<blockquote class="cs-quote">„${esc(q)}”</blockquote>`).join('')}</div>`;
+
+  const Mg = L.messages;
+  const messages = () => `
+    <p class="cs-text">${esc(Mg.text)}</p>
+    <div class="vm" data-vm='${JSON.stringify(Mg).replace(/'/g, '&#39;')}'>
+      <div class="vm-side">
+        <p class="vm-pick">${esc(Mg.pick)}</p>
+        <ol class="vm-list" role="tablist">${Mg.states.map((s, i) => `<li><button type="button" role="tab" aria-selected="${i === 0}" data-i="${i}"><span class="vm-dot ${s.chip}"></span><span><b>${esc(s.name)}</b><small>${esc(s.tag)}</small></span></button></li>`).join('')}</ol>
+        <div class="vm-ver" role="radiogroup" aria-label="${esc(Mg.toggle)}"><button type="button" role="radio" aria-checked="true" data-v="now">${esc(Mg.now)}</button><button type="button" role="radio" aria-checked="false" data-v="old">${esc(Mg.before)}</button></div>
+      </div>
+      <div class="vm-stage" aria-live="polite">
+        <figure class="vm-col"><figcaption>${esc(Mg.where[0])}</figcaption><div class="vm-card vm-dash"></div><figcaption>${esc(Mg.where[2])}</figcaption><div class="vm-card vm-notif"></div><p class="vm-tap"></p></figure>
+        <figure class="vm-col"><figcaption>${esc(Mg.where[1])}</figcaption><div class="vm-phone"><div class="vm-screen"></div></div></figure>
+      </div>
+    </div>
+    <ul class="sp-dec">${Mg.rules.map(([h, p]) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ul>`;
+
+  const Mp = L.maps;
+  const map = (name) => {
+    const m = Mp.maps.find((x) => x[0] === name);
+    return m ? `<figure class="sp-map"><span class="mp-img"><img src="${img(m[0])}" alt="" loading="lazy" decoding="async"></span><figcaption>${esc(m[1])}</figcaption></figure>` : '';
+  };
+
+  const chapter = (ch) => {
+    const extra = ch.tag === 'wer'
+      ? sub(ch.magic.title, `<p class="sp-subsub">${esc(ch.magic.sub)}</p><p class="cs-text">${esc(ch.magic.text)}</p><ul class="sp-dec">${ch.magic.points.map(([h, p]) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ul>`)
+        + sub(Mg.title, messages())
+        + sub(Mp.accTitle, `<p class="cs-text">${esc(Mp.accText)}</p><div class="sp-map-row">${map('map-konto')}<ul class="sp-dec sp-dec-1">${Mp.acc.map(([h, p]) => `<li><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ul></div>`)
+      : ch.tag === 'poa' ? sub(Mp.title, `<p class="cs-text">${esc(Mp.text)}</p>${map('map-pelnomocnictwo')}`) : '';
+    return `
+  <section class="sp-ch t-${ch.tag}" id="${ch.id}" aria-labelledby="${ch.id}-h">
+    <header class="sp-ch-head">
+      ${tg(ch.tag)}
+      <h2 id="${ch.id}-h">${esc(ch.title)}</h2>
+      <p class="sp-ch-sub">${esc(ch.sub)}</p>
+      <p class="sp-ch-since">${esc(U.shipped)} ${esc(ch.since)}</p>
+    </header>
+    <div class="sp-ba">
+      <div class="sp-ba-was"><h3>${esc(U.was)}</h3><p>${esc(ch.was)}</p></div>
+      <div class="sp-ba-now"><h3>${esc(U.now)}</h3><p>${esc(ch.now)}</p></div>
+    </div>
+    ${sub(U.screens, steps(ch))}
+    ${sub(U.decisions, decisions(ch))}
+    ${extra}
+    ${ch.stats ? sub(U.results, stats(ch)) : ''}
+    ${ch.timeline ? sub(U.shipped, timeline(ch)) : ''}
+    ${ch.findings ? sub(U.findings, `<ul class="sp-learn">${ch.findings.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`) : ''}
+    ${ch.after ? sub(U.after, `<p class="cs-text">${esc(ch.after)}</p>`) : ''}
+    ${ch.quotes ? sub(U.quotes, quotes(ch)) : ''}
+  </section>`;
+  };
+
+  const learn = sec(L.learn.label, `<ul class="sp-learn">${L.learn.items.map((x) => `<li data-reveal>${esc(x)}</li>`).join('')}</ul>`);
+
+  return `
+<article class="case sp" style="--tb:${project.tileBg};--tw:${project.tileWord}">
+  ${hero}${intro}${team}${L.chapters.map(chapter).join('')}${learn}
+  <a class="case-next" href="${nextHref}" style="--ntb:${next.tileBg};--ntw:${next.tileWord}">
+    <span class="case-next-label">${esc(L.next)}<b>${esc(next.word[lang])}</b></span>
+    <span class="case-next-word" aria-hidden="true"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>
+  </a>
+</article>`;
+}

@@ -8,7 +8,7 @@
     "17"
   ],
   "pl": {
-    "lead": "W 2026 roku zaprojektowałam w aplikacji Moje Siepomaga trzy procesy, które wcześniej wymagały papieru, telefonów albo ręcznej pracy Fundacji. Siepomaga jest tu jedną z pierwszych organizacji pozarządowych w Polsce, które robią to w pełni cyfrowo.",
+    "lead": "Pomoc z Siepomagi trafia do ludzi w najtrudniejszych momentach życia, więc nie może czekać na papier, telefon do Fundacji ani ręczne sprawdzanie. W 2026 roku zaprojektowałam w aplikacji Moje Siepomaga trzy procesy, które to zmieniły.",
     "meta": [
       [
         "Klient",
@@ -21,10 +21,6 @@
       [
         "Rola",
         "UX designerka w zespole produktowym"
-      ],
-      [
-        "Zakres",
-        "3 procesy na produkcji"
       ]
     ],
     "drag_hint": "Złap ekran i rzuć",
@@ -531,10 +527,270 @@
           "pełnomocnictwo podpisane z linku w SMS-ie, bez papieru"
         ]
       ]
+    },
+    "nav_title": "Trzy projekty w tym case'ie",
+    "team": {
+      "label": "Badania zespołu",
+      "text": "Badania prowadziły badaczki z zespołu, a ja pracowałam na ich wynikach, raportach i zgłoszeniach. Po wdrożeniach przeprowadziły około 100 wywiadów z Podopiecznymi. Na ich podstawie mieliśmy szkolenie, które pomogło nam wczuć się w sytuację Podopiecznych i zrozumieć, jak wygląda ich codzienność i korzystanie z aplikacji."
+    },
+    "ui": {
+      "was": "Wcześniej",
+      "now": "Teraz",
+      "screens": "Kluczowe ekrany",
+      "decisions": "Decyzje projektowe",
+      "results": "Efekt",
+      "shipped": "Na produkcji",
+      "after": "Po wdrożeniu",
+      "quotes": "Z wywiadów",
+      "findings": "Wnioski z badań"
+    },
+    "chapters": [
+      {
+        "id": "codzienne-wydatki",
+        "tag": "pcw",
+        "title": "Codzienne Wydatki",
+        "sub": "Zwrot za paragony zamiast stałej wypłaty",
+        "since": "od 12.10.2026",
+        "was": "Stała wypłata 2900 zł miesięcznie bez żadnych dokumentów. Program trzeba było zamknąć, a każdy uczestnik musiał złożyć nowy wniosek.",
+        "now": "Zwrot codziennych wydatków na podstawie paragonów, do 5000 zł miesięcznie przez 12 miesięcy. Wniosek i rozliczenie w aplikacji.",
+        "steps": [
+          [
+            "02",
+            "Karta na pulpicie"
+          ],
+          [
+            "07",
+            "Zgoda na AI"
+          ],
+          [
+            "14",
+            "Limit na widoku"
+          ],
+          [
+            "15",
+            "Jeden dokument"
+          ],
+          [
+            "17",
+            "Rozlicz kolejny"
+          ]
+        ],
+        "decisions": [
+          [
+            "Limit na widoku",
+            "W teście nowa opcja ginęła obok refundacji. Wybór rodzaju rozliczenia jest więc na pierwszym ekranie, a przy nim pozostały limit."
+          ],
+          [
+            "Jeden dokument naraz",
+            "Dział Rozliczeń rozpatruje każdy koszt osobno, więc jedno przesłanie to jeden dokument, a kwotę wpisuje Podopieczny."
+          ],
+          [
+            "AI tylko za zgodą",
+            "Zgoda jest dobrowolna i nie blokuje wysyłki. Potykacz z korzyściami dał około 65% więcej zgód w tygodniu."
+          ],
+          [
+            "Krótki wniosek",
+            "Zamiast ankiety trzy dane o gospodarstwie domowym. 6 z 7 osób oceniło łatwość wniosku na 7/7."
+          ]
+        ],
+        "stats": [
+          [
+            "4277",
+            "",
+            "zaakceptowanych wniosków od 29.10"
+          ],
+          [
+            "67",
+            "%",
+            "przyjętych rodzin już rozlicza wydatki"
+          ],
+          [
+            "7,65",
+            "mln zł",
+            "rozliczonych wydatków"
+          ],
+          [
+            "92",
+            "%",
+            "wniosków ze zgodą na AI"
+          ]
+        ],
+        "after": "Wywiady pokazały, że ludzie nie wiedzą, że wystarczy paragon, a saldo „znika” już przy wysłaniu dokumentu. Odpowiedzią są pętla „Rozlicz kolejny wydatek”, wysyłanie dokumentu prosto z innej aplikacji i pasek wykorzystania limitu.",
+        "quotes": [
+          "Wszystko jest bardzo szybko, jestem w szoku",
+          "Myślałam, że CWS było lepsze, bo nie ma tych paragonów. Po kilku dniach uznaję, że ten drugi program jest lepszy",
+          "Jak zaczęły wpływać pieniądze, to kamień z serca",
+          "Nie wiem, czy się da prościej, w żadnej fundacji nie spotkałam się z tym, żeby było gdzieś prościej"
+        ],
+        "findings": [
+          "Kluczowym momentem jest pierwszy zwrot. Obawy przed nowym programem ustępowały uldze, gdy pieniądze przychodziły tego samego albo następnego dnia.",
+          "Po miesiącu rozliczanie staje się nawykiem: kilka minut na bieżąco, do pół godziny w tygodniu, często w biegu i „na kolanie”.",
+          "Zgoda na AI bywała mylona z wnioskiem. Z 844 osób, które jej nie dały, dwie trzecie zmieniło zdanie później.",
+          "Granice zasad Podopieczni poznają po odrzuceniach, więc uzasadnienie musi mówić, co poprawić. Kolejne potrzeby to miejsce na opis wydatku i więcej niż jeden plik."
+        ]
+      },
+      {
+        "id": "weryfikacje",
+        "tag": "wer",
+        "title": "Weryfikacje",
+        "sub": "Tożsamość i numer konta bez ślepych uliczek",
+        "since": "od 23.03.2026",
+        "was": "Tylko metody automatyczne. Gdy zawodziły, w aplikacji nie było innej drogi, a drugą osobę dało się zweryfikować tylko z jej własnym kontem.",
+        "now": "mObywatel, weryfikacja przez pracownika Fundacji, która pojawia się po nieudanych próbach, i link do weryfikacji dla osób bez konta.",
+        "steps": [
+          [
+            "t01",
+            "Metody automatyczne"
+          ],
+          [
+            "t04",
+            "Nieudana próba"
+          ],
+          [
+            "t05",
+            "Pracownik na górze"
+          ],
+          [
+            "t07",
+            "Dokument dla pracownika"
+          ],
+          [
+            "t08",
+            "Tożsamość potwierdzona"
+          ]
+        ],
+        "decisions": [
+          [
+            "Pracownik po niepowodzeniach",
+            "Szybsze metody są na start. Po dwóch nieudanych próbach albo 15 minutach bez wyniku na górę wychodzi weryfikacja przez pracownika."
+          ],
+          [
+            "Zawsze wiadomo, czyje to konto",
+            "Gdy weryfikowane jest konto innej osoby, komunikat podaje imię i nazwisko właściciela. Forma „Twój” zostaje tylko przy własnym koncie."
+          ]
+        ],
+        "timeline": [
+          [
+            "23.03",
+            "Weryfikacja przez pracownika Fundacji"
+          ],
+          [
+            "15.04",
+            "mObywatel"
+          ],
+          [
+            "28.04",
+            "Magic link"
+          ],
+          [
+            "06.05",
+            "Obsługa podejrzanego odbiorcy środków"
+          ]
+        ],
+        "magic": {
+          "title": "Magic link",
+          "sub": "Weryfikacja bez zakładania konta",
+          "text": "Drugi rodzic albo osoba zgłaszana nie musi mieć konta. Pracownik wysyła link SMS-em, osoba potwierdza numer kodem i trafia do okrojonej aplikacji, w której są tylko ekrany weryfikacji.",
+          "points": [
+            [
+              "Bezpieczeństwo bez hasła",
+              "Jednorazowy kod z SMS-a. Przed jego podaniem widać tylko imię i zamaskowany numer, a link wygasa po 24 godzinach."
+            ],
+            [
+              "Każdy trafia tam, gdzie trzeba",
+              "Zalogowana osoba przechodzi prosto do metod weryfikacji, nowa najpierw potwierdza numer, a nieważny link mówi to wprost."
+            ],
+            [
+              "Szkolenie dla pracowników",
+              "Przewodnik i szkolenie z wysyłania linków dla działów, które z nich korzystają."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pelnomocnictwo",
+        "tag": "poa",
+        "title": "Pełnomocnictwo online",
+        "sub": "Podpis z linku w SMS-ie zamiast druku i zdjęcia",
+        "since": "od 27.07.2026",
+        "was": "Pełnomocnik drukował wzór, Mocodawca podpisywał, a pracownik Fundacji ręcznie sprawdzał zdjęcia dokumentów. W tym czasie zbiórka czekała.",
+        "now": "Mocodawca dostaje SMS z linkiem, czyta oświadczenie i podpisuje je weryfikacją tożsamości. Gdy obie strony są zweryfikowane, pełnomocnictwo akceptuje się samo.",
+        "steps": [
+          [
+            "p06",
+            "Zdalnie albo papierowo"
+          ],
+          [
+            "p07",
+            "Numer Mocodawcy"
+          ],
+          [
+            "m01",
+            "Prośba z SMS-a"
+          ],
+          [
+            "m05",
+            "Oświadczenie"
+          ],
+          [
+            "m07",
+            "Wybór Odbiorcy środków"
+          ],
+          [
+            "m08",
+            "Podpis weryfikacją"
+          ]
+        ],
+        "decisions": [
+          [
+            "Najpierw oświadczenie, potem podpis",
+            "Weryfikacja tożsamości po przeczytaniu treści działa jak podpis. Nie trzeba papieru ani zdjęcia dowodu."
+          ],
+          [
+            "Minimum danych z linku",
+            "SMS i pierwszy ekran pokazują tylko imię Pełnomocnika, a wejście wymaga kodu z SMS-a i 4 cyfr PESEL."
+          ],
+          [
+            "„Mam uwagi” zamiast odrzucenia",
+            "Mocodawca, który nie zgadza się z treścią, nie musi niczego odrzucać. Proces się wstrzymuje, a uwaga trafia do pracownika."
+          ],
+          [
+            "Mocodawca wybiera Odbiorcę środków",
+            "Wybór zapisuje się razem z oświadczeniem, w tym samym podpisie."
+          ]
+        ],
+        "timeline": [
+          [
+            "27.07",
+            "Pełnomocnictwo online na produkcji"
+          ],
+          [
+            "04.09",
+            "Szkolenie pracowników z wersji z wyborem Odbiorcy środków"
+          ],
+          [
+            "21.09",
+            "Nowe statusy w Panelu Admina"
+          ]
+        ],
+        "after": "Ścieżka papierowa została dla osób z telefonem bez internetu. Jej rozpoczęcie anuluje wysłany link, żeby nie powstały dwa pełnomocnictwa naraz.",
+        "quotes": [
+          "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da"
+        ]
+      }
+    ],
+    "learn": {
+      "label": "Wnioski",
+      "items": [
+        "Pierwsze doświadczenie decyduje o ocenie. Przy Codziennych Wydatkach był to pierwszy szybki zwrot, przy weryfikacji pierwsza nieudana próba, po której musi być jasna droga dalej.",
+        "Ludzie poznają zasady po błędach, więc każdy komunikat o odrzuceniu albo niepowodzeniu mówi, co można zrobić teraz.",
+        "Projekt nie kończy się na wdrożeniu. Najwięcej dały poprawki po rozmowach z Podopiecznymi i szkoleniu, które pomogło zrozumieć ich codzienność.",
+        "Cyfrowa ścieżka nie wyklucza osób starszych, ale papier zostaje dla tych, którzy go potrzebują."
+      ]
     }
   },
   "en": {
-    "lead": "In 2026 I designed three processes in the Moje Siepomaga app that used to need paper, phone calls or manual work at the Foundation. Siepomaga is one of the first NGOs in Poland to run them fully digitally.",
+    "lead": "Help from Siepomaga reaches people at the hardest moments of their lives, so it can't wait for paper, a call to the Foundation or a manual check. In 2026 I designed three processes in the Moje Siepomaga app that changed that.",
     "meta": [
       [
         "Client",
@@ -547,10 +803,6 @@
       [
         "Role",
         "UX designer in the product team"
-      ],
-      [
-        "Scope",
-        "3 processes in production"
       ]
     ],
     "drag_hint": "Grab a screen and throw it",
@@ -1056,6 +1308,266 @@
           "poa",
           "a power of attorney signed from a text message link, without paper"
         ]
+      ]
+    },
+    "nav_title": "Three projects in this case",
+    "team": {
+      "label": "Team research",
+      "text": "Research was run by the team's researchers, and I worked from their findings, reports and tickets. After launch they ran about 100 interviews with beneficiaries. Based on them we had a training session that helped us put ourselves in beneficiaries' shoes and understand their everyday life and how they use the app."
+    },
+    "ui": {
+      "was": "Before",
+      "now": "Now",
+      "screens": "Key screens",
+      "decisions": "Design decisions",
+      "results": "Impact",
+      "shipped": "In production",
+      "after": "After launch",
+      "quotes": "From interviews",
+      "findings": "Research findings"
+    },
+    "chapters": [
+      {
+        "id": "codzienne-wydatki",
+        "tag": "pcw",
+        "title": "Everyday Expenses",
+        "sub": "Money back for receipts instead of a fixed payment",
+        "since": "since 12.10.2026",
+        "was": "A fixed payment of 2900 PLN a month with no documents. The programme had to close, and every participant had to apply again.",
+        "now": "Everyday expenses reimbursed from receipts, up to 5000 PLN a month for 12 months. Application and settlement happen in the app.",
+        "steps": [
+          [
+            "02",
+            "Dashboard card"
+          ],
+          [
+            "07",
+            "AI consent"
+          ],
+          [
+            "14",
+            "Limit in view"
+          ],
+          [
+            "15",
+            "One document"
+          ],
+          [
+            "17",
+            "Settle another"
+          ]
+        ],
+        "decisions": [
+          [
+            "Limit in view",
+            "In testing, the new option got lost next to refunds. So the settlement type is chosen on the first screen, with the remaining limit next to it."
+          ],
+          [
+            "One document at a time",
+            "The settlement team reviews each cost separately, so one upload is one document and the beneficiary enters the amount."
+          ],
+          [
+            "AI only with consent",
+            "Consent is voluntary and never blocks sending. A nudge explaining the benefits brought about 65% more consents in a week."
+          ],
+          [
+            "A short application",
+            "Three facts about the household instead of a survey. 6 out of 7 people rated ease 7/7."
+          ]
+        ],
+        "stats": [
+          [
+            "4277",
+            "",
+            "applications accepted since 29.10"
+          ],
+          [
+            "67",
+            "%",
+            "of accepted families already settle expenses"
+          ],
+          [
+            "7.65",
+            "m PLN",
+            "in expenses settled"
+          ],
+          [
+            "92",
+            "%",
+            "of applications with AI consent"
+          ]
+        ],
+        "after": "Interviews showed people didn't know a receipt was enough, and that the balance “disappears” as soon as a document is sent. The answer: a “Settle another expense” loop, sending a document straight from another app and a limit usage bar.",
+        "quotes": [
+          "Everything is so fast, I'm in shock",
+          "I thought the old programme was better because there were no receipts. After a few days I think the new one is better",
+          "When the money started coming in, it was a weight off my mind",
+          "I don't know if it could be simpler, I've never seen anything simpler at any foundation"
+        ],
+        "findings": [
+          "The key moment is the first reimbursement. Worries about the new programme turned into relief when money arrived the same or the next day.",
+          "After a month, settling becomes a habit: a few minutes at a time, up to half an hour a week, often on the go.",
+          "AI consent was sometimes mistaken for the application itself. Of 844 people who didn't give it, two thirds changed their mind later.",
+          "Beneficiaries learn the limits of the rules through rejections, so a rejection has to say what to fix. Next needs: room to describe an expense and more than one file."
+        ]
+      },
+      {
+        "id": "weryfikacje",
+        "tag": "wer",
+        "title": "Verification",
+        "sub": "Identity and bank account without dead ends",
+        "since": "since 23.03.2026",
+        "was": "Only automatic methods. When they failed there was no other way in the app, and a second person could only be verified with their own account.",
+        "now": "mObywatel, verification by a Foundation employee that appears after failed attempts, and a verification link for people without an account.",
+        "steps": [
+          [
+            "t01",
+            "Automatic methods"
+          ],
+          [
+            "t04",
+            "Failed attempt"
+          ],
+          [
+            "t05",
+            "Employee on top"
+          ],
+          [
+            "t07",
+            "Document for an employee"
+          ],
+          [
+            "t08",
+            "Identity confirmed"
+          ]
+        ],
+        "decisions": [
+          [
+            "An employee after failures",
+            "Faster methods come first. After two failed attempts or 15 minutes without a result, verification by an employee moves to the top."
+          ],
+          [
+            "Always clear whose account it is",
+            "When someone else’s account is being verified, the message names the owner. “Your” is used only for your own account."
+          ]
+        ],
+        "timeline": [
+          [
+            "23.03",
+            "Verification by a Foundation employee"
+          ],
+          [
+            "15.04",
+            "mObywatel"
+          ],
+          [
+            "28.04",
+            "Magic link"
+          ],
+          [
+            "06.05",
+            "Handling a suspicious recipient of funds"
+          ]
+        ],
+        "magic": {
+          "title": "Magic link",
+          "sub": "Verification without creating an account",
+          "text": "A second parent or the person being registered doesn't need an account. An employee sends a link by text, the person confirms their number with a code and lands in a trimmed-down app with only the verification screens.",
+          "points": [
+            [
+              "Secure without a password",
+              "A one-time code by text. Before entering it you only see a first name and a masked number, and the link expires after 24 hours."
+            ],
+            [
+              "Everyone lands in the right place",
+              "A signed-in person goes straight to verification methods, a new one confirms their number first, and an expired link says so plainly."
+            ],
+            [
+              "Training for employees",
+              "A guide and training on sending links for the teams that use them."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pelnomocnictwo",
+        "tag": "poa",
+        "title": "Online power of attorney",
+        "sub": "Signed from a text message link instead of printing and photos",
+        "since": "since 27.07.2026",
+        "was": "The proxy printed a form, the grantor signed it, and a Foundation employee checked document photos by hand. Meanwhile the fundraiser waited.",
+        "now": "The grantor gets a text with a link, reads the statement and signs it by verifying their identity. Once both sides are verified, the power of attorney is accepted automatically.",
+        "steps": [
+          [
+            "p06",
+            "Remote or on paper"
+          ],
+          [
+            "p07",
+            "Grantor's number"
+          ],
+          [
+            "m01",
+            "Request from a text"
+          ],
+          [
+            "m05",
+            "Statement"
+          ],
+          [
+            "m07",
+            "Choosing the recipient of funds"
+          ],
+          [
+            "m08",
+            "Sign by verifying"
+          ]
+        ],
+        "decisions": [
+          [
+            "Statement first, then signature",
+            "Verifying identity after reading the text works as a signature. No paper and no photo of an ID needed."
+          ],
+          [
+            "Minimum data from the link",
+            "The text and the first screen show only the proxy's first name, and getting in requires a code and 4 digits of the PESEL number."
+          ],
+          [
+            "“I have comments” instead of rejecting",
+            "A grantor who disagrees with the text doesn’t have to reject anything. The process pauses and the comment goes to an employee."
+          ],
+          [
+            "The grantor chooses the recipient of funds",
+            "The choice is saved together with the statement, in the same signature."
+          ]
+        ],
+        "timeline": [
+          [
+            "27.07",
+            "Online power of attorney in production"
+          ],
+          [
+            "04.09",
+            "Employee training on the version with recipient choice"
+          ],
+          [
+            "21.09",
+            "New statuses in the Admin Panel"
+          ]
+        ],
+        "after": "The paper path stays for people whose phone has no internet. Starting it cancels the link already sent, so two powers of attorney can’t exist at once.",
+        "quotes": [
+          "If old people like us managed it, anyone can"
+        ]
+      }
+    ],
+    "learn": {
+      "label": "What I learned",
+      "items": [
+        "The first experience shapes the whole opinion. For Everyday Expenses it was the first quick reimbursement, for verification the first failed attempt, which needs a clear way forward.",
+        "People learn the rules through mistakes, so every rejection or failure message says what you can do now.",
+        "A project doesn't end at launch. The biggest gains came from fixes after interviews with beneficiaries and a training session that helped us understand their everyday life.",
+        "A digital path doesn't exclude older people, but paper stays for those who need it."
       ]
     }
   }

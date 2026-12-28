@@ -8,6 +8,7 @@ import { home, brand, intro, about } from './templates/home.mjs';
 import { SITE } from './templates/layout.mjs';
 import { work, clients } from './templates/work.mjs';
 import { casePage } from './templates/case.mjs';
+import { siepPage } from './templates/siep-page.mjs';
 import { brandPage } from './templates/brand-page.mjs';
 import { saipPage } from './templates/saip-page.mjs';
 import { ilmiPage } from './templates/ilmi-page.mjs';
@@ -99,7 +100,7 @@ try {
           lang, dict, path: base + p.slug + '/', altPath: altBase + p.slug + '/', contact: site.contact, noindex: v.noindex, page: 'case',
           title: `${p.title[lang]}, Aleksandra Stachowicz`, description: caseMeta[p.slug]?.[lang] || c[lang].lead || p.title[lang],
           jsonld: [ld({ '@type': 'CreativeWork', name: p.title[lang], headline: p.title[lang], description: caseMeta[p.slug]?.[lang] || c[lang].lead || p.title[lang], url: SITE + base + p.slug + '/', inLanguage: lang, author: { '@type': 'Person', '@id': SITE + '/#person', name: 'Aleksandra Stachowicz', url: SITE + '/' }, keywords: (p.tags?.[lang] || p.tags || []).join?.(', '), ...(/^\d{4}$/.test(String(p.year)) ? { dateCreated: String(p.year) } : {}) })],
-          body: isGsd ? gsdPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isIlmi ? ilmiPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isSaip ? saipPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isBrand ? brandPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isZach ? zachPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isGfx ? graphicsPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : casePage({ lang, project: p, c, next, nextHref: base + next.slug + '/' }),
+          body: p.slug === 'siepomaga' ? siepPage({ lang, project: p, c, next, nextHref: base + next.slug + '/' }) : isGsd ? gsdPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isIlmi ? ilmiPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isSaip ? saipPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isBrand ? brandPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isZach ? zachPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : isGfx ? graphicsPage({ lang, project: p, next, nextHref: base + next.slug + '/' }) : casePage({ lang, project: p, c, next, nextHref: base + next.slug + '/' }),
         });
         write(base.slice(1) + p.slug + '/index.html', html);
         if (!v.noindex && lang === 'pl') sitemap.push([base + p.slug + '/', altBase + p.slug + '/']);

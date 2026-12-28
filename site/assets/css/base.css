@@ -100,3 +100,6 @@ button.pill{font:inherit;font-weight:500;background:transparent;color:inherit;cu
 
 /* phones: solid header so text never runs under the logo */
 @media (max-width:720px){.site-header{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}}
+/* the reset on button.pill must not wipe the accent fill */
+button.pill--accent{background:var(--accent-bg);color:var(--accent-fg);border-color:transparent}
+button.pill--accent:hover{filter:brightness(1.08)}
