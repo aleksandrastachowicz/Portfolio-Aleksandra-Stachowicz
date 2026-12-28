@@ -39,14 +39,11 @@ export function casePage({ lang, project, c, next, nextHref }) {
     <p class="cs-hint">${esc(L.research.quotes_hint)}</p>`);
 
   const flow = sec(L.flow.label, `<h3 class="cs-h3" data-reveal>${esc(L.flow.title)}</h3>
-    <div class="cs-flow" data-flowmap>
-      <svg class="cs-flow-lines" aria-hidden="true"></svg>
-      ${L.flow.rows.map((r) => `
-      <div class="cs-flow-row">
-        <p class="cs-flow-name">${tg(r.tag)} ${esc(r.name)}</p>
-        <ol>${r.steps.map(([n, label], i) => `<li class="cs-node"><span class="cs-node-phone"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span><span class="cs-node-label">${esc(label)}</span></li>`).join('')}</ol>
-      </div>`).join('')}
-    </div>`, 'cs-wide');
+    ${L.flow.rows.map((r) => `
+    <div class="cs-steps">
+      <p class="cs-steps-name">${tg(r.tag)} ${esc(r.name)}</p>
+      <ol class="n${r.steps.length}">${r.steps.map(([n, label]) => `<li><span class="cs-steps-phone"><img src="${img(n)}" alt="" loading="lazy" decoding="async"></span><span class="cs-steps-label">${esc(label)}</span></li>`).join('')}</ol>
+    </div>`).join('')}`, 'cs-wide');
 
   const D = L.demo;
   const demo = D ? sec(D.label, `<h3 class="cs-h3" data-reveal>${esc(D.title)}</h3>

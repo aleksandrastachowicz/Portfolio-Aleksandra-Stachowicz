@@ -1023,3 +1023,17 @@
 .cs-ba dt .cs-tag{white-space:normal}
 .cs-quote-tag{display:block;margin-top:12px;font-size:1rem}
 .cs-note{margin:16px 0 0;padding:0;border:0;border-radius:0;font-size:.8125rem;line-height:1.5}
+
+/* flow: every screen of a process visible at once, one row per process */
+.cs-steps{margin-top:clamp(32px,4vw,56px);padding-top:clamp(24px,3vw,40px);border-top:1px solid var(--line)}
+.cs-steps-name{margin:0 0 24px;font-size:1.125rem;font-weight:600}
+.cs-steps-name .cs-tag{margin-right:8px;vertical-align:2px}
+.cs-steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.cs-steps li{display:grid;gap:12px;align-content:start}
+.cs-steps-phone{display:block;aspect-ratio:390/843;border:4px solid #0F0F0F;border-radius:22px;overflow:hidden;background:#0F0F0F;box-shadow:0 18px 40px -24px rgba(0,0,0,.6);transition:transform .3s var(--ease-out,ease-out)}
+.cs-steps-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.cs-steps li:hover .cs-steps-phone{transform:translateY(-4px)}
+.cs-steps-label{font-size:.9375rem;line-height:1.35}
+@media (max-width:900px){.cs-steps ol{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.cs-steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.cs-steps-phone{transition:none}}

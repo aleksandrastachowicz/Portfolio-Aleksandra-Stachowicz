@@ -88,8 +88,17 @@
       "title": "Jak to się rozwijało",
       "rows": [
         {
+          "tag": "pcw",
           "name": "Zwrot za paragony",
           "steps": [
+            [
+              "02",
+              "Karta na pulpicie"
+            ],
+            [
+              "07",
+              "Zgoda na AI"
+            ],
             [
               "14",
               "Limit na widoku"
@@ -102,12 +111,16 @@
               "17",
               "Rozlicz kolejny"
             ]
-          ],
-          "tag": "pcw"
+          ]
         },
         {
+          "tag": "wer",
           "name": "Nikt nie zostaje bez wyjścia",
           "steps": [
+            [
+              "t01",
+              "Metody automatyczne"
+            ],
             [
               "t04",
               "Nieudana próba"
@@ -115,12 +128,20 @@
             [
               "t05",
               "Pracownik na górze"
+            ],
+            [
+              "t07",
+              "Dokument dla pracownika"
+            ],
+            [
+              "t08",
+              "Tożsamość potwierdzona"
             ]
-          ],
-          "tag": "wer"
+          ]
         },
         {
-          "name": "Strona pełnomocnika: prośba bez papieru",
+          "tag": "poa",
+          "name": "Od prośby pełnomocnika do podpisu Mocodawcy",
           "steps": [
             [
               "p06",
@@ -130,16 +151,6 @@
               "p07",
               "Numer Mocodawcy"
             ],
-            [
-              "p15",
-              "Status na pulpicie"
-            ]
-          ],
-          "tag": "poa"
-        },
-        {
-          "name": "Strona Mocodawcy: podpis z linku, bez konta",
-          "steps": [
             [
               "m01",
               "Prośba z SMS-a"
@@ -156,8 +167,7 @@
               "m08",
               "Podpis weryfikacją"
             ]
-          ],
-          "tag": "poa"
+          ]
         }
       ]
     },
@@ -604,8 +614,17 @@
       "title": "How it evolved",
       "rows": [
         {
+          "tag": "pcw",
           "name": "Money back for receipts",
           "steps": [
+            [
+              "02",
+              "Dashboard card"
+            ],
+            [
+              "07",
+              "AI consent"
+            ],
             [
               "14",
               "Limit in view"
@@ -618,12 +637,16 @@
               "17",
               "Settle another"
             ]
-          ],
-          "tag": "pcw"
+          ]
         },
         {
+          "tag": "wer",
           "name": "Nobody is left stuck",
           "steps": [
+            [
+              "t01",
+              "Automatic methods"
+            ],
             [
               "t04",
               "Failed attempt"
@@ -631,12 +654,20 @@
             [
               "t05",
               "Employee on top"
+            ],
+            [
+              "t07",
+              "Document for an employee"
+            ],
+            [
+              "t08",
+              "Identity confirmed"
             ]
-          ],
-          "tag": "wer"
+          ]
         },
         {
-          "name": "The proxy's side: a request without paper",
+          "tag": "poa",
+          "name": "From the proxy's request to the grantor's signature",
           "steps": [
             [
               "p06",
@@ -646,16 +677,6 @@
               "p07",
               "Grantor's number"
             ],
-            [
-              "p15",
-              "Status on the dashboard"
-            ]
-          ],
-          "tag": "poa"
-        },
-        {
-          "name": "The grantor's side: signed from a link, no account",
-          "steps": [
             [
               "m01",
               "Request from a text"
@@ -672,8 +693,7 @@
               "m08",
               "Sign by verifying"
             ]
-          ],
-          "tag": "poa"
+          ]
         }
       ]
     },
