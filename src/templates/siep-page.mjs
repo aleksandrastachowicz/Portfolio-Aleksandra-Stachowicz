@@ -65,7 +65,18 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   };
 
   const chapter = (ch) => {
-    const extra = ch.tag === 'wer' ? sub(Mg.title, messages()) : '';
+    const part = (pt) => `
+    <div class="sx-part">
+      <h3 class="sx-part-h">${esc(pt.title)}</h3>
+      <p class="cs-text">${esc(pt.text)}</p>
+      ${pt.role ? `<p class="sx-role">${esc(pt.role)}</p>` : ''}
+      ${pt.process ? sub(U.process, `<ol class="sx-proc">${pt.process.map(([w, x]) => `<li><b>${esc(w)}</b><span>${esc(x)}</span></li>`).join('')}</ol>`) : ''}
+      ${pt.flows ? sub(U.flows, `<div class="sx-flows">${pt.flows.map(([who, st]) => `<div><h4>${esc(who)}</h4><ol>${st.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></div>`).join('')}</div>`) : ''}
+      ${sub(U.screens, steps(pt))}
+      ${sub(U.decisions, decisions(pt))}
+      ${pt.messages ? sub(Mg.title, messages()) : ''}
+    </div>`;
+    const extra = ch.parts ? ch.parts.map(part).join('') : '';
     return `
   <section class="sp-ch t-${ch.tag}" id="${ch.id}" aria-labelledby="${ch.id}-h">
     <header class="sp-ch-head">
@@ -78,8 +89,8 @@ export function siepPage({ lang, project, c, next, nextHref }) {
       <div class="sp-ba-was"><h3>${esc(U.was)}</h3><p>${esc(ch.was)}</p></div>
       <div class="sp-ba-now"><h3>${esc(U.now)}</h3><p>${esc(ch.now)}</p></div>
     </div>
-    ${sub(U.screens, steps(ch))}
-    ${sub(U.decisions, decisions(ch))}
+    ${ch.steps ? sub(U.screens, steps(ch)) : ''}
+    ${ch.decisions ? sub(U.decisions, decisions(ch)) : ''}
     ${extra}
     ${ch.stats ? sub(U.results, stats(ch)) : ''}
     ${ch.timeline ? sub(U.shipped, timeline(ch)) : ''}
