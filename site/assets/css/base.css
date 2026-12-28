@@ -153,3 +153,23 @@ button.pill--accent:hover{filter:brightness(1.08)}
 .ct-h{font-size:clamp(2.5rem,4.4vw,4.75rem);overflow-wrap:break-word;min-width:0;max-width:none}
 .ct-side{min-width:0}
 .ct-mail{font-size:clamp(1.0625rem,1.45vw,1.25rem);overflow-wrap:normal}
+/* contact, calmer: the page's own surface, pink only as accents */
+.ct{background:var(--surface);color:var(--text);box-shadow:inset 0 0 0 1px var(--line)}
+.ct-h .pk,.ct-h{color:var(--text)}
+.ct-lead{color:var(--muted);font-weight:400}
+.ct-direct p{color:var(--muted);font-weight:500}
+.ct-mail{text-decoration-color:#F60D78}
+.ct-btn{box-shadow:inset 0 0 0 1.5px var(--line-strong,rgba(127,127,127,.45))}
+.ct-btn:hover{background:#F60D78;color:#0F0F0F;box-shadow:none}
+.ct-btn:focus-visible{outline-color:#F60D78}
+.ct-form{background:transparent;color:var(--text);box-shadow:none;padding:0}
+.ct-chip span,.ct-chip.c0 span,.ct-chip.c1 span,.ct-chip.c2 span,.ct-chip.c3 span,.ct-chip.c4 span,.ct-chip.c5 span{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1.5px var(--line-strong,rgba(127,127,127,.45));transform:none;font-weight:600}
+.ct-chip:hover span{box-shadow:inset 0 0 0 1.5px #F60D78;transform:translateY(-2px)}
+.ct-chip input:checked+span{background:#F60D78;color:#0F0F0F;box-shadow:none;transform:none}
+.ct-chip input:focus-visible+span{box-shadow:0 0 0 3px var(--surface),0 0 0 5px #F60D78}
+.ct-form .cf-field{color:var(--text)}
+.ct-form .cf-field input,.ct-form .cf-field textarea{background:var(--bg);color:var(--text);border-color:var(--line-strong,rgba(127,127,127,.45))}
+.ct-form .cf-field textarea::placeholder{color:var(--muted)}
+.ct-send{background:#F60D78;color:#0F0F0F}
+.ct-send:hover{background:#FF3D95}
+.ct-form .cf-status{color:var(--muted)}.ct-form .cf-status[data-kind="ok"]{color:var(--text)}.ct-form .cf-status[data-kind="err"]{color:var(--accent-text)}

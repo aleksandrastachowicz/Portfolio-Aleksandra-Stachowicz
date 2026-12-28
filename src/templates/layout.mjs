@@ -76,7 +76,6 @@ ${body}
         <a class="ct-mail" href="mailto:${esc(contact.email)}">${esc(contact.email).replace('@', '<wbr>@')}</a>
         <div class="ct-btns">
           <button class="ct-btn" type="button" data-copy="${esc(contact.email)}" data-copied="${T('footer.copied')}">${T('footer.copy')}</button>
-          <a class="ct-btn" href="${esc(contact.linkedin)}" rel="me noopener" target="_blank">${T('footer.linkedin')} ↗</a>
         </div>
       </div>
     </div>
