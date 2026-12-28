@@ -4,7 +4,7 @@
       "first": "Aleksandra",
       "last": "Stachowicz",
       "role": "UX & Visual Designer",
-      "lead": "Projektuję produkty, którym ludzie ufają — od researchu i złożonych procesów po interfejsy i identyfikację wizualną.",
+      "lead": "UX designerka z 5-letnim doświadczeniem w projektowaniu i badaniu produktów cyfrowych.",
       "cta_work": "Zobacz projekty",
       "cta_contact": "Napisz do mnie"
     },
@@ -28,7 +28,7 @@
         },
         "applications": {
           "title": "Zastosowania",
-          "body": "Wizytówki, plakaty, merch i ilustracje — świrki, które nadają marce charakter."
+          "body": "Wizytówki, plakaty, merch i ilustracje: świrki, które nadają marce charakter."
         }
       },
       "cta": "Zobacz cały projekt marki"
@@ -74,6 +74,27 @@
       ],
       "photo_alt": "Aleksandra Stachowicz",
       "p2_alt": "Projektuję funkcje end-to-end, od pierwszych badań po wdrożenie na produkcję. Projektowanie opieram na badaniach: wywiadach, testach użyteczności i audytach UX, które prowadziłam dla klientów z Polski i regionu MENA. Poza UX tworzę identyfikacje wizualne, grafiki i ilustracje."
+    },
+    "index": {
+      "label": "Projekty",
+      "since": "od"
+    },
+    "ux": {
+      "title": "Projekty UX z bliska",
+      "lead": "Od badań i map procesów po gotowe ekrany."
+    },
+    "art": {
+      "title": "Grafika",
+      "lead": "Kolaże, rysunki i grafiki AI, które robię po godzinach.",
+      "rail": "Prace graficzne, przewiń w bok",
+      "brand": "Marka AS",
+      "collage": "Kolaż",
+      "drawing": "Rysunek",
+      "ai": "Grafika AI"
+    },
+    "about_home": {
+      "title": "Najpierw badania, potem ekrany",
+      "more": "Więcej o mnie"
     }
   },
   "en": {
@@ -81,7 +102,7 @@
       "first": "Aleksandra",
       "last": "Stachowicz",
       "role": "UX & Visual Designer",
-      "lead": "I design products people trust — from research and complex processes to interfaces and visual identity.",
+      "lead": "UX designer with 5 years of experience designing and researching digital products.",
       "cta_work": "See the work",
       "cta_contact": "Email me"
     },
@@ -105,7 +126,7 @@
         },
         "applications": {
           "title": "Applications",
-          "body": "Business cards, posters, merch and illustrations — the quirky characters that give the brand its personality."
+          "body": "Business cards, posters, merch and illustrations: the quirky characters that give the brand its personality."
         }
       },
       "cta": "See the full brand project"
@@ -151,6 +172,27 @@
       ],
       "photo_alt": "Aleksandra Stachowicz",
       "p2_alt": "I design features end to end, from the first research to release. My work is grounded in research: interviews, usability tests and UX audits I’ve run for clients in Poland and the MENA region. Beyond UX, I create visual identities, graphics and illustrations."
+    },
+    "index": {
+      "label": "Projects",
+      "since": "since"
+    },
+    "ux": {
+      "title": "UX projects up close",
+      "lead": "From research and process maps to finished screens."
+    },
+    "art": {
+      "title": "Graphics",
+      "lead": "Collages, drawings and AI art I make after hours.",
+      "rail": "Graphic work, scroll sideways",
+      "brand": "AS brand",
+      "collage": "Collage",
+      "drawing": "Drawing",
+      "ai": "AI art"
+    },
+    "about_home": {
+      "title": "Research first, then screens",
+      "more": "More about me"
     }
   }
 }

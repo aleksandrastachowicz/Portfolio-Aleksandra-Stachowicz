@@ -975,3 +975,47 @@
 .gd-bars li:focus-visible{outline:3px solid #147169;outline-offset:3px;border-radius:8px}
 @media (prefers-reduced-motion:reduce){.zl-scroll,.zl-click{animation:none}}
 @media (max-width:420px){.cs-stats{grid-template-columns:1fr}.cs-stats div{padding:20px}.bt-in{flex:1 1 100%;min-width:0}.zach .zroad-l{grid-template-columns:1fr}}
+
+/* ===== Hallmark redesign (restyle depth): quiet the case pages ===== */
+/* waive 48: legacy case.css keeps project colours as literals; the restyle moves the shared system to tokens only */
+.cs-kicker{display:flex;flex-wrap:wrap;gap:var(--space-2xs) var(--space-md);font-size:var(--text-sm);font-weight:500}
+.cs-word{display:none}
+.cs-hero{border-radius:var(--radius-card)}
+.cs-hero h1,.cs-title{font-weight:var(--display-weight);letter-spacing:var(--tracking-display)}
+/* next project: a calm card, the project name set large instead of a word cut by the edge */
+.case-next{height:auto;min-height:0;padding:var(--space-xl);display:grid;gap:var(--space-xs);border-radius:var(--radius-card)}
+.case-next-word{display:none}
+.case-next-label{position:static;display:grid;gap:var(--space-xs);padding:0;background:none;border-radius:0;color:inherit;font-size:var(--text-sm)}
+.case-next-label b{font:var(--display-weight) var(--text-section)/1.05 var(--font-display);letter-spacing:var(--tracking-display)}
+.case-next-label b::before{content:none}
+.case-next:hover .case-next-label b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
+/* Grafika: section words stay as headings, no scroll slide */
+.gx-word{font-weight:var(--display-weight);font-size:var(--text-display);letter-spacing:var(--tracking-display);transform:none!important;will-change:auto}
+/* no glow, no neon flicker, no gradient text: the clouds are white outlines, as on her poster */
+.neon svg,.zl-sketch,.zs img:hover{filter:none!important}
+.neon .tube{fill:var(--white);stroke:var(--white)}
+.zl.final .zc svg,.zh-cloud.flick svg{animation:none!important}
+.ze b,.zn span{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--white)}
+.zmap-m{background:none}
+.zl-scroll{animation:none}
+/* flat project fields instead of colour washes */
+.bh.cs-hero{background:var(--night);box-shadow:none}
+.sp-hero.cs-hero{background:var(--thistle)}
+.il-hero.cs-hero{background:var(--ink-violet)}
+.il-stack{background:var(--thistle)}
+.gd-hero.cs-hero{background:#1F8C83}
+.gd-imp-v{background:#E6F4F2}
+.gd-float img{animation:none}
+.st2-line i{background:var(--rose-red)}
+.gd-bars i{background:var(--gt)}
+/* no hand-drawn browser windows around real screenshots */
+.sp-br .bar{display:none}
+.sp-br{border-radius:var(--radius-control);overflow:hidden}
+.gx-hero{min-height:0!important;padding-bottom:var(--space-2xl)!important}
+/* contrast fixes found by the audit */
+.vm-ml span,.il-row p span,.pc-reset{color:#CA005C}
+.gd-hero.cs-hero{background:#17736C}
+.ze b,.zn span{color:var(--color-accent-text)}
+.case-next[style*="#1C0B2B"]{color:var(--white)}
+/* labels in sentence case, untracked (Floor 9); product replicas (vm-chip, pc-chip) keep the real app's look */
+.zroad-c b,.zmap figcaption,.zmap-c b,.zmap-m,.bl-lock figcaption{text-transform:none;letter-spacing:0;font-weight:var(--display-weight)}

@@ -1,6 +1,25 @@
-// Tiles: pointer pill, parallax, and a świrek that peeks out and watches the pointer.
+// Home: the index preview follows the row in focus; the świrek peeks out of a tile and looks at you.
 (function () {
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Header gets a hairline once the page scrolls.
+  var header = document.querySelector('.site-header');
+  if (header) {
+    var onScroll = function () { header.classList.toggle('scrolled', scrollY > 8); };
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+
+  // Index: hover or focus a row, its project shows in the preview.
+  var rows = document.querySelectorAll('.idx-row');
+  var pvs = document.querySelectorAll('[data-pv]');
+  function show(slug) {
+    pvs.forEach(function (p) { p.classList.toggle('on', p.dataset.pv === slug); });
+    rows.forEach(function (r) { r.classList.toggle('on', r.dataset.for === slug); });
+  }
+  rows.forEach(function (r) {
+    r.addEventListener('pointerenter', function () { show(r.dataset.for); });
+    r.addEventListener('focus', function () { show(r.dataset.for); });
+  });
+
+  // Świrki: loaded when near the screen.
   var cache = {};
   function loadSwirl(el) {
     var id = el.dataset.swirl;
@@ -8,42 +27,25 @@
     cache[id] = cache[id] || fetch('/assets/swirki/' + id + '.svg').then(function (r) { return r.text(); });
     cache[id].then(function (svg) { el.innerHTML = svg; });
   }
-  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) { loadSwirl(e.target); io.unobserve(e.target); } });
-  }, { rootMargin: '300px' }) : null;
-  document.querySelectorAll('.peek').forEach(function (p) { io ? io.observe(p) : loadSwirl(p); });
-  if (matchMedia('(hover: none)').matches) return;
+  var peeks = document.querySelectorAll('.peek');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { loadSwirl(e.target); io.unobserve(e.target); } });
+    }, { rootMargin: '300px' });
+    peeks.forEach(function (p) { io.observe(p); });
+  } else peeks.forEach(loadSwirl);
+
+  // Its eyes follow the pointer inside the tile (a small character moment, nothing moves on touch).
+  if (matchMedia('(hover: none)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   document.querySelectorAll('[data-tile]').forEach(function (tile) {
-    var media = tile.querySelector('.tile-media');
-    var cta = tile.querySelector('.tile-cta');
     var peek = tile.querySelector('.peek');
-    media.addEventListener('pointermove', function (e) {
-      var r = media.getBoundingClientRect();
-      var x = e.clientX - r.left, y = e.clientY - r.top;
-      cta.style.transform = 'translate(' + (x - cta.offsetWidth / 2) + 'px,' + (y - cta.offsetHeight / 2) + 'px)';
-      if (reduce) return;
-      media.style.setProperty('--px', ((x / r.width) - 0.5).toFixed(3));
-      media.style.setProperty('--py', ((y / r.height) - 0.5).toFixed(3));
+    if (!peek) return;
+    tile.addEventListener('pointermove', function (e) {
       var pr = peek.getBoundingClientRect();
       var dx = e.clientX - (pr.left + pr.width / 2), dy = e.clientY - (pr.top + pr.height * 0.35);
       var d = Math.hypot(dx, dy) || 1;
       peek.style.setProperty('--ex', (dx / d * 5).toFixed(1) + 'px');
       peek.style.setProperty('--ey', (dy / d * 5).toFixed(1) + 'px');
     });
-    media.addEventListener('pointerleave', function () {
-      media.style.setProperty('--px', 0); media.style.setProperty('--py', 0);
-    });
   });
-})();
-// Long words shrink to fit their tile instead of being cut off.
-(function () {
-  function fit() {
-    document.querySelectorAll('.tile-word[data-fit]').forEach(function (w) {
-      w.style.fontSize = '';
-      var room = w.parentElement.clientWidth * 0.97, need = w.scrollWidth;
-      if (need > room) w.style.fontSize = (parseFloat(getComputedStyle(w).fontSize) * room / need) + 'px';
-    });
-  }
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit);
-  addEventListener('resize', fit);
 })();

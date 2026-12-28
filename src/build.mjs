@@ -4,9 +4,9 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { assertSameKeys } from './i18n.mjs';
 import { layout } from './templates/layout.mjs';
-import { home, brand, intro, about } from './templates/home.mjs';
+import { home, work, art, brand, aboutHome, intro, about } from './templates/home.mjs';
 import { SITE } from './templates/layout.mjs';
-import { work, clients } from './templates/work.mjs';
+import { clients } from './templates/work.mjs';
 import { casePage } from './templates/case.mjs';
 import { brandPage } from './templates/brand-page.mjs';
 import { saipPage } from './templates/saip-page.mjs';
@@ -67,7 +67,7 @@ try {
         lang, dict, path, altPath, contact: site.contact, noindex: v.noindex,
         title: site[lang].meta.title, description: site[lang].meta.description,
         jsonld: [ld({ '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'Aleksandra Stachowicz', inLanguage: lang, publisher: { '@id': SITE + '/#person' } }), ld(person(lang))],
-        body: intro({ frames }) + home({ lang, dict }) + work({ lang, dict, projects: v.projects, variant: v.id }) + clients({ lang, dict, variant: v.id }) + brand({ lang, dict }),
+        body: intro({ frames }) + home({ lang, dict, projects: v.projects, variant: v.id }) + work({ lang, dict, projects: v.projects, variant: v.id }) + art({ lang, dict, projects: v.projects, variant: v.id }) + brand({ lang, dict, projects: v.projects, variant: v.id }) + clients({ lang, dict, variant: v.id }) + aboutHome({ lang, dict }),
       });
       write(path.slice(1) + 'index.html', html);
       if (!v.noindex) sitemap.push([path, altPath]);
@@ -77,7 +77,7 @@ try {
         lang, dict, path: path + aboutSlug, altPath: altPath + altAboutSlug, contact: site.contact, noindex: v.noindex, page: 'about',
         title: `${dict.nav.about} · Aleksandra Stachowicz`, description: site[lang].meta.description,
         jsonld: [ld({ '@type': 'ProfilePage', url: SITE + path + aboutSlug, inLanguage: lang, mainEntity: person(lang) })],
-        body: '<div class="about-page">' + about({ lang, dict, variant: v.id }) + clients({ lang, dict, variant: v.id }) + '</div>' + brand({ lang, dict }),
+        body: '<div class="about-page">' + about({ lang, dict, variant: v.id }) + clients({ lang, dict, variant: v.id }) + '</div>',
       }));
       if (!v.noindex) sitemap.push([path + aboutSlug, altPath + altAboutSlug]);
     }

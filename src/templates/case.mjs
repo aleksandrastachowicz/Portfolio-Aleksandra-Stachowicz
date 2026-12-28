@@ -10,7 +10,7 @@ export function casePage({ lang, project, c, next, nextHref }) {
   const hero = `
   <header class="cs-hero" data-throw-area data-scatter>
     <div class="cs-hero-text">
-      <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
+      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
     <span class="cs-word" aria-hidden="true"${project.fit ? ' data-fit' : ''}>${esc(project.word[lang])}</span>

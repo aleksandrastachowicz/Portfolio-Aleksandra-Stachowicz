@@ -67,7 +67,7 @@ export function gsdPage({ lang, project, next, nextHref }) {
   const hero = `
   <header class="cs-hero gd-hero">
     <div class="cs-hero-text">
-      <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
+      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
     <div class="gd-float" aria-hidden="true">${img('t-main0', 'g1')}${img('t-main1', 'g2')}${img('t-congrats', 'g3')}${img('t-check', 'g4')}</div>

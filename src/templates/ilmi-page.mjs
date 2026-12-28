@@ -73,7 +73,7 @@ export function ilmiPage({ lang, project, next, nextHref }) {
   const hero = `
   <header class="cs-hero il-hero">
     <div class="cs-hero-text">
-      <p class="cs-kicker">${esc(project.client[lang])} · ${esc(project.year)}</p>
+      <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
     <div class="il-fan" aria-hidden="true">${ph('guest-2_170649', 'f1')}${ph('login-2_153886', 'f2')}${ph('login-2_155425', 'f3')}</div>
