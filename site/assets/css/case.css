@@ -1229,3 +1229,4 @@
 .sx-q,.sx-quotes.n1 .sx-q{padding:40px 26px 24px}
 .sx-q-mark,.sx-quotes.n1 .sx-q-mark{font-size:3rem;left:24px;top:-.42em;color:#CA005C;opacity:.85}
 .sx-q p,.sx-quotes.n1 .sx-q p{font-weight:700}
+.sx-q figcaption .cs-tag{margin-right:6px;background:rgba(255,255,255,.6)}.sx-q figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:6px}

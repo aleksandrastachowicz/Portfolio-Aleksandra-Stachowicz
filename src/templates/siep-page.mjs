@@ -107,11 +107,12 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   </section>`;
   };
 
+  const quotesAll = L.quotes_all ? `<section class="sp-end"><h2>${esc(U.quotes)}</h2><div class="sx-quotes n4">${L.quotes_all.map(([x, k, who], i) => `<figure class="sx-q c${i % 4}"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>${esc(x)}”</p></blockquote><figcaption>${tg(k)}${who ? ` ${esc(who)}` : ''}</figcaption></figure>`).join('')}</div></section>` : '';
   const learn = `<section class="sp-end"><h2>${esc(L.learn.label)}</h2>${cards(L.learn.items)}</section>`;
 
   return `
 <article class="case sp" style="--tb:${project.tileBg};--tw:${project.tileWord}">
-  ${hero}${intro}${team}${L.chapters.map(chapter).join('')}${learn}
+  ${hero}${intro}${team}${L.chapters.map(chapter).join('')}${quotesAll}${learn}
   <a class="case-next" href="${nextHref}" style="--ntb:${next.tileBg};--ntw:${next.tileWord}">
     <span class="case-next-label">${esc(L.next)}<b>${esc(next.word[lang])}</b></span>
     <span class="case-next-word" aria-hidden="true"${next.fit ? ' data-fit' : ''}>${esc(next.word[lang])}</span>

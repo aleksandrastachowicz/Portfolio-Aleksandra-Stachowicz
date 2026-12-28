@@ -617,12 +617,6 @@
             "wniosków ze zgodą na AI"
           ]
         ],
-        "quotes": [
-          "Wszystko jest bardzo szybko, jestem w szoku",
-          "Myślałam, że CWS było lepsze, bo nie ma tych paragonów. Po kilku dniach uznaję, że ten drugi program jest lepszy",
-          "Teraz widzę, co jest rozliczone. […] Jasne, przejrzyste, intuicyjne",
-          "Nawet tak odrzucone to wyraźnie napisane dlaczego, co poprawić, co zmienić"
-        ],
         "findings": [
           [
             "Pierwszy zwrot zmienia wszystko",
@@ -645,7 +639,13 @@
             "Pętla „Rozlicz kolejny wydatek”, wysyłanie dokumentu prosto z innej aplikacji i pasek wykorzystania limitu."
           ]
         ],
-        "blurb": "Do 5000 zł miesięcznie przez 12 miesięcy, z wnioskiem i rozliczaniem w aplikacji. Projektowałam dołączenie do programu, rozliczanie dokumentów i zgodę na AI."
+        "blurb": "Do 5000 zł miesięcznie przez 12 miesięcy, z wnioskiem i rozliczaniem w aplikacji. Projektowałam dołączenie do programu, rozliczanie dokumentów i zgodę na AI.",
+        "quotes": [
+          "Wszystko jest bardzo szybko, jestem w szoku",
+          "Myślałam, że CWS było lepsze, bo nie ma tych paragonów. Po kilku dniach uznaję, że ten drugi program jest lepszy",
+          "Teraz widzę, co jest rozliczone. […] Jasne, przejrzyste, intuicyjne",
+          "Nawet tak odrzucone to wyraźnie napisane dlaczego, co poprawić, co zmienić"
+        ]
       },
       {
         "id": "tozsamosc-i-pelnomocnictwo",
@@ -671,12 +671,6 @@
           [
             "27.07",
             "Pełnomocnictwo online"
-          ]
-        ],
-        "quotes": [
-          [
-            "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da",
-            "74-letni mąż Podopiecznej, po pełnomocnictwie udzielonym przez mObywatel"
           ]
         ],
         "blurb": "Weryfikacja przez mObywatela albo pracownika Fundacji, także dla osób bez konta, i pełnomocnictwo podpisywane z linku w SMS-ie. Projektowałam magic link, komunikaty i ścieżkę Mocodawcy.",
@@ -1359,12 +1353,6 @@
             "of applications with AI consent"
           ]
         ],
-        "quotes": [
-          "Everything is so fast, I'm in shock",
-          "I thought the old programme was better because there were no receipts. After a few days I think the new one is better",
-          "Now I can see what's been settled. […] Clear, transparent, intuitive",
-          "Even when something is rejected, it clearly says why, what to fix, what to change"
-        ],
         "findings": [
           [
             "The first reimbursement changes everything",
@@ -1387,7 +1375,13 @@
             "A “Settle another expense” loop, sending a document straight from another app and a limit usage bar."
           ]
         ],
-        "blurb": "Up to 5000 PLN a month for 12 months, with the application and settlement in the app. I designed joining the programme, settling documents and the AI consent."
+        "blurb": "Up to 5000 PLN a month for 12 months, with the application and settlement in the app. I designed joining the programme, settling documents and the AI consent.",
+        "quotes": [
+          "Everything is so fast, I'm in shock",
+          "I thought the old programme was better because there were no receipts. After a few days I think the new one is better",
+          "Now I can see what's been settled. […] Clear, transparent, intuitive",
+          "Even when something is rejected, it clearly says why, what to fix, what to change"
+        ]
       },
       {
         "id": "tozsamosc-i-pelnomocnictwo",
@@ -1413,12 +1407,6 @@
           [
             "27.07",
             "Online power of attorney"
-          ]
-        ],
-        "quotes": [
-          [
-            "If old people like us managed it, anyone can",
-            "The 74-year-old husband of a beneficiary, after a power of attorney given through mObywatel"
           ]
         ],
         "blurb": "Verification through mObywatel or a Foundation employee, also for people without an account, and a power of attorney signed from a text link. I designed the magic link, the messages and the grantor's path.",
