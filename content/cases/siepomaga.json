@@ -508,7 +508,7 @@
     "note": "Pokazuję wybrane ekrany. Ze względu na RODO część pomijam, a dane na zrzutach są testowe.",
     "tags": {
       "pcw": "Codzienne Wydatki",
-      "wer": "Weryfikacje",
+      "wer": "Tożsamość i pełnomocnictwo",
       "poa": "Pełnomocnictwo online"
     },
     "legend": {
@@ -528,7 +528,7 @@
         ]
       ]
     },
-    "nav_title": "Trzy projekty w tym case'ie",
+    "nav_title": "Dwa obszary w tym case'ie",
     "team": {
       "label": "Badania zespołu",
       "text": "Badania prowadziły badaczki z zespołu, a ja pracowałam na ich wynikach, raportach i zgłoszeniach. Po wdrożeniach przeprowadziły około 100 wywiadów z Podopiecznymi. Na ich podstawie mieliśmy szkolenie, które pomogło nam wczuć się w sytuację Podopiecznych i zrozumieć, jak wygląda ich codzienność i korzystanie z aplikacji."
@@ -615,7 +615,6 @@
             "wniosków ze zgodą na AI"
           ]
         ],
-        "after": "Wywiady pokazały, że ludzie nie wiedzą, że wystarczy paragon, a saldo „znika” już przy wysłaniu dokumentu. Odpowiedzią są pętla „Rozlicz kolejny wydatek”, wysyłanie dokumentu prosto z innej aplikacji i pasek wykorzystania limitu.",
         "quotes": [
           "Wszystko jest bardzo szybko, jestem w szoku",
           "Myślałam, że CWS było lepsze, bo nie ma tych paragonów. Po kilku dniach uznaję, że ten drugi program jest lepszy",
@@ -626,22 +625,19 @@
           "Kluczowym momentem jest pierwszy zwrot. Obawy przed nowym programem ustępowały uldze, gdy pieniądze przychodziły tego samego albo następnego dnia.",
           "Po miesiącu rozliczanie staje się nawykiem: kilka minut na bieżąco, do pół godziny w tygodniu, często w biegu i „na kolanie”.",
           "Zgoda na AI bywała mylona z wnioskiem. Z 844 osób, które jej nie dały, dwie trzecie zmieniło zdanie później.",
-          "Granice zasad Podopieczni poznają po odrzuceniach, więc uzasadnienie musi mówić, co poprawić. Kolejne potrzeby to miejsce na opis wydatku i więcej niż jeden plik."
+          "Granice zasad Podopieczni poznają po odrzuceniach, więc uzasadnienie musi mówić, co poprawić. Kolejne potrzeby to miejsce na opis wydatku i więcej niż jeden plik.",
+          "Odpowiedzią na pierwsze wywiady były pętla „Rozlicz kolejny wydatek”, wysyłanie dokumentu prosto z innej aplikacji i pasek wykorzystania limitu."
         ]
       },
       {
-        "id": "weryfikacje",
+        "id": "tozsamosc-i-pelnomocnictwo",
         "tag": "wer",
-        "title": "Weryfikacje",
-        "sub": "Tożsamość i numer konta bez ślepych uliczek",
+        "title": "Tożsamość i pełnomocnictwo",
+        "sub": "Weryfikacja bez ślepych uliczek i pełnomocnictwo podpisane z linku w SMS-ie",
         "since": "od 23.03.2026",
-        "was": "Tylko metody automatyczne. Gdy zawodziły, w aplikacji nie było innej drogi, a drugą osobę dało się zweryfikować tylko z jej własnym kontem.",
-        "now": "mObywatel, weryfikacja przez pracownika Fundacji, która pojawia się po nieudanych próbach, i link do weryfikacji dla osób bez konta.",
+        "was": "Tylko automatyczne metody weryfikacji, a gdy zawodziły, nie było innej drogi. Pełnomocnictwo trzeba było wydrukować, podpisać i sfotografować, a zbiórka w tym czasie czekała.",
+        "now": "Weryfikacja przez mObywatela albo pracownika Fundacji, także dla osób bez konta. Pełnomocnictwo Mocodawca podpisuje weryfikacją tożsamości, prosto z linku w SMS-ie.",
         "steps": [
-          [
-            "t01",
-            "Metody automatyczne"
-          ],
           [
             "t04",
             "Nieudana próba"
@@ -651,78 +647,8 @@
             "Pracownik na górze"
           ],
           [
-            "t07",
-            "Dokument dla pracownika"
-          ],
-          [
-            "t08",
-            "Tożsamość potwierdzona"
-          ]
-        ],
-        "decisions": [
-          [
-            "Pracownik po niepowodzeniach",
-            "Szybsze metody są na start. Po dwóch nieudanych próbach albo 15 minutach bez wyniku na górę wychodzi weryfikacja przez pracownika."
-          ],
-          [
-            "Zawsze wiadomo, czyje to konto",
-            "Gdy weryfikowane jest konto innej osoby, komunikat podaje imię i nazwisko właściciela. Forma „Twój” zostaje tylko przy własnym koncie."
-          ]
-        ],
-        "timeline": [
-          [
-            "23.03",
-            "Weryfikacja przez pracownika Fundacji"
-          ],
-          [
-            "15.04",
-            "mObywatel"
-          ],
-          [
-            "28.04",
-            "Magic link"
-          ],
-          [
-            "06.05",
-            "Obsługa podejrzanego odbiorcy środków"
-          ]
-        ],
-        "magic": {
-          "title": "Magic link",
-          "sub": "Weryfikacja bez zakładania konta",
-          "text": "Drugi rodzic albo osoba zgłaszana nie musi mieć konta. Pracownik wysyła link SMS-em, osoba potwierdza numer kodem i trafia do okrojonej aplikacji, w której są tylko ekrany weryfikacji.",
-          "points": [
-            [
-              "Bezpieczeństwo bez hasła",
-              "Jednorazowy kod z SMS-a. Przed jego podaniem widać tylko imię i zamaskowany numer, a link wygasa po 24 godzinach."
-            ],
-            [
-              "Każdy trafia tam, gdzie trzeba",
-              "Zalogowana osoba przechodzi prosto do metod weryfikacji, nowa najpierw potwierdza numer, a nieważny link mówi to wprost."
-            ],
-            [
-              "Szkolenie dla pracowników",
-              "Przewodnik i szkolenie z wysyłania linków dla działów, które z nich korzystają."
-            ]
-          ]
-        }
-      },
-      {
-        "id": "pelnomocnictwo",
-        "tag": "poa",
-        "title": "Pełnomocnictwo online",
-        "sub": "Podpis z linku w SMS-ie zamiast druku i zdjęcia",
-        "since": "od 27.07.2026",
-        "was": "Pełnomocnik drukował wzór, Mocodawca podpisywał, a pracownik Fundacji ręcznie sprawdzał zdjęcia dokumentów. W tym czasie zbiórka czekała.",
-        "now": "Mocodawca dostaje SMS z linkiem, czyta oświadczenie i podpisuje je weryfikacją tożsamości. Gdy obie strony są zweryfikowane, pełnomocnictwo akceptuje się samo.",
-        "steps": [
-          [
             "p06",
             "Zdalnie albo papierowo"
-          ],
-          [
-            "p07",
-            "Numer Mocodawcy"
           ],
           [
             "m01",
@@ -733,47 +659,47 @@
             "Oświadczenie"
           ],
           [
-            "m07",
-            "Wybór Odbiorcy środków"
-          ],
-          [
             "m08",
             "Podpis weryfikacją"
           ]
         ],
         "decisions": [
           [
+            "Pracownik po niepowodzeniach",
+            "Szybsze metody są na start. Po dwóch nieudanych próbach albo 15 minutach bez wyniku na górę wychodzi weryfikacja przez pracownika."
+          ],
+          [
+            "Link zamiast zakładania konta",
+            "Drugi rodzic albo Mocodawca nie musi mieć konta. Dostaje link w SMS-ie, potwierdza się kodem i widzi tylko to, co ma zrobić."
+          ],
+          [
             "Najpierw oświadczenie, potem podpis",
             "Weryfikacja tożsamości po przeczytaniu treści działa jak podpis. Nie trzeba papieru ani zdjęcia dowodu."
           ],
           [
-            "Minimum danych z linku",
-            "SMS i pierwszy ekran pokazują tylko imię Pełnomocnika, a wejście wymaga kodu z SMS-a i 4 cyfr PESEL."
-          ],
-          [
             "„Mam uwagi” zamiast odrzucenia",
             "Mocodawca, który nie zgadza się z treścią, nie musi niczego odrzucać. Proces się wstrzymuje, a uwaga trafia do pracownika."
-          ],
-          [
-            "Mocodawca wybiera Odbiorcę środków",
-            "Wybór zapisuje się razem z oświadczeniem, w tym samym podpisie."
           ]
         ],
         "timeline": [
           [
+            "23.03",
+            "Weryfikacja przez pracownika"
+          ],
+          [
+            "15.04",
+            "mObywatel"
+          ],
+          [
+            "28.04",
+            "Magic link"
+          ],
+          [
             "27.07",
-            "Pełnomocnictwo online na produkcji"
-          ],
-          [
-            "04.09",
-            "Szkolenie pracowników z wersji z wyborem Odbiorcy środków"
-          ],
-          [
-            "21.09",
-            "Nowe statusy w Panelu Admina"
+            "Pełnomocnictwo online"
           ]
         ],
-        "after": "Ścieżka papierowa została dla osób z telefonem bez internetu. Jej rozpoczęcie anuluje wysłany link, żeby nie powstały dwa pełnomocnictwa naraz.",
+        "after": "Ścieżka papierowa została dla osób z telefonem bez internetu. Działy, które wysyłają linki, dostały przewodnik i szkolenie.",
         "quotes": [
           "Jak tacy starsi ludzie jak my daliśmy radę, to każdy da"
         ]
@@ -1290,7 +1216,7 @@
     "note": "I show selected screens. Some are left out because of GDPR, and data on the screenshots is test data.",
     "tags": {
       "pcw": "Everyday Expenses",
-      "wer": "Verification",
+      "wer": "Identity and power of attorney",
       "poa": "Online power of attorney"
     },
     "legend": {
@@ -1310,7 +1236,7 @@
         ]
       ]
     },
-    "nav_title": "Three projects in this case",
+    "nav_title": "Two areas in this case",
     "team": {
       "label": "Team research",
       "text": "Research was run by the team's researchers, and I worked from their findings, reports and tickets. After launch they ran about 100 interviews with beneficiaries. Based on them we had a training session that helped us put ourselves in beneficiaries' shoes and understand their everyday life and how they use the app."
@@ -1397,7 +1323,6 @@
             "of applications with AI consent"
           ]
         ],
-        "after": "Interviews showed people didn't know a receipt was enough, and that the balance “disappears” as soon as a document is sent. The answer: a “Settle another expense” loop, sending a document straight from another app and a limit usage bar.",
         "quotes": [
           "Everything is so fast, I'm in shock",
           "I thought the old programme was better because there were no receipts. After a few days I think the new one is better",
@@ -1408,22 +1333,19 @@
           "The key moment is the first reimbursement. Worries about the new programme turned into relief when money arrived the same or the next day.",
           "After a month, settling becomes a habit: a few minutes at a time, up to half an hour a week, often on the go.",
           "AI consent was sometimes mistaken for the application itself. Of 844 people who didn't give it, two thirds changed their mind later.",
-          "Beneficiaries learn the limits of the rules through rejections, so a rejection has to say what to fix. Next needs: room to describe an expense and more than one file."
+          "Beneficiaries learn the limits of the rules through rejections, so a rejection has to say what to fix. Next needs: room to describe an expense and more than one file.",
+          "The first interviews led to a “Settle another expense” loop, sending a document straight from another app and a limit usage bar."
         ]
       },
       {
-        "id": "weryfikacje",
+        "id": "tozsamosc-i-pelnomocnictwo",
         "tag": "wer",
-        "title": "Verification",
-        "sub": "Identity and bank account without dead ends",
+        "title": "Identity and power of attorney",
+        "sub": "Verification without dead ends and a power of attorney signed from a text message link",
         "since": "since 23.03.2026",
-        "was": "Only automatic methods. When they failed there was no other way in the app, and a second person could only be verified with their own account.",
-        "now": "mObywatel, verification by a Foundation employee that appears after failed attempts, and a verification link for people without an account.",
+        "was": "Only automatic verification methods, and when they failed there was no other way. A power of attorney had to be printed, signed and photographed while the fundraiser waited.",
+        "now": "Verification through mObywatel or a Foundation employee, also for people without an account. The grantor signs the power of attorney by verifying their identity, straight from a text link.",
         "steps": [
-          [
-            "t01",
-            "Automatic methods"
-          ],
           [
             "t04",
             "Failed attempt"
@@ -1433,78 +1355,8 @@
             "Employee on top"
           ],
           [
-            "t07",
-            "Document for an employee"
-          ],
-          [
-            "t08",
-            "Identity confirmed"
-          ]
-        ],
-        "decisions": [
-          [
-            "An employee after failures",
-            "Faster methods come first. After two failed attempts or 15 minutes without a result, verification by an employee moves to the top."
-          ],
-          [
-            "Always clear whose account it is",
-            "When someone else’s account is being verified, the message names the owner. “Your” is used only for your own account."
-          ]
-        ],
-        "timeline": [
-          [
-            "23.03",
-            "Verification by a Foundation employee"
-          ],
-          [
-            "15.04",
-            "mObywatel"
-          ],
-          [
-            "28.04",
-            "Magic link"
-          ],
-          [
-            "06.05",
-            "Handling a suspicious recipient of funds"
-          ]
-        ],
-        "magic": {
-          "title": "Magic link",
-          "sub": "Verification without creating an account",
-          "text": "A second parent or the person being registered doesn't need an account. An employee sends a link by text, the person confirms their number with a code and lands in a trimmed-down app with only the verification screens.",
-          "points": [
-            [
-              "Secure without a password",
-              "A one-time code by text. Before entering it you only see a first name and a masked number, and the link expires after 24 hours."
-            ],
-            [
-              "Everyone lands in the right place",
-              "A signed-in person goes straight to verification methods, a new one confirms their number first, and an expired link says so plainly."
-            ],
-            [
-              "Training for employees",
-              "A guide and training on sending links for the teams that use them."
-            ]
-          ]
-        }
-      },
-      {
-        "id": "pelnomocnictwo",
-        "tag": "poa",
-        "title": "Online power of attorney",
-        "sub": "Signed from a text message link instead of printing and photos",
-        "since": "since 27.07.2026",
-        "was": "The proxy printed a form, the grantor signed it, and a Foundation employee checked document photos by hand. Meanwhile the fundraiser waited.",
-        "now": "The grantor gets a text with a link, reads the statement and signs it by verifying their identity. Once both sides are verified, the power of attorney is accepted automatically.",
-        "steps": [
-          [
             "p06",
             "Remote or on paper"
-          ],
-          [
-            "p07",
-            "Grantor's number"
           ],
           [
             "m01",
@@ -1515,47 +1367,47 @@
             "Statement"
           ],
           [
-            "m07",
-            "Choosing the recipient of funds"
-          ],
-          [
             "m08",
             "Sign by verifying"
           ]
         ],
         "decisions": [
           [
+            "An employee after failures",
+            "Faster methods come first. After two failed attempts or 15 minutes without a result, verification by an employee moves to the top."
+          ],
+          [
+            "A link instead of an account",
+            "A second parent or the grantor doesn’t need an account. They get a text link, confirm with a code and see only what they need to do."
+          ],
+          [
             "Statement first, then signature",
             "Verifying identity after reading the text works as a signature. No paper and no photo of an ID needed."
           ],
           [
-            "Minimum data from the link",
-            "The text and the first screen show only the proxy's first name, and getting in requires a code and 4 digits of the PESEL number."
-          ],
-          [
             "“I have comments” instead of rejecting",
             "A grantor who disagrees with the text doesn’t have to reject anything. The process pauses and the comment goes to an employee."
-          ],
-          [
-            "The grantor chooses the recipient of funds",
-            "The choice is saved together with the statement, in the same signature."
           ]
         ],
         "timeline": [
           [
+            "23.03",
+            "Verification by an employee"
+          ],
+          [
+            "15.04",
+            "mObywatel"
+          ],
+          [
+            "28.04",
+            "Magic link"
+          ],
+          [
             "27.07",
-            "Online power of attorney in production"
-          ],
-          [
-            "04.09",
-            "Employee training on the version with recipient choice"
-          ],
-          [
-            "21.09",
-            "New statuses in the Admin Panel"
+            "Online power of attorney"
           ]
         ],
-        "after": "The paper path stays for people whose phone has no internet. Starting it cancels the link already sent, so two powers of attorney can’t exist at once.",
+        "after": "The paper path stays for people whose phone has no internet. Teams that send links got a guide and training.",
         "quotes": [
           "If old people like us managed it, anyone can"
         ]

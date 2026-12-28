@@ -65,11 +65,7 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   };
 
   const chapter = (ch) => {
-    const extra = ch.tag === 'wer'
-      ? sub(ch.magic.title, `<p class="sp-subsub">${esc(ch.magic.sub)}</p><p class="cs-text">${esc(ch.magic.text)}</p><ul class="sp-dec">${ch.magic.points.map(([h, p]) => `<li data-reveal><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ul>`)
-        + sub(Mg.title, messages())
-        + sub(Mp.accTitle, `<p class="cs-text">${esc(Mp.accText)}</p><div class="sp-map-row">${map('map-konto')}<ul class="sp-dec sp-dec-1">${Mp.acc.map(([h, p]) => `<li><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join('')}</ul></div>`)
-      : ch.tag === 'poa' ? sub(Mp.title, `<p class="cs-text">${esc(Mp.text)}</p>${map('map-pelnomocnictwo')}`) : '';
+    const extra = ch.tag === 'wer' ? sub(Mg.title, messages()) : '';
     return `
   <section class="sp-ch t-${ch.tag}" id="${ch.id}" aria-labelledby="${ch.id}-h">
     <header class="sp-ch-head">
