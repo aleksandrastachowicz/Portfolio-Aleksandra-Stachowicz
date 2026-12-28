@@ -67,29 +67,42 @@ export function layout({ lang, dict, title, description, path, altPath, body, co
 ${body}
 </main>
 <footer class="site-footer" id="contact">
-  <p class="footer-cta">${T('footer.cta')}</p>
-  <div class="contact-grid">
-    <form class="contact-form" data-contact data-key="${esc(contact.web3forms_key || '')}" data-to="${esc(contact.email)}" data-subject="${T('footer.subject')}" data-msg-ok="${T('footer.form_ok')}" data-msg-err="${T('footer.form_err')}" data-msg-mail="${T('footer.form_mail_ok')}" data-msg-invalid="${T('footer.form_invalid')}" data-msg-sending="${T('footer.form_sending')}" novalidate>
-      <h2 class="contact-h">${T('footer.form_title')}</h2>
+  <section class="ct" aria-labelledby="ct-h">
+    <div class="ct-side">
+      <h2 class="ct-h" id="ct-h">${T('footer.ct_h')}</h2>
+      <p class="ct-lead">${T('footer.ct_lead')}</p>
+      <div class="ct-direct">
+        <p>${T('footer.ct_direct')}</p>
+        <a class="ct-mail" href="mailto:${esc(contact.email)}">${esc(contact.email).replace('@', '<wbr>@')}</a>
+        <div class="ct-btns">
+          <button class="ct-btn" type="button" data-copy="${esc(contact.email)}" data-copied="${T('footer.copied')}">${T('footer.copy')}</button>
+          <a class="ct-btn" href="${esc(contact.linkedin)}" rel="me noopener" target="_blank">${T('footer.linkedin')} ↗</a>
+        </div>
+      </div>
+    </div>
+    <form class="ct-form" data-contact data-key="${esc(contact.web3forms_key || '')}" data-to="${esc(contact.email)}" data-subject="${T('footer.subject')}" data-topic="${T('footer.ct_topic_prefix')}" data-msg-ok="${T('footer.form_ok')}" data-msg-err="${T('footer.form_err')}" data-msg-mail="${T('footer.form_mail_ok')}" data-msg-invalid="${T('footer.form_invalid')}" data-msg-sending="${T('footer.form_sending')}" novalidate>
+      <fieldset class="ct-topics">
+        <legend>${T('footer.ct_topics')}</legend>
+        <div class="ct-chips">${dict.footer.topics.map(([label, ph], i) => `<label class="ct-chip c${i}"><input type="checkbox" name="topic" value="${esc(label)}" data-ph="${esc(ph)}"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>${esc(label)}</span></label>`).join('')}</div>
+      </fieldset>
       <div class="cf-row">
         <label class="cf-field"><span>${T('footer.form_name')}</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
         <label class="cf-field"><span>${T('footer.form_email')}</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
       </div>
-      <label class="cf-field"><span>${T('footer.form_msg')}</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+      <label class="cf-field"><span>${T('footer.form_msg')}</span><textarea name="message" rows="4" required maxlength="5000" placeholder="${T('footer.ct_ph')}" data-ph="${T('footer.ct_ph')}"></textarea></label>
       <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
-      <div class="cf-actions"><button class="pill pill--big pill--accent" type="submit">${T('footer.form_send')}</button><p class="cf-status" role="status" aria-live="polite"></p></div>
+      <div class="cf-actions"><button class="ct-send" type="submit"><span>${T('footer.form_send')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button><p class="cf-status" role="status" aria-live="polite"></p></div>
     </form>
-    <div class="contact-direct">
-      <p class="contact-or">${T('footer.or')}</p>
-      <a class="contact-mail" href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>
-      <div class="footer-links">
-        <a class="pill" href="mailto:${esc(contact.email)}">${T('footer.email_label')}</a>
-        <button class="pill" type="button" data-copy="${esc(contact.email)}" data-copied="${T('footer.copied')}">${T('footer.copy')}</button>
-        <a class="pill" href="${esc(contact.linkedin)}" rel="me noopener" target="_blank">${T('footer.linkedin')} ↗</a>
-      </div>
+  </section>
+  <div class="ft">
+    <div class="ft-cols">
+      <nav aria-label="${T('footer.ft_pages')}"><h3>${T('footer.ft_pages')}</h3><a href="${home}#projects">${T('nav.projects')}</a><a href="${lang === 'pl' ? '/projekty/grafika/' : '/en/projects/grafika/'}">${T('nav.graphics')}</a><a href="${home}${lang === 'pl' ? 'o-mnie/' : 'about/'}">${T('nav.about')}</a></nav>
+      <div><h3>${T('footer.ft_contact')}</h3><a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a><a href="${esc(contact.linkedin)}" rel="me noopener" target="_blank">${T('footer.linkedin')}</a><a href="${esc(contact.instagram)}" rel="me noopener" target="_blank">${T('footer.instagram')}</a></div>
+      <a class="ft-top" href="#main">${T('footer.ft_top')} ↑</a>
     </div>
+    <p class="ft-word" aria-hidden="true" data-ffit>Aleksandra Stachowicz</p>
+    <p class="footer-meta">© ${new Date().getFullYear()} Aleksandra Stachowicz. ${T('footer.rights')}</p>
   </div>
-  <p class="footer-meta">© ${new Date().getFullYear()} Aleksandra Stachowicz. ${T('footer.rights')}</p>
 </footer>
 <script src="${A('/assets/js/contact.js')}" defer></script>
 <script src="${A('/assets/js/theme.js')}" defer></script>

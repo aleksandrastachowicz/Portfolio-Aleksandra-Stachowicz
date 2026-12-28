@@ -37,7 +37,43 @@
       "err_name": "Wpisz swoje imię.",
       "err_email_empty": "Wpisz adres e-mail.",
       "err_email": "Ten adres e-mail wygląda na niepełny, sprawdź znak @ i domenę.",
-      "err_msg": "Napisz kilka słów wiadomości."
+      "err_msg": "Napisz kilka słów wiadomości.",
+      "ct_h": "Zaprojektujmy coś razem.",
+      "ct_lead": "Szukasz UX designerki do zespołu albo masz projekt, który potrzebuje dobrego designu? Wybierz temat i napisz kilka słów.",
+      "ct_topics": "O czym chcesz porozmawiać?",
+      "ct_ph": "Napisz kilka słów o tym, z czym przychodzisz.",
+      "ct_direct": "Wolisz mailem?",
+      "ct_topic_prefix": "Temat",
+      "ft_pages": "Strona",
+      "ft_contact": "Kontakt",
+      "ft_top": "Do góry",
+      "instagram": "Instagram z kolażami",
+      "topics": [
+        [
+          "Aplikacja albo produkt",
+          "Opowiedz o produkcie: dla kogo jest i na jakim etapie jesteście."
+        ],
+        [
+          "Strona internetowa",
+          "Jaka to strona i co ma robić dla Twoich odbiorców?"
+        ],
+        [
+          "Badania i audyt UX",
+          "Co chcesz sprawdzić albo poprawić?"
+        ],
+        [
+          "Identyfikacja i grafika",
+          "Czego potrzebujesz: logo, identyfikacji, ilustracji, materiałów?"
+        ],
+        [
+          "Oferta pracy",
+          "Jakie to stanowisko i jaki zespół?"
+        ],
+        [
+          "Coś innego",
+          "Śmiało, napisz, o co chodzi."
+        ]
+      ]
     }
   },
   "en": {
@@ -78,7 +114,43 @@
       "err_name": "Enter your name.",
       "err_email_empty": "Enter your email address.",
       "err_email": "This email address looks incomplete, check the @ and the domain.",
-      "err_msg": "Write a few words of your message."
+      "err_msg": "Write a few words of your message.",
+      "ct_h": "Let’s design something together.",
+      "ct_lead": "Looking for a UX designer for your team, or have a project that needs good design? Pick a topic and write a few words.",
+      "ct_topics": "What would you like to talk about?",
+      "ct_ph": "Write a few words about what you have in mind.",
+      "ct_direct": "Prefer email?",
+      "ct_topic_prefix": "Topic",
+      "ft_pages": "Site",
+      "ft_contact": "Contact",
+      "ft_top": "Back to top",
+      "instagram": "Instagram with collages",
+      "topics": [
+        [
+          "App or product",
+          "Tell me about the product: who it is for and what stage you are at."
+        ],
+        [
+          "Website",
+          "What kind of site is it and what should it do for your audience?"
+        ],
+        [
+          "UX research and audit",
+          "What would you like to test or improve?"
+        ],
+        [
+          "Identity and graphics",
+          "What do you need: a logo, an identity, illustrations, materials?"
+        ],
+        [
+          "Job offer",
+          "What is the role and who is the team?"
+        ],
+        [
+          "Something else",
+          "Go ahead, tell me what it is about."
+        ]
+      ]
     }
   },
   "contact": {

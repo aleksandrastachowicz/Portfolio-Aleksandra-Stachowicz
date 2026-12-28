@@ -25,7 +25,7 @@
 <script>(function(){var t='dark';try{var s=localStorage.getItem('as-theme-v2');if(s==='light'||s==='dark')t=s;}catch(e){}document.documentElement.dataset.theme=t;})();</script>
 <link rel="preload" href="/assets/fonts/InterDisplay-Black.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/assets/css/tokens.css?v=fbc888ed">
-<link rel="stylesheet" href="/assets/css/base.css?v=6bc108c3">
+<link rel="stylesheet" href="/assets/css/base.css?v=84cd6f41">
 <link rel="stylesheet" href="/assets/css/work.css?v=63b2e134">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
@@ -90,31 +90,44 @@
 </section>
 </main>
 <footer class="site-footer" id="contact">
-  <p class="footer-cta">Masz projekt? Porozmawiajmy.</p>
-  <div class="contact-grid">
-    <form class="contact-form" data-contact data-key="" data-to="aleksandra.stachowicz.ux@gmail.com" data-subject="Wiadomość z portfolio" data-msg-ok="Dziękuję! Wiadomość dotarła, odpiszę najszybciej, jak się da." data-msg-err="Nie udało się wysłać. Napisz bezpośrednio na adres obok." data-msg-mail="Otwiera się Twój program pocztowy z gotową wiadomością. Wystarczy kliknąć Wyślij." data-msg-invalid="Uzupełnij imię, poprawny e-mail i wiadomość." data-msg-sending="Wysyłam…" novalidate>
-      <h2 class="contact-h">Napisz wiadomość</h2>
+  <section class="ct" aria-labelledby="ct-h">
+    <div class="ct-side">
+      <h2 class="ct-h" id="ct-h">Zaprojektujmy coś razem.</h2>
+      <p class="ct-lead">Szukasz UX designerki do zespołu albo masz projekt, który potrzebuje dobrego designu? Wybierz temat i napisz kilka słów.</p>
+      <div class="ct-direct">
+        <p>Wolisz mailem?</p>
+        <a class="ct-mail" href="mailto:aleksandra.stachowicz.ux@gmail.com">aleksandra.stachowicz.ux<wbr>@gmail.com</a>
+        <div class="ct-btns">
+          <button class="ct-btn" type="button" data-copy="aleksandra.stachowicz.ux@gmail.com" data-copied="Skopiowano">Kopiuj adres</button>
+          <a class="ct-btn" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener" target="_blank">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+    <form class="ct-form" data-contact data-key="" data-to="aleksandra.stachowicz.ux@gmail.com" data-subject="Wiadomość z portfolio" data-topic="Temat" data-msg-ok="Dziękuję! Wiadomość dotarła, odpiszę najszybciej, jak się da." data-msg-err="Nie udało się wysłać. Napisz bezpośrednio na adres obok." data-msg-mail="Otwiera się Twój program pocztowy z gotową wiadomością. Wystarczy kliknąć Wyślij." data-msg-invalid="Uzupełnij imię, poprawny e-mail i wiadomość." data-msg-sending="Wysyłam…" novalidate>
+      <fieldset class="ct-topics">
+        <legend>O czym chcesz porozmawiać?</legend>
+        <div class="ct-chips"><label class="ct-chip c0"><input type="checkbox" name="topic" value="Aplikacja albo produkt" data-ph="Opowiedz o produkcie: dla kogo jest i na jakim etapie jesteście."><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Aplikacja albo produkt</span></label><label class="ct-chip c1"><input type="checkbox" name="topic" value="Strona internetowa" data-ph="Jaka to strona i co ma robić dla Twoich odbiorców?"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Strona internetowa</span></label><label class="ct-chip c2"><input type="checkbox" name="topic" value="Badania i audyt UX" data-ph="Co chcesz sprawdzić albo poprawić?"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Badania i audyt UX</span></label><label class="ct-chip c3"><input type="checkbox" name="topic" value="Identyfikacja i grafika" data-ph="Czego potrzebujesz: logo, identyfikacji, ilustracji, materiałów?"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Identyfikacja i grafika</span></label><label class="ct-chip c4"><input type="checkbox" name="topic" value="Oferta pracy" data-ph="Jakie to stanowisko i jaki zespół?"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Oferta pracy</span></label><label class="ct-chip c5"><input type="checkbox" name="topic" value="Coś innego" data-ph="Śmiało, napisz, o co chodzi."><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Coś innego</span></label></div>
+      </fieldset>
       <div class="cf-row">
         <label class="cf-field"><span>Imię</span><input name="name" type="text" autocomplete="name" required maxlength="120"></label>
         <label class="cf-field"><span>Twój e-mail</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
       </div>
-      <label class="cf-field"><span>Wiadomość</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+      <label class="cf-field"><span>Wiadomość</span><textarea name="message" rows="4" required maxlength="5000" placeholder="Napisz kilka słów o tym, z czym przychodzisz." data-ph="Napisz kilka słów o tym, z czym przychodzisz."></textarea></label>
       <input class="cf-hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
-      <div class="cf-actions"><button class="pill pill--big pill--accent" type="submit">Wyślij wiadomość</button><p class="cf-status" role="status" aria-live="polite"></p></div>
+      <div class="cf-actions"><button class="ct-send" type="submit"><span>Wyślij wiadomość</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button><p class="cf-status" role="status" aria-live="polite"></p></div>
     </form>
-    <div class="contact-direct">
-      <p class="contact-or">albo napisz bezpośrednio</p>
-      <a class="contact-mail" href="mailto:aleksandra.stachowicz.ux@gmail.com">aleksandra.stachowicz.ux@gmail.com</a>
-      <div class="footer-links">
-        <a class="pill" href="mailto:aleksandra.stachowicz.ux@gmail.com">Napisz do mnie</a>
-        <button class="pill" type="button" data-copy="aleksandra.stachowicz.ux@gmail.com" data-copied="Skopiowano">Kopiuj adres</button>
-        <a class="pill" href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener" target="_blank">LinkedIn ↗</a>
-      </div>
+  </section>
+  <div class="ft">
+    <div class="ft-cols">
+      <nav aria-label="Strona"><h3>Strona</h3><a href="/#projects">Projekty</a><a href="/projekty/grafika/">Grafika</a><a href="/o-mnie/">O mnie</a></nav>
+      <div><h3>Kontakt</h3><a href="mailto:aleksandra.stachowicz.ux@gmail.com">aleksandra.stachowicz.ux@gmail.com</a><a href="https://www.linkedin.com/in/aleksandra-stachowicz/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/st.aleksandra.collage/" rel="me noopener" target="_blank">Instagram z kolażami</a></div>
+      <a class="ft-top" href="#main">Do góry ↑</a>
     </div>
+    <p class="ft-word" aria-hidden="true" data-ffit>Aleksandra Stachowicz</p>
+    <p class="footer-meta">© 2026 Aleksandra Stachowicz. Wszystkie prawa zastrzeżone.</p>
   </div>
-  <p class="footer-meta">© 2026 Aleksandra Stachowicz. Wszystkie prawa zastrzeżone.</p>
 </footer>
-<script src="/assets/js/contact.js?v=80981d86" defer></script>
+<script src="/assets/js/contact.js?v=58a2de8c" defer></script>
 <script src="/assets/js/theme.js?v=4eb90bb0" defer></script>
 <script src="/assets/js/throw.js?v=44268dcd" defer></script>
 <script type="module" src="/assets/js/logo3d.js?v=c06e0e70"></script>
