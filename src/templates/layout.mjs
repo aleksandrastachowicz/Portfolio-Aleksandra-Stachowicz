@@ -12,7 +12,7 @@ export const SITE = (process.env.SITE_URL || 'https://aleksandra.stachowicz.work
 const OG = SITE + '/assets/img/og.jpg';
 
 export function layout({ lang, dict, title, description, path, altPath, body, contact, noindex, page = 'home', jsonld = [] }) {
-  const home = lang === 'pl' ? '/' : '/en/';
+  const home = (path || '').startsWith('/wybrane/') ? '/wybrane/' : (path || '').startsWith('/en/selected/') ? '/en/selected/' : lang === 'pl' ? '/' : '/en/';
   const otherLang = lang === 'pl' ? 'en' : 'pl';
   const hrefPl = lang === 'pl' ? path : altPath;
   const hrefEn = lang === 'en' ? path : altPath;
@@ -51,10 +51,10 @@ export function layout({ lang, dict, title, description, path, altPath, body, co
 <body>
 <a class="skip" href="#main">${T('nav.skip')}</a>
 <header class="site-header">
-  <a class="site-brand" href="${lang === 'pl' ? '/' : '/en/'}" aria-label="Aleksandra Stachowicz — start"></a>
+  <a class="site-brand" href="${home}" aria-label="Aleksandra Stachowicz — start"></a>
   <nav class="site-nav" aria-label="${lang === 'pl' ? 'Główna' : 'Main'}">
     <a href="${home}#projects">${T('nav.projects')}</a>
-    <a href="${lang === 'pl' ? '/projekty/grafika/' : '/en/projects/grafika/'}">${T('nav.graphics')}</a>
+    <a href="${home}${lang === 'pl' ? 'projekty' : 'projects'}/grafika/">${T('nav.graphics')}</a>
     <a href="${home}${lang === 'pl' ? 'o-mnie/' : 'about/'}"${page === 'about' ? ' aria-current="page"' : ''}>${T('nav.about')}</a>
     <a class="pill" href="#contact">${T('nav.contact')}</a>
     <a class="lang" href="${altPath}" hreflang="${otherLang}" lang="${otherLang}" aria-label="${T('nav.lang_label')}">${T('nav.lang_short')}</a>
@@ -95,7 +95,7 @@ ${body}
   </section>
   <div class="ft">
     <div class="ft-cols">
-      <nav aria-label="${T('footer.ft_pages')}"><h3>${T('footer.ft_pages')}</h3><a href="${home}#projects">${T('nav.projects')}</a><a href="${lang === 'pl' ? '/projekty/grafika/' : '/en/projects/grafika/'}">${T('nav.graphics')}</a><a href="${home}${lang === 'pl' ? 'o-mnie/' : 'about/'}">${T('nav.about')}</a></nav>
+      <nav aria-label="${T('footer.ft_pages')}"><h3>${T('footer.ft_pages')}</h3><a href="${home}#projects">${T('nav.projects')}</a><a href="${home}${lang === 'pl' ? 'projekty' : 'projects'}/grafika/">${T('nav.graphics')}</a><a href="${home}${lang === 'pl' ? 'o-mnie/' : 'about/'}">${T('nav.about')}</a></nav>
       <div><h3>${T('footer.ft_contact')}</h3><a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a><a href="${esc(contact.linkedin)}" rel="me noopener" target="_blank">${T('footer.linkedin')}</a><a href="${esc(contact.instagram)}" rel="me noopener" target="_blank">${T('footer.instagram')}</a></div>
       <a class="ft-top" href="#main">${T('footer.ft_top')} ↑</a>
     </div>
