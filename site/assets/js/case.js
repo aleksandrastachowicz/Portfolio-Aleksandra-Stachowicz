@@ -583,3 +583,12 @@
 document.querySelectorAll('[data-tick]').forEach(function (c) {
   c.addEventListener('click', function () { if (!c.dataset.moved) c.classList.toggle('on'); });
 });
+
+// SAIP hero: click the stepper to move to the next step (a throw is not a click)
+document.querySelectorAll('[data-advance]').forEach(function (c) {
+  c.addEventListener('click', function () {
+    var li = c.querySelectorAll('li'), i = [].findIndex.call(li, function (l) { return l.classList.contains('cur'); });
+    if (i < 0 || i === li.length - 1) { li.forEach(function (l, j) { l.className = j === 0 ? 'cur' : ''; }); return; }
+    li[i].className = 'done'; li[i + 1].className = 'cur';
+  });
+});

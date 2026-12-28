@@ -145,14 +145,19 @@ export function saipPage({ lang, project, next, nextHref }) {
   const sec = (label, inner, cls = '') => `<section class="cs cs-wide ${cls}"><h2 class="cs-label">${esc(label)}</h2><div class="cs-body">${inner}</div></section>`;
   const browser = (n, cls = '', c = false) => `<span class="sp-br ${cls}"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="${c ? `/assets/img/cases/saip/${n}.webp` : img(n)}" alt="" loading="lazy" decoding="async"></span>`;
 
+  const CHK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   const hero = `
-  <header class="cs-hero sp-hero">
+  <header class="cs-hero sa-hero">
     <div class="cs-hero-text">
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
     </div>
-    <div class="sp-stack" aria-hidden="true">${browser('saip-priority', 's1')}${browser('saip-mark-info', 's2')}${browser('saip-confirmation', 's3')}</div>
     <span class="cs-word" aria-hidden="true">SAIP</span>
+    <div class="gh-stage" aria-hidden="true" data-throw-area>
+      <span class="gh-scr a" data-throw>${browser('saip-mark-info')}</span>
+      <span class="gh-scr b" data-throw>${browser('saip-confirmation')}</span>
+      <span class="gh-card sa-steps" data-throw data-advance><span class="h">Mark Registration</span><ol>${L.steps.map((x, i) => `<li class="${i < 2 ? 'done' : i === 2 ? 'cur' : ''}"><i>${CHK}<b>${i + 1}</b></i>${esc(x)}</li>`).join('')}</ol></span>
+    </div>
   </header>`;
 
   const intro = `
