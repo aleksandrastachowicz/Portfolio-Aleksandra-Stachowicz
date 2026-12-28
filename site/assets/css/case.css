@@ -1685,3 +1685,23 @@
 [data-theme="light"] .zach .zq-w{color:#0F0F0F}
 .zach .zq-w,.zach .zq-w:nth-child(n){display:inline-flex;align-items:center;font-family:var(--font-body);font-weight:700;font-size:clamp(1rem,1.3vw,1.1875rem);line-height:1.2;letter-spacing:0;height:auto}
 .zach .zq{align-items:flex-start;align-content:flex-start;min-height:0}
+/* GSD hero, same rule as the others: two screens and the footprint badge, only on the right */
+@media (min-width:821px){
+  .gd-hero .gh-stage{left:48%;right:0;top:0;bottom:0;width:auto}
+  .gd-hero .gh-stage>.gh-scr{width:auto;height:min(72%,560px);aspect-ratio:375/812}
+  .gd-hero .gh-stage>.gh-scr img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .gd-hero .gh-stage>.gh-scr.a{left:4%;right:auto;top:5%}
+  .gd-hero .gh-stage>.gh-scr.b{left:52%;right:auto;top:15%}
+  .gd-hero .gh-stage>.gh-feet{left:30%;top:auto;bottom:5%}
+}
+@media (max-width:820px){
+  .gd-hero .gh-stage{height:clamp(470px,128vw,600px)}
+  .gd-hero .gh-stage>.gh-feet{left:calc(50% - 32px);right:auto;top:auto;bottom:2%}
+}
+@media (min-width:821px){
+  .gd-hero .gh-stage{container-type:size}
+  .gd-hero .gh-stage>.gh-scr{height:min(72cqh,calc(40cqw * 812 / 375),560px)}
+  .gd-hero .gh-stage>.gh-scr.a{left:5%}.gd-hero .gh-stage>.gh-scr.b{left:54%}
+}
+@media (max-width:820px){.gd-hero .gh-stage>.gh-scr{width:37vw}}
+@media (min-width:821px){.gd-hero .gh-stage>.gh-feet{left:32%;bottom:12%}}

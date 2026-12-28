@@ -215,20 +215,15 @@ export function gsdPage({ lang, project, next, nextHref }) {
   const list = (xs) => `<ul class="gs-list">${xs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 
   const hero = `
-  <header class="cs-hero gd-hero" data-throw-area>
-    <div class="cs-hero-text" data-throw-keepout>
+  <header class="cs-hero gd-hero">
+    <div class="cs-hero-text">
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
-      <p class="gh-hint">${esc(L.heroHint)}</p>
     </div>
-    <div class="gh-stage" aria-hidden="true">
+    <div class="gh-stage" aria-hidden="true" data-throw-area>
       <span class="gh-scr a" data-throw>${scr('step1')}</span>
       <span class="gh-scr b" data-throw>${scr('home1')}</span>
       <span class="gh-feet" data-throw>${FEET}</span>
-      <span class="gh-card gh-steps" data-throw><span class="t">${STEP(false)}Beat Procrastination<b>★</b></span><span class="bar"><i></i></span><span class="dots">${[1, 2, 3, 4, 5, 6, 7].map((n) => `<i${n <= 3 ? ' class="on"' : ''}>${n}</i>`).join('')}</span></span>
-      <span class="gh-card gh-check on" data-throw data-tick><span>Identify potential distractions</span><i></i></span>
-      <span class="gh-card gh-check c2" data-throw data-tick><span>Turn off non-essential notifications</span><i></i></span>
-      <span class="gh-pts" data-throw>+35 points</span>
     </div>
   </header>`;
 
