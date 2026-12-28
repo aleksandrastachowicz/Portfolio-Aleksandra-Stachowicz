@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="/assets/css/tokens.css?v=fbc888ed">
 <link rel="stylesheet" href="/assets/css/base.css?v=6bc108c3">
 <link rel="stylesheet" href="/assets/css/work.css?v=63b2e134">
-<link rel="stylesheet" href="/assets/css/case.css?v=53d580b9">
+<link rel="stylesheet" href="/assets/css/case.css?v=9b43cc3f">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
 </head>
@@ -60,37 +60,60 @@
   <section class="cs-intro">
     <p class="cs-lead" data-reveal>Aplikacja do zadań, która rozbija przytłaczające rzeczy na małe kroki i nagradza za każdy z nich. Zrobiłyśmy ją we dwie, a ja odpowiadałam za research i UX.</p>
     <dl class="cs-meta" data-reveal><div><dt>Projekt</dt><dd>Własny, w duecie</dd></div><div><dt>Rok</dt><dd>2021</dd></div><div><dt>Zespół</dt><dd>Aleksandra: research i UX, Nika: UX i UI</dd></div><div><dt>Platforma</dt><dd>Aplikacja mobilna</dd></div></dl>
-  </section><section class="cs cs-wide "><h2 class="cs-label">Problem</h2><div class="cs-body"><h3 class="cs-h3 gd-big" data-reveal>Najtrudniej jest zacząć.</h3><p class="cs-text" data-reveal>Wiele osób, zwłaszcza z trudnościami w funkcjach wykonawczych, gubi się przy złożonych zadaniach. Aplikacji do list zadań jest mnóstwo, ale ludziom wciąż brakuje motywacji, żeby być w tym konsekwentnymi. Żadna z aplikacji, które przeanalizowałyśmy, nie pozwalała rozbić zadania na mniejsze kroki.</p></div></section><section class="cs cs-wide "><h2 class="cs-label">Funkcje</h2><div class="cs-body">
-    <h3 class="cs-h3" data-reveal>Cztery rzeczy, które robią różnicę</h3>
+  </section><section class="cs cs-wide "><h2 class="cs-label">Problem</h2><div class="cs-body"><h3 class="cs-h3 gd-big" data-reveal>Najtrudniej jest zacząć.</h3><p class="cs-text" data-reveal>Wiele osób, zwłaszcza z trudnościami w funkcjach wykonawczych, gubi się przy złożonych zadaniach. Aplikacji do list zadań jest mnóstwo, ale ludziom wciąż brakuje motywacji, żeby być w tym konsekwentnymi. Żadna z aplikacji, które przeanalizowałyśmy, nie pozwalała rozbić zadania na mniejsze kroki.</p></div></section><section class="cs cs-wide "><h2 class="cs-label">Proces</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>Jak powstawała aplikacja</h3>
+    <ol class="gs-proc"><li><b>Burza mózgów</b><span>Sesje pomysłów, główne funkcje i cele doświadczenia.</span></li><li><b>Desk research</b><span>Przegląd aplikacji do zadań i trendów w branży.</span></li><li><b>Prototypy</b><span>Pierwsze wireframe’y i prototypy low-fi.</span></li><li><b>Wywiady i testy</b><span>Rozmowy z ludźmi i testy prototypu.</span></li><li><b>Poprawki</b><span>Wnioski z testów wprowadzone do projektu.</span></li><li><b>Prototyp hi-fi</b><span>Dopracowany prototyp gotowy dla developera.</span></li><li><b>Praca z developerem</b><span>Pilnowanie, żeby aplikacja zgadzała się z projektem.</span></li><li><b>Rozwój</b><span>Wskaźniki, kolejne iteracje i testy.</span></li></ol></div></section><section class="cs cs-wide "><h2 class="cs-label">Research</h2><div class="cs-body">
+    <dl class="gs-stats"><div><dt>5</dt><dd>osób w wywiadach i testach</dd></div><div><dt>4</dt><dd>aplikacje w analizie konkurencji</dd></div><div><dt>6</dt><dd>hipotez do sprawdzenia</dd></div><div><dt>9</dt><dd>obszarów w notatkach z testów</dd></div></dl>
+
+    <div class="gs-block"><h4 class="gs-h">Analiza konkurencji</h4><p class="cs-text">Przejrzałyśmy aplikacje do produktywności, opinie ich użytkowników i trendy, żeby znaleźć miejsce dla naszej.</p>
+      <ul class="gs-apps"><li><b>Forest</b><span>Limity czasu i grywalizacja.</span></li><li><b>Addie</b><span>Zadania z myślą o osobach z ADHD, co wpłynęło na nasze podejście do dostępności.</span></li><li><b>Duolingo</b><span>Grywalizacja i dobre praktyki motywowania.</span></li><li><b>Calendly</b><span>Proste planowanie i przyjazny interfejs.</span></li></ul>
+      <p class="gs-gap">Żadna z tych aplikacji nie pozwala rozbić zadania na mniejsze kroki. To stało się naszą główną funkcją.</p></div>
+
+    <div class="gs-block"><h4 class="gs-h">Wywiady i testy użyteczności</h4><p class="cs-text">Rozmawiałyśmy z 5 osobami i testowałyśmy z nimi prototyp, bo to pokazuje potrzeby i zachowania, których nie widać w ankiecie ani w analityce.</p>
+      <div class="gs-two"><div><h5>Co chciałyśmy sprawdzić</h5><ul class="gs-list"><li>Z czym nasi użytkownicy mają największy kłopot i czego potrzebują.</li><li>Czy pierwsze wireframe’y i prototypy są użyteczne.</li><li>Jak ludzie korzystają z aplikacji w prawdziwych sytuacjach.</li><li>Co myślą o proponowanych funkcjach.</li></ul></div><div><h5>Dla kogo</h5><ul class="gs-list"><li>Osoby, którym trudno zorganizować i kończyć zadania.</li><li>Osoby, które czują przytłoczenie, lęk albo mają trudności z funkcjami wykonawczymi.</li><li>Osoby, które już używają aplikacji do produktywności i szukają lepszej.</li></ul></div></div></div>
+
+    <div class="gs-block"><h4 class="gs-h">Hipotezy</h4>
+      <p class="cs-text">Zakładałyśmy, że:</p><ul class="gs-hyp"><li><b>narzędzie do zadań</b> pomoże radzić sobie z przytłaczającymi zadaniami.</li><li><b>wybór liczby kroków</b> odpowie na różne potrzeby i podniesie satysfakcję.</li><li><b>grywalizacja i nagrody</b> zwiększą zaangażowanie i motywację.</li><li><b>dzielenie się zadaniami</b> ułatwi współpracę z innymi.</li><li><b>kalendarz</b> pomoże planować zadania.</li><li><b>śledzenie postępów</b> pokaże, co można poprawić.</li></ul></div>
+
+    <div class="gs-block"><h4 class="gs-h">Mapa empatii</h4>
+      <div class="gs-emp"><div><h5>Słyszy</h5><ul class="gs-list"><li>Znajomi opowiadają, jak trudno im kończyć zadania</li><li>Dobre opinie o intuicyjnych aplikacjach, które motywują</li><li>Historie o skutecznych sposobach na prokrastynację</li><li>Frustrację, że aplikacje nie odpowiadają na potrzeby</li></ul></div><div><h5>Widzi</h5><ul class="gs-list"><li>Listy zadań</li><li>Nakładające się terminy</li><li>Przytłaczająco dużo narzędzi i aplikacji</li><li>Aplikacje, które nie pasują do potrzeb</li></ul></div><div><h5>Mówi</h5><ul class="gs-list"><li>„Te zadania mnie przytłaczają”</li><li>„Trudno mi zorganizować pracę”</li><li>„Chcę narzędzia, które zmotywuje mnie do kończenia zadań”</li><li>„Potrzebuję czegoś intuicyjnego i prostego”</li></ul></div><div><h5>Robi</h5><ul class="gs-list"><li>Ma kłopot z ustaleniem priorytetów</li><li>Testuje różne aplikacje, ale żadna nie pasuje</li><li>Tworzy listy zadań i często czuje przytłoczenie</li><li>Szuka poleceń dobrych narzędzi</li></ul></div></div>
+      <div class="gs-gp"><div class="g"><h5>Zyski</h5><ul class="gs-list"><li>Większa produktywność</li><li>Satysfakcja z ukończonych zadań</li><li>Ulga i mniej stresu dzięki organizacji</li><li>Pewność przy złożonych zadaniach</li></ul></div><div class="p"><h5>Bóle</h5><ul class="gs-list"><li>Trudność z priorytetami</li><li>Przytłoczenie liczbą zadań</li><li>Frustracja nieprzyjaznymi aplikacjami</li><li>Stres z powodu terminów</li></ul></div></div></div>
+
+    <div class="gs-block"><h4 class="gs-h">Ścieżka użytkownika</h4><p class="cs-text">Najniżej jest na początku, przy szukaniu aplikacji, i przy kończeniu zadania, które w prototypie było nieintuicyjne. To drugie poprawiłyśmy po testach.</p>
+    <div class="gs-journey">
+      <div class="gs-jstages"><span style="grid-column:span 2">Przed aplikacją</span><span style="grid-column:span 8">W aplikacji</span><span style="grid-column:span 2">Po</span></div>
+      <svg class="gs-jline" viewBox="0 0 1200 220" role="img" aria-label="Ścieżka użytkownika">
+        <line x1="50" y1="110" x2="1150" y2="110" class="mid"/>
+        <polyline points="50,150 150,70 250,70 350,30 450,70 550,30 650,70 750,110 850,30 950,30 1050,70 1150,70"/>
+        <circle cx="50" cy="150" r="9" class="low"/><circle cx="150" cy="70" r="7" class=""/><circle cx="250" cy="70" r="7" class=""/><circle cx="350" cy="30" r="7" class=""/><circle cx="450" cy="70" r="7" class=""/><circle cx="550" cy="30" r="7" class=""/><circle cx="650" cy="70" r="7" class=""/><circle cx="750" cy="110" r="9" class="low"/><circle cx="850" cy="30" r="7" class=""/><circle cx="950" cy="30" r="7" class=""/><circle cx="1050" cy="70" r="7" class=""/><circle cx="1150" cy="70" r="7" class=""/>
+      </svg>
+      <ol class="gs-jsteps"><li class="low"><span class="gs-jbar" style="--v:0.4"></span>Szuka aplikacji</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Pobiera ją</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Otwiera</li><li class=""><span class="gs-jbar" style="--v:1"></span>Tworzy pierwsze zadanie</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Dzieli je na kroki</li><li class=""><span class="gs-jbar" style="--v:1"></span>Dzieli się z bliską osobą</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Planuje w kalendarzu</li><li class="low"><span class="gs-jbar" style="--v:0.6"></span>Kończy zadanie</li><li class=""><span class="gs-jbar" style="--v:1"></span>Zdobywa odznakę</li><li class=""><span class="gs-jbar" style="--v:1"></span>Sprawdza postępy</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Poleca aplikację</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Wraca regularnie</li></ol>
+    </div></div>
+
+    <div class="gs-block"><h4 class="gs-h">Notatki z testów</h4><p class="cs-text">Każdą notatkę oznaczyłyśmy jako cytat, ból, zysk, szansę albo wniosek i pogrupowałyśmy w 9 obszarów.</p>
+      <ul class="gs-kinds"><li class="k0">Cytat</li><li class="k1">Ból</li><li class="k2">Zysk</li><li class="k3">Szansa</li><li class="k4">Wniosek</li><li class="k5">Podsumowanie</li></ul>
+      <ul class="gs-areas"><li>Start i ekran główny</li><li>Rozpoczęcie zadania</li><li>Dzielenie na mniejsze kroki</li><li>Wykonywanie zadania</li><li>Nagrody i punkty</li><li>Ulubione</li><li>Społeczność</li><li>Kalendarz</li><li>Opinie</li></ul></div>
+
+    <div class="gs-block"><h4 class="gs-h">Co mówili uczestnicy</h4>
+      <div class="sx-quotes n4"><figure class="sx-q c0"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>Ten histogram motywowałby mnie do pracy nad sobą. Uwielbiam widzieć swoje postępy”</p></blockquote></figure><figure class="sx-q c1"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>Kalendarz jest czysty, więc nie rozprasza. Trochę jak Google Tasks na sterydach”</p></blockquote></figure><figure class="sx-q c2"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>Super, że widać, w którym obszarze działam najczęściej”</p></blockquote></figure><figure class="sx-q c3"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>Podział zadań jest świetny. Brakowało mi tego w innych aplikacjach”</p></blockquote></figure></div>
+      <p class="gs-note">Przetłumaczone z angielskiego.</p></div></div></section><section class="cs cs-wide "><h2 class="cs-label">Architektura</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>Architektura informacji</h3><p class="cs-text" data-reveal>Wszystko wychodzi z ekranu głównego. Najgłębsza jest ścieżka dodawania zadania, bo tam dzieje się rozbijanie na kroki.</p>
+    <div class="gs-ia"><p class="gs-ia-root">Ekran główny</p>
+      <ul class="gs-ia-cols"><li class=""><b>Kalendarz</b><ul><li>Zadania cykliczne</li><li>Jednorazowe</li><li>Automatyczna zmiana terminu</li><li>Widok kart albo kalendarza</li><li>Usuń zadanie</li></ul></li><li class=""><b>Wynik</b><ul><li>Liczba punktów</li><li>Ostatnia historia</li><li>Postęp dzienny, tygodniowy i roczny</li></ul></li><li class=""><b>Zadania</b><ul><li>Pusty stan</li><li>Bieżące zadania</li><li>Sortowanie według obszaru i czasu</li><li>Udostępnij zadanie</li><li>Usuń zadanie</li></ul></li><li class=""><b>Wspólne zadania</b><ul><li>Udostępnione zadania</li></ul></li><li class=""><b>Postępy</b><ul><li>Wykres radarowy</li><li>Poziomy</li><li>Trofea</li></ul></li><li class=""><b>Menu</b><ul><li>Zapisane zadania</li><li>Zaproś osobę</li><li>Partnerzy do zadań</li><li>Pomoc</li><li>Ustawienia: profil, ręka lewa lub prawa, jasny lub ciemny motyw</li></ul></li><li class="main"><b>Dodaj zadanie</b><ul><li>Obszar i kategoria</li><li>Wybór zadania albo własne</li><li>Poziom szczegółowości</li><li>Udostępnij i zaplanuj</li><li>Zadanie w trakcie z odliczaniem</li></ul></li></ul></div></div></section><section class="cs cs-wide "><h2 class="cs-label">Funkcje</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>Cztery rzeczy, które robią różnicę</h3>
     <div class="gd-feat" data-gf>
       <div class="sp-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="0">Rozbijanie zadań</button><button type="button" role="tab" aria-selected="false" data-t="1">Postępy</button><button type="button" role="tab" aria-selected="false" data-t="2">Nagrody</button><button type="button" role="tab" aria-selected="false" data-t="3">Współpraca</button></div>
       <div class="gd-fp on" data-tp="0">
         <p class="gd-fd">Sam wybierasz poziom: tylko niezbędne kroki, prowadzona ścieżka albo droga do celu z małymi podzadaniami.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/tb-screen.webp" alt="" loading="lazy" decoding="async"></span>
-          <div class="gd-cards"><span style="--d:200ms"><img class="" src="/assets/img/cases/gsd2/tb-l1.webp" alt="" loading="lazy" decoding="async"></span><span style="--d:340ms"><img class="" src="/assets/img/cases/gsd2/tb-l2.webp" alt="" loading="lazy" decoding="async"></span><span style="--d:480ms"><img class="" src="/assets/img/cases/gsd2/tb-l3.webp" alt="" loading="lazy" decoding="async"></span></div>
-        </div>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/customize.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/step1.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/step3.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div><div class="gd-fp" data-tp="1" hidden>
-        <p class="gd-fd">Czas zadań w tygodniu, liczba zaczętych i skończonych zadań oraz to, na co idzie najwięcej czasu.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/pr-score.webp" alt="" loading="lazy" decoding="async"></span><span class="gd-phone p1" style="--d:120ms"><img class="" src="/assets/img/cases/gsd2/pr-main.webp" alt="" loading="lazy" decoding="async"></span>
-          
-        </div>
+        <p class="gd-fd">Punkty za zadania, czas w tygodniu i wykres, który pokazuje, w których obszarach życia działasz najwięcej.</p>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/score.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/progress.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div><div class="gd-fp" data-tp="2" hidden>
-        <p class="gd-fd">Odznaki za ukończone zadania i wykres, który pokazuje, w których obszarach życia działasz najwięcej.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/rw-radar.webp" alt="" loading="lazy" decoding="async"></span><span class="gd-phone p1" style="--d:120ms"><img class="" src="/assets/img/cases/gsd2/rw-trophies.webp" alt="" loading="lazy" decoding="async"></span>
-          
-        </div>
+        <p class="gd-fd">Odznaki za ukończone zadania i ekran gratulacji po każdym skończonym celu.</p>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/trophies.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/congrats.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div><div class="gd-fp" data-tp="3" hidden>
         <p class="gd-fd">Zadaniem można się podzielić ze znajomymi albo zaprosić ich do aplikacji.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/co-main.webp" alt="" loading="lazy" decoding="async"></span><span class="gd-phone p1" style="--d:120ms"><img class="" src="/assets/img/cases/gsd2/co-share.webp" alt="" loading="lazy" decoding="async"></span>
-          
-        </div>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/home1.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/customize.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div>
-    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Dashboard</h2><div class="cs-body">
-    <h3 class="cs-h3" data-reveal>Ekran postępów, który się rusza</h3>
+    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Dashboard</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>Ekran postępów, który się rusza</h3>
     <p class="cs-text" data-reveal>Odtworzyłam w kodzie ekran postępów z aplikacji, z tymi samymi danymi. Najedź na słupek albo go stuknij, żeby zobaczyć czas z danego dnia.</p>
     <div class="gd-dwrap">
     <div class="gd-dash" data-dash>
@@ -104,24 +127,29 @@
       </div>
     </div>
     <ol class="gd-notes"><li data-reveal style="--d:0ms"><div><b>Punkty na górze</b><p>Każdy skończony krok daje punkty, więc postęp widać od razu po otwarciu ekranu.</p></div></li><li data-reveal style="--d:90ms"><div><b>Wykres tygodnia</b><p>W testach ktoś powiedział, że taki wykres motywowałby go do pracy nad sobą.</p></div></li><li data-reveal style="--d:180ms"><div><b>Na co idzie czas</b><p>Podsumowanie pokazuje, które zadanie zajęło najwięcej czasu.</p></div></li></ol>
-    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Research</h2><div class="cs-body">
-    <p class="cs-text" data-reveal>Zaczęłyśmy od analizy konkurencji: Forest za limity czasu, Duolingo za grywalizację, Addie za skupienie na osobach z ADHD i Calendly za proste planowanie. Potem były wywiady i testy użyteczności prototypu z 5 osobami, które gubią się w zadaniach albo szukają lepszego narzędzia.</p>
-    <ul class="gd-quotes"><li data-reveal style="--r:-2deg">„Podział zadań jest świetny. Brakowało mi tego w innych aplikacjach”</li><li data-reveal style="--r:1.5deg">„Histogram motywowałby mnie do pracy nad sobą”</li><li data-reveal style="--r:-1deg">„Kalendarz jest czysty i nie rozprasza. Trochę jak Google Tasks na sterydach”</li><li data-reveal style="--r:2deg">„Super, że widać, w której dziedzinie robię najwięcej”</li></ul></div></section><section class="cs cs-wide "><h2 class="cs-label">Po testach</h2><div class="cs-body">
-    <h3 class="cs-h3" data-reveal>Co zmieniłyśmy po testach użyteczności</h3>
-    <p class="cs-text" data-reveal>Przełącz między wersją sprzed testów a wersją po poprawkach.</p>
-    <div class="gd-imps"><article class="gd-imp" data-imp data-reveal>
-      <div class="gd-imp-h"><h4>Szybsze odhaczanie</h4><div class="gd-ba" role="radiogroup" aria-label="Szybsze odhaczanie"><button type="button" role="radio" aria-checked="false" data-bv="b">Przed</button><button type="button" role="radio" aria-checked="true" data-bv="a">Po</button></div></div>
-      <div class="gd-imp-v" data-v="a"><div class="gd-iv b"><img class="" src="/assets/img/cases/gsd2/im1-before.webp" alt="" loading="lazy" decoding="async"></div><div class="gd-iv a n1"><img class="" src="/assets/img/cases/gsd2/im1-after.webp" alt="" loading="lazy" decoding="async"></div></div>
-      <p>Checkbox przy każdym kroku zamiast przechodzenia ekran po ekranie, a odliczanie czasu dodaje motywacji.</p>
-    </article><article class="gd-imp" data-imp data-reveal>
-      <div class="gd-imp-h"><h4>Większe przyciski, mniej opcji</h4><div class="gd-ba" role="radiogroup" aria-label="Większe przyciski, mniej opcji"><button type="button" role="radio" aria-checked="false" data-bv="b">Przed</button><button type="button" role="radio" aria-checked="true" data-bv="a">Po</button></div></div>
-      <div class="gd-imp-v" data-v="a"><div class="gd-iv b"><img class="" src="/assets/img/cases/gsd2/im2-before.webp" alt="" loading="lazy" decoding="async"></div><div class="gd-iv a n1"><img class="" src="/assets/img/cases/gsd2/im2-after.webp" alt="" loading="lazy" decoding="async"></div></div>
-      <p>Lista zamieniła się w kafle z ikonami. Mniej rzeczy do wyboru, większe pola do kliknięcia.</p>
-    </article><article class="gd-imp" data-imp data-reveal>
-      <div class="gd-imp-h"><h4>Prostsze planowanie</h4><div class="gd-ba" role="radiogroup" aria-label="Prostsze planowanie"><button type="button" role="radio" aria-checked="false" data-bv="b">Przed</button><button type="button" role="radio" aria-checked="true" data-bv="a">Po</button></div></div>
-      <div class="gd-imp-v" data-v="a"><div class="gd-iv b"><img class="" src="/assets/img/cases/gsd2/im3-before.webp" alt="" loading="lazy" decoding="async"></div><div class="gd-iv a n3"><img class="" src="/assets/img/cases/gsd2/im3-a.webp" alt="" loading="lazy" decoding="async"><img class="" src="/assets/img/cases/gsd2/im3-b.webp" alt="" loading="lazy" decoding="async"><img class="" src="/assets/img/cases/gsd2/im3-c.webp" alt="" loading="lazy" decoding="async"></div></div>
-      <p>Jeden długi formularz podzieliłyśmy na trzy krótkie kroki: dzień, godzina i podsumowanie.</p>
-    </article></div></div></section><section class="cs cs-wide "><h2 class="cs-label">W liczbach</h2><div class="cs-body"><dl class="zst gd-stats"><div class="zst-c" data-reveal><dt>5</dt><dd>osób w wywiadach i testach</dd></div><div class="zst-c" data-reveal><dt>3</dt><dd>poziomy rozbicia zadania</dd></div><div class="zst-c" data-reveal><dt>4</dt><dd>aplikacje w analizie konkurencji</dd></div><div class="zst-c" data-reveal><dt>2</dt><dd>projektantki w zespole</dd></div></dl></div></section><section class="cs cs-wide "><h2 class="cs-label">Wnioski</h2><div class="cs-body"><p class="cs-text" data-reveal>Najważniejsze okazały się intuicyjność, personalizacja i grywalizacja. W testach ludzie najbardziej docenili właśnie podział zadań, którego brakowało im w innych aplikacjach. Kolejne kroki to współdzielenie zadań ze znajomymi i biblioteka list od społeczności.</p></div></section>
+    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Po testach</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>Co zmieniłyśmy po testach użyteczności</h3>
+    <div class="gs-imps"><article class="gs-imp">
+      <div class="gs-imp-text"><h4>Szybsze odhaczanie</h4><p>Checkbox przy każdym kroku zamiast przechodzenia ekran po ekranie. Stoi po prawej, gdzie najłatwiej dosięgnąć kciukiem, a odliczanie czasu dodaje motywacji.</p></div>
+      <div class="gs-ba">
+        <figure><figcaption>Przed</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp1-before.webp" alt="" loading="lazy" decoding="async"></span></figure>
+        <span class="gs-arrow" aria-hidden="true">→</span>
+        <figure><figcaption>Po</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp1-after.webp" alt="" loading="lazy" decoding="async"></span></figure>
+      </div>
+    </article><article class="gs-imp">
+      <div class="gs-imp-text"><h4>Większe przyciski, mniej opcji</h4><p>Długą listę zastąpiły kafle z ikonami. Mniej rzeczy do wyboru i większe pola do kliknięcia.</p></div>
+      <div class="gs-ba">
+        <figure><figcaption>Przed</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp2-before.webp" alt="" loading="lazy" decoding="async"></span></figure>
+        <span class="gs-arrow" aria-hidden="true">→</span>
+        <figure><figcaption>Po</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp2-after.webp" alt="" loading="lazy" decoding="async"></span></figure>
+      </div>
+    </article><article class="gs-imp wide">
+      <div class="gs-imp-text"><h4>Prostsze planowanie</h4><p>Jeden długi formularz podzieliłyśmy na trzy krótkie kroki: dzień, godzina i podsumowanie z przyciskiem dodania do kalendarza.</p></div>
+      <div class="gs-ba">
+        <figure><figcaption>Przed</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/cal-before.webp" alt="" loading="lazy" decoding="async"></span></figure>
+        <span class="gs-arrow" aria-hidden="true">→</span>
+        <figure><figcaption>Po</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/cal-after.webp" alt="" loading="lazy" decoding="async"></span></figure>
+      </div>
+    </article></div></div></section><section class="cs cs-wide "><h2 class="cs-label">Wnioski</h2><div class="cs-body"><ul class="sx-cards gs-learn n5"><li data-reveal><h4>Podział zadań to nasz wyróżnik</h4><p>W testach ludzie najbardziej docenili rozbijanie zadań na kroki, którego brakowało im w innych aplikacjach.</p></li><li data-reveal><h4>Personalizacja zamiast jednej ścieżki</h4><p>Jedni chcą krótkiej listy, inni prowadzenia za rękę. Wybór poziomu szczegółowości odpowiada obu grupom.</p></li><li data-reveal><h4>Motywacja musi być widoczna</h4><p>Punkty, odznaki i wykres tygodnia dają poczucie postępu, który widać od razu.</p></li><li data-reveal><h4>Mniej opcji, szybsze działanie</h4><p>Po testach większe przyciski, krótsza lista i planowanie w trzech krokach przyspieszyły każdą akcję.</p></li><li data-reveal><h4>Co dalej</h4><p>Rozwijanie współpracy i śledzenia postępów oraz biblioteka list zadań od społeczności.</p></li></ul></div></section>
   <a class="case-next" href="/projekty/zachmurzenie/" style="--ntb:#1C0B2B;--ntw:#F60D78">
     <span class="case-next-label">Następny projekt<b>Zachmurzenie</b></span>
     <span class="case-next-word" aria-hidden="true" data-fit>Zachmurzenie</span>

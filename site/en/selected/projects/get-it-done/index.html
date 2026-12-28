@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="/assets/css/tokens.css?v=fbc888ed">
 <link rel="stylesheet" href="/assets/css/base.css?v=6bc108c3">
 <link rel="stylesheet" href="/assets/css/work.css?v=63b2e134">
-<link rel="stylesheet" href="/assets/css/case.css?v=53d580b9">
+<link rel="stylesheet" href="/assets/css/case.css?v=9b43cc3f">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script>try{history.scrollRestoration="manual"}catch(e){}if(!location.hash)scrollTo(0,0);addEventListener("pageshow",function(e){if(e.persisted&&!location.hash)scrollTo(0,0)});</script>
 </head>
@@ -60,37 +60,60 @@
   <section class="cs-intro">
     <p class="cs-lead" data-reveal>A to-do app that breaks overwhelming tasks into small steps and rewards you for each one. We made it as a duo, and I was responsible for research and UX.</p>
     <dl class="cs-meta" data-reveal><div><dt>Project</dt><dd>Own, as a duo</dd></div><div><dt>Year</dt><dd>2021</dd></div><div><dt>Team</dt><dd>Aleksandra: research and UX, Nika: UX and UI</dd></div><div><dt>Platform</dt><dd>Mobile app</dd></div></dl>
-  </section><section class="cs cs-wide "><h2 class="cs-label">Problem</h2><div class="cs-body"><h3 class="cs-h3 gd-big" data-reveal>The hardest part is to start.</h3><p class="cs-text" data-reveal>Many people, especially those with executive functioning difficulties, struggle with complex tasks. There are plenty of to-do apps, but people still lack the motivation to stay consistent. None of the apps we analysed let you break a task into smaller steps.</p></div></section><section class="cs cs-wide "><h2 class="cs-label">Features</h2><div class="cs-body">
-    <h3 class="cs-h3" data-reveal>Four things that make the difference</h3>
+  </section><section class="cs cs-wide "><h2 class="cs-label">Problem</h2><div class="cs-body"><h3 class="cs-h3 gd-big" data-reveal>The hardest part is to start.</h3><p class="cs-text" data-reveal>Many people, especially those with executive functioning difficulties, struggle with complex tasks. There are plenty of to-do apps, but people still lack the motivation to stay consistent. None of the apps we analysed let you break a task into smaller steps.</p></div></section><section class="cs cs-wide "><h2 class="cs-label">Process</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>How the app came together</h3>
+    <ol class="gs-proc"><li><b>Brainstorming</b><span>Idea sessions, core features and experience goals.</span></li><li><b>Desk research</b><span>A review of task apps and industry trends.</span></li><li><b>Prototyping</b><span>First wireframes and low-fi prototypes.</span></li><li><b>Interviews and tests</b><span>Talking to people and testing the prototype.</span></li><li><b>Fixes</b><span>Test findings built into the design.</span></li><li><b>Hi-fi prototype</b><span>A refined prototype ready for the developer.</span></li><li><b>Working with a developer</b><span>Making sure the app matched the design.</span></li><li><b>Development</b><span>KPIs, further iterations and tests.</span></li></ol></div></section><section class="cs cs-wide "><h2 class="cs-label">Research</h2><div class="cs-body">
+    <dl class="gs-stats"><div><dt>5</dt><dd>people in interviews and tests</dd></div><div><dt>4</dt><dd>apps in the competitive analysis</dd></div><div><dt>6</dt><dd>hypotheses to check</dd></div><div><dt>9</dt><dd>areas in the test notes</dd></div></dl>
+
+    <div class="gs-block"><h4 class="gs-h">Competitive analysis</h4><p class="cs-text">We reviewed productivity apps, what their users say and industry trends, to find a place for ours.</p>
+      <ul class="gs-apps"><li><b>Forest</b><span>Time limits and gamification.</span></li><li><b>Addie</b><span>Task management for people with ADHD, which shaped our approach to accessibility.</span></li><li><b>Duolingo</b><span>Gamification and good practices for motivation.</span></li><li><b>Calendly</b><span>Simple scheduling and a friendly interface.</span></li></ul>
+      <p class="gs-gap">None of these apps lets you break a task into smaller steps. That became our key feature.</p></div>
+
+    <div class="gs-block"><h4 class="gs-h">Interviews and usability tests</h4><p class="cs-text">We talked to 5 people and tested the prototype with them, because that shows needs and behaviour a survey or analytics can’t.</p>
+      <div class="gs-two"><div><h5>What we wanted to learn</h5><ul class="gs-list"><li>What our users struggle with most and what they need.</li><li>Whether the first wireframes and prototypes are usable.</li><li>How people use the app in real situations.</li><li>What they think of the proposed features.</li></ul></div><div><h5>Who for</h5><ul class="gs-list"><li>People who find it hard to organise and finish tasks.</li><li>People who feel overwhelmed, anxious or have executive function difficulties.</li><li>People who already use productivity apps and look for a better one.</li></ul></div></div></div>
+
+    <div class="gs-block"><h4 class="gs-h">Hypotheses</h4>
+      <p class="cs-text">We believed that:</p><ul class="gs-hyp"><li><b>a task tool</b> would help people deal with overwhelming tasks.</li><li><b>choosing the number of steps</b> would meet different needs and raise satisfaction.</li><li><b>gamification and rewards</b> would increase engagement and motivation.</li><li><b>sharing tasks</b> would make working with others easier.</li><li><b>a calendar</b> would help plan tasks.</li><li><b>progress tracking</b> would show what to improve.</li></ul></div>
+
+    <div class="gs-block"><h4 class="gs-h">Empathy map</h4>
+      <div class="gs-emp"><div><h5>Hears</h5><ul class="gs-list"><li>Friends talking about how hard it is to finish tasks</li><li>Good opinions of intuitive apps that motivate</li><li>Stories of things that beat procrastination</li><li>Frustration that apps don’t meet their needs</li></ul></div><div><h5>Sees</h5><ul class="gs-list"><li>To-do lists</li><li>Overlapping deadlines</li><li>An overwhelming number of tools and apps</li><li>Apps that don’t fit their needs</li></ul></div><div><h5>Says</h5><ul class="gs-list"><li>“I feel overwhelmed by these tasks”</li><li>“I find it hard to organise my work”</li><li>“I’d like a tool that motivates me to finish tasks”</li><li>“I need something intuitive and easy to use”</li></ul></div><div><h5>Does</h5><ul class="gs-list"><li>Struggles to prioritise</li><li>Tries different apps but none fits</li><li>Makes to-do lists and often feels overwhelmed</li><li>Looks for recommendations of good tools</li></ul></div></div>
+      <div class="gs-gp"><div class="g"><h5>Gains</h5><ul class="gs-list"><li>More productivity</li><li>Satisfaction from finished tasks</li><li>Relief and less stress through organising</li><li>Confidence with complex tasks</li></ul></div><div class="p"><h5>Pains</h5><ul class="gs-list"><li>Hard to prioritise</li><li>Overwhelmed by the number of tasks</li><li>Frustration with unfriendly apps</li><li>Stress about deadlines</li></ul></div></div></div>
+
+    <div class="gs-block"><h4 class="gs-h">Customer journey</h4><p class="cs-text">The lowest points are at the start, looking for an app, and at finishing a task, which was unintuitive in the prototype. We fixed the second after testing.</p>
+    <div class="gs-journey">
+      <div class="gs-jstages"><span style="grid-column:span 2">Before the app</span><span style="grid-column:span 8">In the app</span><span style="grid-column:span 2">After</span></div>
+      <svg class="gs-jline" viewBox="0 0 1200 220" role="img" aria-label="Customer journey">
+        <line x1="50" y1="110" x2="1150" y2="110" class="mid"/>
+        <polyline points="50,150 150,70 250,70 350,30 450,70 550,30 650,70 750,110 850,30 950,30 1050,70 1150,70"/>
+        <circle cx="50" cy="150" r="9" class="low"/><circle cx="150" cy="70" r="7" class=""/><circle cx="250" cy="70" r="7" class=""/><circle cx="350" cy="30" r="7" class=""/><circle cx="450" cy="70" r="7" class=""/><circle cx="550" cy="30" r="7" class=""/><circle cx="650" cy="70" r="7" class=""/><circle cx="750" cy="110" r="9" class="low"/><circle cx="850" cy="30" r="7" class=""/><circle cx="950" cy="30" r="7" class=""/><circle cx="1050" cy="70" r="7" class=""/><circle cx="1150" cy="70" r="7" class=""/>
+      </svg>
+      <ol class="gs-jsteps"><li class="low"><span class="gs-jbar" style="--v:0.4"></span>Looks for an app</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Downloads it</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Opens it</li><li class=""><span class="gs-jbar" style="--v:1"></span>Creates a first task</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Breaks it into steps</li><li class=""><span class="gs-jbar" style="--v:1"></span>Shares it with someone</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Schedules it</li><li class="low"><span class="gs-jbar" style="--v:0.6"></span>Finishes the task</li><li class=""><span class="gs-jbar" style="--v:1"></span>Earns a badge</li><li class=""><span class="gs-jbar" style="--v:1"></span>Checks progress</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Recommends the app</li><li class=""><span class="gs-jbar" style="--v:0.8"></span>Keeps coming back</li></ol>
+    </div></div>
+
+    <div class="gs-block"><h4 class="gs-h">Test notes</h4><p class="cs-text">We tagged every note as a quote, pain, gain, opportunity or insight and grouped them into 9 areas.</p>
+      <ul class="gs-kinds"><li class="k0">Quote</li><li class="k1">Pain</li><li class="k2">Gain</li><li class="k3">Opportunity</li><li class="k4">Insight</li><li class="k5">Summary</li></ul>
+      <ul class="gs-areas"><li>Start and home screen</li><li>Starting a task</li><li>Breaking into smaller steps</li><li>Doing the task</li><li>Rewards and points</li><li>Favourites</li><li>Community</li><li>Calendar</li><li>Feedback</li></ul></div>
+
+    <div class="gs-block"><h4 class="gs-h">What participants said</h4>
+      <div class="sx-quotes n4"><figure class="sx-q c0"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>The histogram would motivate me to work on myself. I love to visualise my progress”</p></blockquote></figure><figure class="sx-q c1"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>The calendar looks clean, so it’s not distracting. It feels a bit like Google Tasks on steroids”</p></blockquote></figure><figure class="sx-q c2"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>It’s great that you can see which area you work on most often”</p></blockquote></figure><figure class="sx-q c3"><span class="sx-q-mark" aria-hidden="true">„</span><blockquote><p>The division of tasks is great. It’s something I missed in other apps”</p></blockquote></figure></div>
+      </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Architecture</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>Information architecture</h3><p class="cs-text" data-reveal>Everything starts at the home screen. Adding a task is the deepest path, because that is where the breakdown into steps happens.</p>
+    <div class="gs-ia"><p class="gs-ia-root">Home screen</p>
+      <ul class="gs-ia-cols"><li class=""><b>Calendar</b><ul><li>Recurring tasks</li><li>One-off</li><li>Automatic rescheduling</li><li>Card or calendar view</li><li>Delete task</li></ul></li><li class=""><b>Score</b><ul><li>Number of points</li><li>Recent history</li><li>Daily, weekly and yearly progress</li></ul></li><li class=""><b>Tasks</b><ul><li>Empty state</li><li>Current tasks</li><li>Sort by area and time</li><li>Share task</li><li>Delete task</li></ul></li><li class=""><b>Shared tasks</b><ul><li>Tasks shared with you</li></ul></li><li class=""><b>Progress</b><ul><li>Radar chart</li><li>Levels</li><li>Trophies</li></ul></li><li class=""><b>Menu</b><ul><li>Saved tasks</li><li>Invite a person</li><li>Task buddies</li><li>Help</li><li>Settings: profile, left or right hand, light or dark mode</li></ul></li><li class="main"><b>Add task</b><ul><li>Area and category</li><li>Pick a task or create one</li><li>Level of detail</li><li>Share and schedule</li><li>Task in action with a countdown</li></ul></li></ul></div></div></section><section class="cs cs-wide "><h2 class="cs-label">Features</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>Four things that make the difference</h3>
     <div class="gd-feat" data-gf>
       <div class="sp-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="0">Task breakdown</button><button type="button" role="tab" aria-selected="false" data-t="1">Progress</button><button type="button" role="tab" aria-selected="false" data-t="2">Rewards</button><button type="button" role="tab" aria-selected="false" data-t="3">Collaboration</button></div>
       <div class="gd-fp on" data-tp="0">
         <p class="gd-fd">You pick the level: only necessary steps, a guided journey, or a path to success with small subtasks.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/tb-screen.webp" alt="" loading="lazy" decoding="async"></span>
-          <div class="gd-cards"><span style="--d:200ms"><img class="" src="/assets/img/cases/gsd2/tb-l1.webp" alt="" loading="lazy" decoding="async"></span><span style="--d:340ms"><img class="" src="/assets/img/cases/gsd2/tb-l2.webp" alt="" loading="lazy" decoding="async"></span><span style="--d:480ms"><img class="" src="/assets/img/cases/gsd2/tb-l3.webp" alt="" loading="lazy" decoding="async"></span></div>
-        </div>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/customize.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/step1.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/step3.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div><div class="gd-fp" data-tp="1" hidden>
-        <p class="gd-fd">Task time across the week, tasks started and finished, and where most of your time goes.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/pr-score.webp" alt="" loading="lazy" decoding="async"></span><span class="gd-phone p1" style="--d:120ms"><img class="" src="/assets/img/cases/gsd2/pr-main.webp" alt="" loading="lazy" decoding="async"></span>
-          
-        </div>
+        <p class="gd-fd">Points for tasks, time across the week and a chart that shows which areas of life you work on most.</p>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/score.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/progress.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div><div class="gd-fp" data-tp="2" hidden>
-        <p class="gd-fd">Badges for finished tasks and a chart that shows which areas of life you work on most.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/rw-radar.webp" alt="" loading="lazy" decoding="async"></span><span class="gd-phone p1" style="--d:120ms"><img class="" src="/assets/img/cases/gsd2/rw-trophies.webp" alt="" loading="lazy" decoding="async"></span>
-          
-        </div>
+        <p class="gd-fd">Badges for finished tasks and a congratulations screen after every goal.</p>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/trophies.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/congrats.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div><div class="gd-fp" data-tp="3" hidden>
         <p class="gd-fd">You can share a task with friends or invite them to the app.</p>
-        <div class="gd-stage">
-          <span class="gd-phone p0" style="--d:0ms"><img class="" src="/assets/img/cases/gsd2/co-main.webp" alt="" loading="lazy" decoding="async"></span><span class="gd-phone p1" style="--d:120ms"><img class="" src="/assets/img/cases/gsd2/co-share.webp" alt="" loading="lazy" decoding="async"></span>
-          
-        </div>
+        <div class="gs-screens"><span class="gs-screen"><img src="/assets/img/cases/gsd3/home1.webp" alt="" loading="lazy" decoding="async"></span><span class="gs-screen"><img src="/assets/img/cases/gsd3/customize.webp" alt="" loading="lazy" decoding="async"></span></div>
       </div>
-    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Dashboard</h2><div class="cs-body">
-    <h3 class="cs-h3" data-reveal>A progress screen that moves</h3>
+    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Dashboard</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>A progress screen that moves</h3>
     <p class="cs-text" data-reveal>I rebuilt the app’s progress screen in code, with the same data. Hover or tap a bar to see that day’s time.</p>
     <div class="gd-dwrap">
     <div class="gd-dash" data-dash>
@@ -104,24 +127,29 @@
       </div>
     </div>
     <ol class="gd-notes"><li data-reveal style="--d:0ms"><div><b>Points on top</b><p>Every finished step earns points, so progress shows the moment you open the screen.</p></div></li><li data-reveal style="--d:90ms"><div><b>Weekly chart</b><p>In testing, someone said a chart like this would motivate them to work on themselves.</p></div></li><li data-reveal style="--d:180ms"><div><b>Where the time goes</b><p>The summary shows which task took the most time.</p></div></li></ol>
-    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">Research</h2><div class="cs-body">
-    <p class="cs-text" data-reveal>We started with a competitive analysis: Forest for time limits, Duolingo for gamification, Addie for its focus on people with ADHD and Calendly for easy scheduling. Then came interviews and usability tests of the prototype with 5 people who get lost in tasks or are looking for a better tool.</p>
-    <ul class="gd-quotes"><li data-reveal style="--r:-2deg">„I think the division of tasks is great. It&#39;s something I missed in other apps”</li><li data-reveal style="--r:1.5deg">„The histogram would motivate me to work on myself”</li><li data-reveal style="--r:-1deg">„The calendar looks clean, so non-distracting. A bit like Google Tasks on steroids”</li><li data-reveal style="--r:2deg">„It&#39;s great that you can check which area you do the most”</li></ul></div></section><section class="cs cs-wide "><h2 class="cs-label">After testing</h2><div class="cs-body">
-    <h3 class="cs-h3" data-reveal>What we changed after usability tests</h3>
-    <p class="cs-text" data-reveal>Switch between the version before testing and the version after the fixes.</p>
-    <div class="gd-imps"><article class="gd-imp" data-imp data-reveal>
-      <div class="gd-imp-h"><h4>Quicker ticking off</h4><div class="gd-ba" role="radiogroup" aria-label="Quicker ticking off"><button type="button" role="radio" aria-checked="false" data-bv="b">Before</button><button type="button" role="radio" aria-checked="true" data-bv="a">After</button></div></div>
-      <div class="gd-imp-v" data-v="a"><div class="gd-iv b"><img class="" src="/assets/img/cases/gsd2/im1-before.webp" alt="" loading="lazy" decoding="async"></div><div class="gd-iv a n1"><img class="" src="/assets/img/cases/gsd2/im1-after.webp" alt="" loading="lazy" decoding="async"></div></div>
-      <p>A checkbox at every step instead of going screen by screen, and a countdown adds motivation.</p>
-    </article><article class="gd-imp" data-imp data-reveal>
-      <div class="gd-imp-h"><h4>Bigger buttons, fewer options</h4><div class="gd-ba" role="radiogroup" aria-label="Bigger buttons, fewer options"><button type="button" role="radio" aria-checked="false" data-bv="b">Before</button><button type="button" role="radio" aria-checked="true" data-bv="a">After</button></div></div>
-      <div class="gd-imp-v" data-v="a"><div class="gd-iv b"><img class="" src="/assets/img/cases/gsd2/im2-before.webp" alt="" loading="lazy" decoding="async"></div><div class="gd-iv a n1"><img class="" src="/assets/img/cases/gsd2/im2-after.webp" alt="" loading="lazy" decoding="async"></div></div>
-      <p>The list became tiles with icons. Fewer choices, bigger tap targets.</p>
-    </article><article class="gd-imp" data-imp data-reveal>
-      <div class="gd-imp-h"><h4>Simpler scheduling</h4><div class="gd-ba" role="radiogroup" aria-label="Simpler scheduling"><button type="button" role="radio" aria-checked="false" data-bv="b">Before</button><button type="button" role="radio" aria-checked="true" data-bv="a">After</button></div></div>
-      <div class="gd-imp-v" data-v="a"><div class="gd-iv b"><img class="" src="/assets/img/cases/gsd2/im3-before.webp" alt="" loading="lazy" decoding="async"></div><div class="gd-iv a n3"><img class="" src="/assets/img/cases/gsd2/im3-a.webp" alt="" loading="lazy" decoding="async"><img class="" src="/assets/img/cases/gsd2/im3-b.webp" alt="" loading="lazy" decoding="async"><img class="" src="/assets/img/cases/gsd2/im3-c.webp" alt="" loading="lazy" decoding="async"></div></div>
-      <p>We split one long form into three short steps: day, hour and summary.</p>
-    </article></div></div></section><section class="cs cs-wide "><h2 class="cs-label">In numbers</h2><div class="cs-body"><dl class="zst gd-stats"><div class="zst-c" data-reveal><dt>5</dt><dd>people in interviews and tests</dd></div><div class="zst-c" data-reveal><dt>3</dt><dd>levels of task breakdown</dd></div><div class="zst-c" data-reveal><dt>4</dt><dd>apps in the competitive analysis</dd></div><div class="zst-c" data-reveal><dt>2</dt><dd>designers on the team</dd></div></dl></div></section><section class="cs cs-wide "><h2 class="cs-label">Learnings</h2><div class="cs-body"><p class="cs-text" data-reveal>Intuitive design, personalisation and gamification mattered most. In tests, people valued the task breakdown above all, the thing they had missed in other apps. Next steps were sharing tasks with friends and a library of lists from the community.</p></div></section>
+    </div></div></section><section class="cs cs-wide "><h2 class="cs-label">After testing</h2><div class="cs-body"><h3 class="cs-h3" data-reveal>What we changed after usability tests</h3>
+    <div class="gs-imps"><article class="gs-imp">
+      <div class="gs-imp-text"><h4>Quicker ticking off</h4><p>A checkbox at every step instead of going screen by screen. It sits on the right, where a thumb reaches easily, and a countdown adds motivation.</p></div>
+      <div class="gs-ba">
+        <figure><figcaption>Before</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp1-before.webp" alt="" loading="lazy" decoding="async"></span></figure>
+        <span class="gs-arrow" aria-hidden="true">→</span>
+        <figure><figcaption>After</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp1-after.webp" alt="" loading="lazy" decoding="async"></span></figure>
+      </div>
+    </article><article class="gs-imp">
+      <div class="gs-imp-text"><h4>Bigger buttons, fewer options</h4><p>Tiles with icons replaced a long list. Fewer choices and bigger tap targets.</p></div>
+      <div class="gs-ba">
+        <figure><figcaption>Before</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp2-before.webp" alt="" loading="lazy" decoding="async"></span></figure>
+        <span class="gs-arrow" aria-hidden="true">→</span>
+        <figure><figcaption>After</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/imp2-after.webp" alt="" loading="lazy" decoding="async"></span></figure>
+      </div>
+    </article><article class="gs-imp wide">
+      <div class="gs-imp-text"><h4>Simpler scheduling</h4><p>We split one long form into three short steps: day, hour and a summary with an add to calendar button.</p></div>
+      <div class="gs-ba">
+        <figure><figcaption>Before</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/cal-before.webp" alt="" loading="lazy" decoding="async"></span></figure>
+        <span class="gs-arrow" aria-hidden="true">→</span>
+        <figure><figcaption>After</figcaption><span class="gs-screen"><img src="/assets/img/cases/gsd3/cal-after.webp" alt="" loading="lazy" decoding="async"></span></figure>
+      </div>
+    </article></div></div></section><section class="cs cs-wide "><h2 class="cs-label">What we learned</h2><div class="cs-body"><ul class="sx-cards gs-learn n5"><li data-reveal><h4>Task breakdown sets us apart</h4><p>In testing, people valued breaking tasks into steps most, and they had missed it in other apps.</p></li><li data-reveal><h4>Personalisation instead of one path</h4><p>Some want a short list, others want to be guided. Choosing the level of detail works for both.</p></li><li data-reveal><h4>Motivation has to be visible</h4><p>Points, badges and the weekly chart give a sense of progress you can see straight away.</p></li><li data-reveal><h4>Fewer options, faster actions</h4><p>After testing, bigger buttons, a shorter list and three-step scheduling made every action quicker.</p></li><li data-reveal><h4>What’s next</h4><p>Growing collaboration and progress tracking, and a library of task lists from the community.</p></li></ul></div></section>
   <a class="case-next" href="/en/selected/projects/zachmurzenie/" style="--ntb:#1C0B2B;--ntw:#F60D78">
     <span class="case-next-label">Next project<b>Zachmurzenie</b></span>
     <span class="case-next-word" aria-hidden="true" data-fit>Zachmurzenie</span>
