@@ -10,17 +10,28 @@ export function siepPage({ lang, project, c, next, nextHref }) {
   const sec = (label, inner, cls = '') => `<section class="cs ${cls}"><h2 class="cs-label">${esc(label)}</h2><div class="cs-body">${inner}</div></section>`;
   const sub = (label, inner) => `<div class="sp-sub"><h3 class="sp-subh">${esc(label)}</h3>${inner}</div>`;
 
+  // hero pieces drawn in code, in the app's own green; screens shown whole, no device frames
+  const H = lang === 'pl'
+    ? { hint: 'Złap ekran albo kartę i rzuć. Kliknij paragon albo pełnomocnictwo.', rc: 'Paragon', todo: 'Do rozliczenia', done: 'Rozliczony', poaT: 'Udziel pełnomocnictwa', poaW: 'Halina Testowa', poaB: 'Udziel', poaD: 'Udzielone', ok: 'Wniosek zaakceptowany', id: 'Tożsamość potwierdzona' }
+    : { hint: 'Grab a screen or a card and throw it. Click the receipt or the power of attorney.', rc: 'Receipt', todo: 'To settle', done: 'Settled', poaT: 'Grant power of attorney', poaW: 'Halina Testowa', poaB: 'Grant', poaD: 'Granted', ok: 'Application accepted', id: 'Identity confirmed' };
+  const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   const hero = `
-  <header class="cs-hero" data-throw-area data-scatter>
+  <header class="cs-hero sp-hero" data-throw-area>
     <div class="cs-hero-text">
       <p class="cs-kicker"><span>${esc(project.client[lang])}</span><span>${esc(project.year)}</span></p>
       <h1 class="cs-title">${esc(project.title[lang])}</h1>
+      <p class="gh-hint">${esc(H.hint)}</p>
     </div>
     <span class="cs-word" aria-hidden="true"${project.fit ? ' data-fit' : ''}>${esc(project.word[lang])}</span>
-    <div class="cs-collage" aria-hidden="true">
-      ${c.hero.map((n, i) => `<span class="cs-shot s${i + 1}" data-throw><img src="${img(n)}" alt="" draggable="false" decoding="async"></span>`).join('')}
+    <div class="gh-stage" aria-hidden="true">
+      <span class="gh-scr a" data-throw><img src="${img('14')}" alt="" draggable="false" decoding="async"></span>
+      <span class="gh-scr b" data-throw><img src="${img('t05')}" alt="" draggable="false" decoding="async"></span>
+      <span class="sh-badge" data-throw>${CHECK}</span>
+      <span class="gh-card sh-rc" data-throw data-tick><span class="h">${esc(H.rc)}</span><span class="ln"><i></i><i></i><i></i></span><span class="st"><em class="todo">${esc(H.todo)}</em><em class="done">${CHECK}${esc(H.done)}</em></span></span>
+      <span class="gh-card sh-poa" data-throw data-tick><span class="h">${esc(H.poaT)}</span><span class="who"><b>HT</b>${esc(H.poaW)}</span><span class="btn"><em class="todo">${esc(H.poaB)}</em><em class="done">${CHECK}${esc(H.poaD)}</em></span></span>
+      <span class="sh-pill" data-throw>${CHECK}${esc(H.ok)}</span>
+      <span class="sh-pill id" data-throw>${CHECK}${esc(H.id)}</span>
     </div>
-    <p class="cs-drag-hint" aria-hidden="true">${esc(L.drag_hint)} ↗</p>
   </header>`;
 
   const intro = `

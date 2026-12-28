@@ -1407,3 +1407,52 @@
 }
 @media (min-width:1101px){.gh-check{left:47%;bottom:5%}}
 .gs-apps li{align-content:start}
+/* Siepomaga hero: two whole screens and the app's pieces, coded in its green */
+.sp-hero .gh-hint{color:rgba(15,15,15,.72)}
+.sp-hero .cs-word{z-index:1}
+.sp-hero .gh-scr{width:clamp(170px,17vw,226px);border-radius:24px;background:#fff;box-shadow:0 30px 60px -18px rgba(40,60,10,.45),0 2px 6px rgba(15,15,15,.08)}
+.sp-hero .gh-scr.a{left:49%;top:9%;--rot:-5deg}
+.sp-hero .gh-scr.b{left:72%;top:6%;--rot:4deg}
+.sh-badge{left:8%;top:auto;bottom:30%;display:grid;place-items:center;width:clamp(64px,6vw,84px);aspect-ratio:1;border-radius:50%;background:#3C8524;box-shadow:0 16px 30px -8px rgba(40,90,20,.5);--rot:-8deg;animation-delay:-1s}
+.sh-badge svg{width:56%;fill:none;stroke:#FBFBF7;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sp-hero .gh-card{color:#1D2A14;cursor:pointer}
+.sp-hero .gh-card .h{display:block;font-size:1rem}
+.sp-hero .gh-card em{font-style:normal;display:inline-flex;align-items:center;gap:6px}
+.sp-hero .gh-card svg{width:14px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.sp-hero .gh-card .done{display:none}
+.sp-hero .gh-card.on .done{display:inline-flex}.sp-hero .gh-card.on .todo{display:none}
+.sh-rc{left:21%;bottom:26%;width:clamp(200px,17vw,230px);padding:16px 18px 20px;border-radius:12px 12px 0 0;--rot:4deg;animation-delay:-3s;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 8px repeat-x;
+          mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 8px repeat-x}
+.sh-rc .ln{display:grid;gap:7px;margin:12px 0 14px}
+.sh-rc .ln i{display:block;height:6px;border-radius:6px;background:#E3E6DC}
+.sh-rc .ln i:nth-child(2){width:72%}.sh-rc .ln i:nth-child(3){width:48%}
+.sh-rc .st em{padding:6px 12px;border-radius:999px;font-size:.8125rem;font-weight:700}
+.sh-rc .st .todo{background:#FFF1C9;color:#6B4E00}
+.sh-rc .st .done{background:#ECF4DD;color:#2F6B1C}
+.sh-poa{left:43%;bottom:22%;width:clamp(230px,20vw,270px);padding:16px 18px;--rot:-3deg;animation-delay:-5s}
+.sh-poa .who{display:flex;align-items:center;gap:10px;margin:12px 0 14px;font-weight:600;font-size:.9375rem}
+.sh-poa .who b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#E8D4FE;color:#3B1C66;font-size:.75rem}
+.sh-poa .btn{display:block}
+.sh-poa .btn em{width:100%;justify-content:center;padding:10px 0;border-radius:10px;font-size:.9375rem;font-weight:700}
+.sh-poa .btn .todo{background:#3C8524;color:#FBFBF7}
+.sh-poa .btn .done{background:#ECF4DD;color:#2F6B1C}
+.sh-pill{left:70%;top:auto;bottom:30%;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#FBFBF7;color:#2F6B1C;font:700 .9375rem/1 var(--font-body);white-space:nowrap;box-shadow:0 14px 28px -10px rgba(40,60,10,.45);--rot:3deg;animation-delay:-4s}
+.sh-pill svg{width:16px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.sh-pill.id{left:36%;bottom:auto;top:5%;background:#A0CCFF;color:#0F2B4F;--rot:-5deg;animation-delay:-6s}
+@media (max-width:1100px){.sp-hero .gh-scr.a{left:44%}.sp-hero .gh-scr.b{left:70%}.sh-rc{left:4%;bottom:24%}.sh-badge{left:6%;bottom:46%}.sh-poa{left:36%;bottom:20%}.sh-pill{left:66%;bottom:24%}}
+@media (max-width:820px){
+  .sp .sp-hero.cs-hero{display:flex;flex-direction:column;aspect-ratio:auto;height:auto;min-height:0;padding-bottom:clamp(70px,20vw,110px)}
+  .sp-hero .gh-stage{position:relative;height:clamp(480px,132vw,620px)}
+  .sp-hero .gh-scr{width:min(40vw,200px);border-radius:18px}
+  .sp-hero .gh-scr.a{left:5%;top:9%}
+  .sp-hero .gh-scr.b{left:auto;right:5%;top:4%}
+  .sh-pill.id{left:auto;right:30%;top:0}
+  .sh-badge{width:58px;left:auto;right:42%;bottom:auto;top:46%}
+  .sh-rc{left:4%;bottom:2%;width:min(50vw,210px)}
+  .sh-poa{left:auto;right:3%;bottom:6%;width:min(50vw,230px)}
+  .sh-pill:not(.id){display:none}
+}
+.sp .cs-steps-phone{border:0;border-radius:20px;background:#fff;box-shadow:0 22px 44px -22px rgba(0,0,0,.55),0 0 0 1px rgba(15,15,15,.06)}
+@media (min-width:821px) and (max-width:1100px){.sh-badge{left:88%;bottom:40%}}
+@media (max-width:820px){.sh-badge{display:none}.sh-rc{bottom:4%}.sh-poa{bottom:9%}}
