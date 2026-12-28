@@ -201,7 +201,7 @@ export function zachPage({ lang, project, next, nextHref }) {
 
   const road = `
   <section class="cs cs-wide zroad"><h2 class="cs-label">${esc(L.road)}</h2><div class="cs-body">
-    <ol class="zroad-l">${L.phases.map(([t, items], i) => `<li class="zroad-c${i % 2 ? ' b' : ''}" data-reveal><a href="#faza-${i}"><b>${esc(t)}</b><ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></a></li>`).join('')}</ol>
+    <ol class="zroad-l">${L.phases.map(([t, items], i) => `<li class="zroad-c" data-reveal><a href="#faza-${i}"><span class="zroad-cl neon n-${CLOUDS[[2, 1, 0, 1, 2][i]].n}">${cloudSvg(CLOUDS[[2, 1, 0, 1, 2][i]])}</span><b>${esc(t)}</b><ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></a></li>`).join('')}</ol>
   </div></section>`;
 
   const map = `<figure class="zmap" data-reveal><figcaption>${esc(L.mapTitle)}</figcaption><div class="zmap-g">${L.stake.map(([t, d], i) => `<div class="zmap-c${(i === 1 || i === 2 || i === 5) ? ' b' : ''} s${i}"><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join('')}<p class="zmap-m">${esc(L.mapCenter)}</p></div></figure>`;
